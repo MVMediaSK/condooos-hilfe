@@ -1,0 +1,4 @@
+# Arbeitsdateien nicht ausliefern
+RedirectMatch 404 ^/(werkzeug|\.git)(/|$)
+RedirectMatch 404 ^/LIESMICH\.md$
+Options -Indexes

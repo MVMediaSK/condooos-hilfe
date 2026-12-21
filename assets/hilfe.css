@@ -1,0 +1,93 @@
+/* condooOS Hilfe – gemeinsames Design (CI von condoo.io: Space Grotesk, Blau #2a4dd1, Verlauf Blau → Himmelblau → Türkis) */
+@import url('fonts.css');
+:root{--blue:#2a4dd1;--royal:#3662e3;--sky:#4ba2e3;--teal:#55b5a6;--mint:#68d2bf;--ink:#152233;--ink2:#0e1a2b;--muted:#697484;--line:#e5eaf0;--soft:#f5f7fb;
+  --gradient:linear-gradient(110deg,#2a4dd1 5%,#4ba2e3 50%,#55b5a6 90%);--font:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;
+  --bg:#fff;--text:#152233;--card:#fff;--topbg:rgba(255,255,255,.86);--tippb:#2b7f72;--accent:#2a4dd1;color-scheme:light}
+/* Dunkler Modus: folgt dem Gerät, per Umschalter (data-theme) überschreibbar */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1322;--text:#e6ecf5;--muted:#9aa8bb;--line:#22304a;--soft:#142036;--card:#101b2e;--topbg:rgba(11,19,34,.82);--tippb:#68d2bf;--accent:#7fb2ff;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0b1322;--text:#e6ecf5;--muted:#9aa8bb;--line:#22304a;--soft:#142036;--card:#101b2e;--topbg:rgba(11,19,34,.82);--tippb:#68d2bf;--accent:#7fb2ff;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font);color:var(--text);background:var(--bg);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:var(--blue)}
+/* Kopfzeile */
+.top{position:sticky;top:0;z-index:5;background:var(--topbg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .in{max-width:1120px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:18px}
+.top img{height:40px;display:block}
+/* Logo je nach Modus */
+.logo-dark{display:none!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo-light{display:none!important}:root:not([data-theme=light]) .logo-dark{display:block!important}}
+:root[data-theme=dark] .logo-light{display:none!important}:root[data-theme=dark] .logo-dark{display:block!important}
+.mode{margin-left:auto;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--soft);color:var(--text);cursor:pointer;font:inherit}
+.mode svg{width:20px;height:20px}
+.mode .sun{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mode .sun{display:block}:root:not([data-theme=light]) .mode .moon{display:none}}
+:root[data-theme=dark] .mode .sun{display:block}:root[data-theme=dark] .mode .moon{display:none}
+:root[data-theme=light] .mode .sun{display:none}:root[data-theme=light] .mode .moon{display:block}
+.top .label{font-weight:600;color:var(--muted);padding-left:18px;border-left:1px solid var(--line)}
+.top .btn{background:var(--blue);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:9px 16px;border-radius:8px}
+/* Hero */
+.hero{position:relative;overflow:hidden;background:var(--ink2);color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 380px at 12% 0%,rgba(42,77,209,.55),transparent 65%),radial-gradient(600px 360px at 95% 110%,rgba(85,181,166,.35),transparent 65%)}
+.hero .in{position:relative;max-width:860px;margin:0 auto;padding:56px 24px 64px}
+.crumbs{font-size:14px;color:#9fb0c8;margin-bottom:18px}
+.crumbs a{color:#9fb0c8;text-decoration:none}
+.hero h1{font-size:46px;line-height:1.1;font-weight:600;letter-spacing:-.02em;margin:0 0 14px}
+.hero h1 span{background:var(--gradient);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:#c5d0e0;margin:0 0 22px;max-width:640px}
+.meta{display:flex;gap:10px;flex-wrap:wrap}
+.pill{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);border-radius:999px;padding:4px 13px;font-size:14px;color:#dbe4f2}
+/* Inhalt */
+.wrap{max-width:860px;margin:0 auto;padding:0 24px 80px}
+.video{aspect-ratio:16/9;background:var(--ink2);border-radius:16px;overflow:hidden;margin:-34px 0 44px;position:relative;box-shadow:0 30px 80px rgba(14,26,43,.25)}
+.video video{width:100%;height:100%;display:block}
+h2{font-size:28px;font-weight:600;letter-spacing:-.01em;margin:56px 0 10px}
+.step{display:flex;gap:16px;margin:44px 0 14px;align-items:flex-start}
+.num{flex:0 0 38px;height:38px;border-radius:10px;background:var(--gradient);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step h3{margin:3px 0 6px;font-size:22px;font-weight:600}
+.step p{margin:0}
+figure{margin:16px 0 0;position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 12px 34px rgba(21,34,51,.08)}
+figure img{display:block;width:100%;height:auto}
+.mark{position:absolute;border:3px solid var(--blue);border-radius:10px;box-shadow:0 0 0 5px rgba(42,77,209,.18),0 0 24px rgba(42,77,209,.35)}
+.tipp{background:linear-gradient(110deg,rgba(104,210,191,.14),rgba(75,162,227,.10));border:1px solid rgba(85,181,166,.35);padding:14px 18px;border-radius:12px;margin:26px 0}
+.tipp b{color:var(--tippb)}
+.ui{font-family:inherit;font-weight:600;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-size:.94em;white-space:nowrap}
+.faq dt{font-weight:600;margin-top:20px;font-size:18px}
+.faq dd{margin:4px 0 0;color:var(--muted)}
+footer{border-top:1px solid var(--line);background:var(--soft)}
+footer .in{max-width:860px;margin:0 auto;padding:28px 24px;color:var(--muted);font-size:15px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+footer img{height:30px}
+@media (max-width:640px){.hero h1{font-size:34px}.top .label{display:none}.top img{height:34px}}
+/* Hinweis-Kasten (wichtig) */
+.tipp.hinweis{background:linear-gradient(110deg,rgba(245,166,35,.13),rgba(245,166,35,.05));border-color:rgba(214,140,20,.38)}
+.tipp.hinweis b{color:#b26a00}
+:root[data-theme=dark] .tipp.hinweis b{color:#f5b54a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .tipp.hinweis b{color:#f5b54a}}
+.tipp a,.faq a,.step a{color:var(--accent)}
+/* Start-Checkliste */
+.fortschritt{display:flex;align-items:center;gap:14px;margin:40px 0 18px;font-weight:600;color:var(--muted);font-size:15px}
+.fortschritt .balken{flex:1;height:10px;border-radius:99px;background:var(--soft);border:1px solid var(--line);overflow:hidden}
+.fortschritt i{display:block;height:100%;width:0;background:var(--gradient);transition:width .35s}
+.checkliste{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.checkliste li{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;transition:border-color .2s,opacity .2s}
+.checkliste li div{flex:1;min-width:0}
+.checkliste li b{display:block;font-size:18px;font-weight:600}
+.checkliste li b a{color:var(--text);text-decoration:none}
+.checkliste li b a:hover{color:var(--accent)}
+.checkliste li small{display:block;color:var(--muted);font-size:15px;line-height:1.5}
+.checkliste .dauer{font-size:13px;color:var(--muted);white-space:nowrap;border:1px solid var(--line);border-radius:99px;padding:2px 10px}
+.checkliste li.ok{border-color:rgba(85,181,166,.55)}
+.checkliste li.ok b{text-decoration:line-through;text-decoration-color:rgba(85,181,166,.8);opacity:.7}
+.chk{position:relative;flex:0 0 26px;height:26px;cursor:pointer}
+.chk input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chk .box{position:absolute;inset:0;border-radius:8px;border:2px solid var(--line);background:var(--soft)}
+.chk input:checked+.box{background:var(--gradient);border-color:transparent}
+.chk input:checked+.box:after{content:"";position:absolute;left:8px;top:3px;width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.chk input:focus-visible+.box{outline:3px solid rgba(42,77,209,.4);outline-offset:2px}
+/* Wie geht es weiter? */
+.weiter{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.weiter-k{display:block;text-decoration:none;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px;transition:border-color .2s,transform .2s}
+.weiter-k:hover{border-color:var(--accent);transform:translateY(-2px)}
+.weiter-k small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.weiter-k b{font-size:18px;font-weight:600}
+.weiter-k b:after{content:" →";color:var(--accent)}
+@media (max-width:600px){.checkliste .dauer{display:none}}

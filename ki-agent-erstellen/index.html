@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Einen KI-Agenten in condooOS erstellen und testen – condooOS Hilfe</title>
+<meta name="description" content="So erstellst du in condooOS einen KI-Agenten: Vorlage wählen, Anweisungen schreiben, Werkzeuge freigeben und im Test-Chat ausprobieren.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#ki">KI-Agenten</a> › KI-Agent erstellen</div>
+  <h1>Deinen ersten <span>KI-Agenten</span> erstellen</h1>
+  <p class="lead">Ein KI-Agent ist ein digitaler Mitarbeiter: Er beantwortet Fragen im Chat oder am Telefon, bucht Termine oder legt Kontakte an. In dieser Anleitung baust du einen Kundenservice-Agenten und testest ihn, bevor ihn ein Kunde zu sehen bekommt.</p>
+  <div class="meta"><span class="pill">⏱ ca. 8 Minuten</span><span class="pill">Bereich: KI-Agenten</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="step"><div class="num">1</div><div>
+    <h3>Neuen Agenten anlegen</h3>
+    <p>Klicke links im Menü auf <span class="ui">KI-Agenten</span> und rechts oben auf <span class="ui">Neuer KI-Agent</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-liste.jpg" alt="Übersicht der KI-Agenten mit dem Knopf Neuer KI-Agent" loading="lazy">
+    <span class="mark" style="left:88.8%;top:9.0%;width:9.4%;height:4.8%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Vorlage wählen</h3>
+    <p>condooOS bietet fertige Vorlagen für typische Aufgaben – zum Beispiel Vertrieb (Leads qualifizieren, Termine vereinbaren), Kundenservice, Rezeption außerhalb der Öffnungszeiten, Bewertungen einholen oder Kunden-Onboarding. Jede Vorlage ist ein ganz normaler Agent, den du danach frei anpassen kannst. Für einen leeren Agenten klickst du auf <span class="ui">Start from scratch</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-vorlagen.jpg" alt="Vorlagen für KI-Agenten, z. B. Customer Support" loading="lazy">
+    <span class="mark" style="left:70.4%;top:25.4%;width:23.4%;height:20.6%"></span>
+    <span class="mark" style="left:82.2%;top:17.8%;width:11.6%;height:4.8%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Identität &amp; Anweisungen</h3>
+    <p>Im Reiter <span class="ui">Identität &amp; Prompt</span> gibst du dem Agenten einen <b>Namen</b>, eine <b>Rolle</b> und ein <b>Ziel</b>. Ins große Feld darunter schreibst du in ganz normalen Sätzen, wie er sich verhalten soll: Duzen oder Siezen, Sprache, was er darf und was nicht. Über <span class="ui">Kontaktfeld einfügen</span> kannst du Platzhalter wie den Vornamen des Kontakts einbauen.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-identitaet.jpg" alt="Name, Rolle, Ziel und Anweisungen des Agenten" loading="lazy">
+    <span class="mark" style="left:17.8%;top:33.6%;width:79.8%;height:19.0%"></span>
+    <span class="mark" style="left:17.8%;top:61.8%;width:79.8%;height:36.0%"></span>
+    <span class="mark" style="left:45.0%;top:13.4%;width:9.8%;height:5.0%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Oben steht der Schalter <b>Agent aktiv / Agent offline</b>. Vorlagen starten <b>aktiv</b>. Schalte ihn auf offline, solange du noch baust und testest – sonst antwortet der Agent womöglich schon echten Kunden.</div>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Speichern</h3>
+    <p>Klicke rechts oben auf <span class="ui">Änderungen speichern</span>. Erst nach dem ersten Speichern kannst du dem Agenten Wissen geben.</p>
+  </div></div>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Kanäle festlegen</h3>
+    <p>Im Reiter <span class="ui">Kanäle</span> wählst du, wo der Agent antwortet – zum Beispiel im Live-Chat-Fenster deiner Website oder an einer Telefonnummer. Unter <b>Availability</b> legst du fest, ob er rund um die Uhr (<b>24 hours</b>) oder nur zu bestimmten Zeiten (<b>Set hours</b>) zuständig ist. So kann z.&nbsp;B. ein Agent tagsüber und ein anderer nach Feierabend antworten.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-kanaele.jpg" alt="Kanäle und Verfügbarkeit des Agenten" loading="lazy">
+    <span class="mark" style="left:18.0%;top:53.2%;width:79.4%;height:21.0%"></span>
+    <span class="mark" style="left:18.0%;top:77.4%;width:79.4%;height:22.6%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Steht dort „Keine Kanäle verbunden“, richte zuerst im <b>Posteingang</b> einen Kanal ein (z.&nbsp;B. das Chat-Widget) und komm dann hierher zurück.</div>
+  <div class="step"><div class="num">6</div><div>
+    <h3>Wissen geben</h3>
+    <p>Im Reiter <span class="ui">Wissensdatenbank</span> gibst du dem Agenten die Informationen, aus denen er antwortet – etwa Öffnungszeiten, Preise oder häufige Fragen. Wie das genau geht, zeigt die Anleitung <a href="../wissensdatenbank/">Wissensdatenbank füllen</a>.</p>
+  </div></div>
+  <div class="step"><div class="num">7</div><div>
+    <h3>Werkzeuge freigeben</h3>
+    <p>Im Reiter <span class="ui">Werkzeuge</span> entscheidest du, was der Agent selbst <b>tun</b> darf – sortiert nach Formulare, Kalender, Kontakte, Pipelines, Posteingang und Produkte. Beispiel: „Verfügbarkeit prüfen“ im Kalender, damit er freie Termine nennen kann. Ganz oben steht <b>Allow destructive actions</b> (Löschen, Erstattungen, Abbuchungen, Stornos): Lass das ausgeschaltet, außer du überwachst den Agenten genau.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/05-werkzeuge.jpg" alt="Werkzeuge des Agenten mit dem Schalter für riskante Aktionen" loading="lazy">
+    <span class="mark" style="left:18.0%;top:41.6%;width:79.4%;height:8.4%"></span>
+    <span class="mark" style="left:18.0%;top:52.6%;width:79.4%;height:21.4%"></span>
+  </figure>
+  <div class="step"><div class="num">8</div><div>
+    <h3>Im Test-Chat ausprobieren</h3>
+    <p>Im Reiter <span class="ui">Agent testen</span> findest du die <b>Text-Sandbox</b>. Stell dort eine Frage, wie ein Kunde sie stellen würde. Der Test funktioniert auch, wenn der Agent offline ist – echte Kunden bekommen davon nichts mit. Mit dem Kreispfeil oben rechts startest du ein neues Gespräch.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/06-testen.jpg" alt="Test-Chat: Der Agent beantwortet eine Frage aus der Wissensdatenbank" loading="lazy">
+    <span class="mark" style="left:18.0%;top:29.4%;width:39.0%;height:28.6%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Antwortet der Agent noch nicht so, wie du willst? Ändere die Anweisungen oder das Wissen, speichere und teste erneut. Erst wenn alles passt, schaltest du ihn oben auf <b>aktiv</b>.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Kann der Agent auch telefonieren?</dt>
+    <dd>Ja. Im Reiter <b>Spracheinstellungen</b> wählst du eine Stimme, unter <b>Sprachdemo</b> kannst du sie anhören und dir einen Einbettungscode für eine Sprach-Kugel auf deiner Website kopieren. Für Anrufe verbindest du den Agenten im Reiter Kanäle mit einer Telefonnummer.</dd>
+    <dt>Was ist der „KI-Assistent“ oben im Menü?</dt>
+    <dd>Das ist ein eigener, kontoweiter Assistent (Standardname „Aria“), der <b>dir und deinem Team</b> hilft – nicht deinen Kunden. KI-Agenten dagegen sprechen mit deinen Kontakten.</dd>
+    <dt>Wie viele Agenten kann ich haben?</dt>
+    <dd>Du kannst mehrere Agenten anlegen und mit <span class="ui">Neuer Ordner</span> sortieren. Wichtig: Zwei Agenten, die zur gleichen Zeit auf demselben Kanal antworten würden, lässt condooOS beim Speichern nicht zu.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../wissensdatenbank/"><small>Nächster Schritt</small><b>Wissensdatenbank füllen</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>

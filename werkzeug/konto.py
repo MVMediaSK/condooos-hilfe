@@ -1,0 +1,97 @@
+"""Kategorie „Konto & Einstellungen“ – Runde 1 (nur Text + Bilder).
+Neu bauen: python3 werkzeug/konto.py"""
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from vorlage import bauen
+
+WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+K = dict(kat_id='konto', kat_name='Konto &amp; Einstellungen')
+ARTIKEL = []
+
+ARTIKEL.append(dict(K,
+    ordner='einstellungen-ueberblick', kurz='Einstellungen im Überblick',
+    seitentitel='Die Einstellungen von condooOS im Überblick',
+    titel='Die <span>Einstellungen</span> im Überblick',
+    beschreibung='Wo finde ich was? Alle Bereiche der condooOS-Einstellungen auf einen Blick – von Team und Domains bis Telefon und Abrechnung.',
+    lead='In den Einstellungen steuerst du alles, was dein ganzes Konto betrifft. Die vielen Menüpunkte sind in Gruppen sortiert – hier siehst du, was sich wo versteckt.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Einstellungen', 'Für Admins'],
+    inhalt=[
+        ('schritt', 1, 'Einstellungen öffnen', 'Scrolle im Menü links ganz nach unten und klicke auf <span class="ui">Einstellungen</span>.'),
+        ('bild', '01-einstellungen.jpg', 'Menüpunkt Einstellungen unten im Menü', [[0.9, 83.4, 13.4, 4.2]]),
+        ('schritt', 2, 'Die Gruppen oben', 'Oben siehst du eine Leiste mit Gruppen. Fährst du mit der Maus über eine Gruppe, klappt ein Menü mit den einzelnen Seiten auf. Ein Klick auf die Gruppe selbst öffnet ihre erste Seite.'),
+        ('bild', '02-menue.jpg', 'Aufgeklapptes Menü der Gruppe Daten und Inhalte', [[43.0, 7.2, 16.2, 32.4], [21.6, 1.6, 59.4, 4.0]]),
+        ('schritt', 3, 'Was steckt wo?', '<b>Benutzer &amp; Zugriff:</b> Team, Abteilungen, Rollen.<br>'
+            '<b>Entwickler:</b> Integrationen (z.&nbsp;B. Gmail, Google-Bewertungen, Facebook) und API-Schlüssel.<br>'
+            '<b>Mein Konto:</b> Firmendaten, Währung, Zeitzone, Sprache – und Domains.<br>'
+            '<b>Daten &amp; Inhalte:</b> Kontofelder, Kontakt-Einstellungen, Contact Matching (Dubletten), Schnellaktionen, Schnellstart-Vorlagen, Blueprints.<br>'
+            '<b>Telefonsystem:</b> eigene Nummern, Nummer kaufen, Anrufverlauf.<br>'
+            '<b>Abrechnung &amp; Sicherheit:</b> Abrechnung, Wallet, Sicherheit, Audit-Protokolle.<br>'
+            '<b>Updates:</b> Neuigkeiten aus der Entwicklung und Wunschliste.'),
+        ('tipp', 'Viele Änderungen speicherst du auf der jeweiligen Seite mit einem Knopf oben rechts (z.&nbsp;B. <span class="ui">Alle Änderungen speichern</span>). Verlässt du die Seite vorher, gehen sie verloren.'),
+    ],
+    faq=[
+        ('Ich sehe manche Menüpunkte nicht.', 'Welche Einstellungen du siehst, hängt von deiner Rolle ab. Frag den Admin deines Kontos – er kann dir unter <b>Benutzer &amp; Zugriff › Rollen</b> mehr Rechte geben.'),
+        ('Wo ändere ich mein eigenes Passwort oder Profilbild?', 'Das gehört zu deinem persönlichen Profil, nicht zu den Konto-Einstellungen. Siehe <a href="../profil-einrichten/">Dein Profil einrichten</a> und <a href="../konto-absichern/">Dein Konto absichern</a>.'),
+    ],
+    weiter=[('domain-verbinden/', 'Weiter', 'Eigene Domain verbinden')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='domain-verbinden', kurz='Domain verbinden',
+    seitentitel='Eine eigene Domain mit condooOS verbinden',
+    titel='Eigene <span>Domain</span> verbinden',
+    beschreibung='So verbindest du deine eigene Domain (z. B. www.deine-firma.de) mit einer Website, einem Funnel oder Portal in condooOS – inklusive DNS-Eintrag.',
+    lead='Deine Website oder dein Funnel soll unter deiner eigenen Adresse erreichbar sein? Dafür verbindest du die Domain in condooOS und trägst bei deinem Domain-Anbieter einen kleinen Eintrag ein.',
+    pills=['⏱ ca. 5 Minuten + Wartezeit', 'Bereich: Einstellungen', 'Für Admins'],
+    inhalt=[
+        ('schritt', 1, 'Domains öffnen', 'Gehe zu <span class="ui">Einstellungen</span>, fahre oben mit der Maus über <span class="ui">Mein Konto</span> und klicke auf <span class="ui">Domains</span>. Unter <b>Verbundene Hostnamen</b> siehst du alle Adressen, die schon mit deinem Konto verbunden sind – die mit „System“ gehören zu condooOS selbst.'),
+        ('bild', '01-domains.jpg', 'Seite Domains mit dem Bereich Domain verbinden', [[18.0, 26.0, 79.4, 29.6], [18.0, 59.0, 79.4, 6.0]]),
+        ('schritt', 2, 'Domain eintragen und Ziel wählen', 'Tippe unter <b>Domäne</b> deine Adresse ein, z.&nbsp;B. <code>www.deine-firma.de</code>. Wähle unter <b>Verweist auf</b>, was dort erscheinen soll: eine Website oder ein Funnel, dein Kundenportal oder das Affiliate-Portal. Lass das Häkchen bei <b>Zusätzlich verbinden www.</b> gesetzt, damit die Adresse mit und ohne „www“ funktioniert.'),
+        ('bild', '02-eingeben.jpg', 'Domain eingetragen, Website gewählt, DNS-Eintrag wird angezeigt', [[18.0, 41.6, 35.2, 6.6], [53.0, 41.6, 35.0, 6.6], [18.0, 55.6, 79.4, 12.4]]),
+        ('schritt', 3, 'DNS-Eintrag beim Domain-Anbieter setzen', 'Darunter zeigt condooOS den passenden <b>DNS-Eintrag</b>: Typ <b>CNAME</b>, deine Adresse und das Ziel. Kopiere ihn mit <span class="ui">Alle kopieren</span>, melde dich bei deinem Domain-Anbieter an (z.&nbsp;B. IONOS, Strato, Cloudflare) und lege dort genau diesen Eintrag an.'),
+        ('hinweis', 'Eine Domain <b>ohne</b> „www“ oder anderen Vorsatz (also nur <code>deine-firma.de</code>) kann keinen normalen CNAME-Eintrag haben. Dafür brauchst du bei deinem Anbieter einen <b>ALIAS</b>- bzw. <b>ANAME</b>-Eintrag. Am einfachsten verbindest du die Adresse mit „www“ und lässt die nackte Domain dorthin weiterleiten.'),
+        ('schritt', 4, 'Verbinden und prüfen', 'Klicke in condooOS auf <span class="ui">Verbinden</span>. Die Domain erscheint in der Liste mit dem Status <b>Ausstehend</b>. Sobald dein DNS-Eintrag weltweit bekannt ist (oft Minuten, manchmal bis zu 24 Stunden), klicke in der Zeile auf das <b>Häkchen</b> zum Prüfen – oder oben auf <span class="ui">Alle prüfen</span>. Klappt es, wechselt der Status auf <b>Aktiv</b>. Ein Abzeichen in der Zeile zeigt außerdem, ob SSL (https) aktiv ist.'),
+        ('tipp', 'Status bleibt auf „Ausstehend“ oder „Fehler“? Prüfe beim Domain-Anbieter, ob der Eintrag genau stimmt (keine Tippfehler, kein Punkt zu viel) und ob ein alter Eintrag für dieselbe Adresse noch im Weg ist.'),
+    ],
+    faq=[
+        ('Kann ich das Ziel später ändern?', 'Ja. In der Liste der verbundenen Hostnamen hat jede Zeile eine eigene Auswahl „Verweist auf“. Dort leitest du die Adresse z.&nbsp;B. auf eine neue Website um, ohne den DNS-Eintrag zu ändern.'),
+        ('Was ist der Unterschied zwischen „Nicht routen“ und „Trennen“?', '<b>Nicht routen</b> entfernt nur das Ziel – die Domain bleibt verbunden. <b>Trennen</b> (Papierkorb) entfernt sie ganz aus der Liste; danach musst du sie neu hinzufügen.'),
+        ('Geht das auch direkt im Funnel?', 'Ja. In den Funnel-Einstellungen (Zahnrad) kannst du ebenfalls eine eigene Domain hinterlegen – siehe <a href="../funnel-erstellen/">Einen Funnel erstellen</a>.'),
+    ],
+    weiter=[('integrationen/', 'Weiter', 'Integrationen: andere Dienste anbinden')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='integrationen', kurz='Integrationen',
+    seitentitel='Integrationen in condooOS: Gmail, Bewertungen, Facebook und mehr anbinden',
+    titel='<span>Integrationen</span>: andere Dienste anbinden',
+    beschreibung='Welche Dienste du mit condooOS verbinden kannst – E-Mail, Bewertungsportale, Facebook-Lead-Ads, Tracking, Social Media – und wo du sie findest.',
+    lead='condooOS spricht mit vielen anderen Diensten: E-Mails über dein Gmail versenden, Google-Bewertungen einsammeln oder Facebook-Leads direkt ins CRM holen. Alle Verbindungen findest du an einer Stelle.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Einstellungen', 'Für Admins'],
+    inhalt=[
+        ('schritt', 1, 'Integrationen öffnen', 'Gehe zu <span class="ui">Einstellungen</span> und klicke oben auf <span class="ui">Entwickler</span> – die Seite <b>Integrationen</b> öffnet sich. Die Dienste sind in Reitern sortiert.'),
+        ('bild', '01-uebersicht.jpg', 'Seite Integrationen mit den Reitern', [[18.0, 17.6, 80.0, 6.4], [30.8, 1.6, 6.0, 4.0]]),
+        ('schritt', 2, 'Welche Dienste gibt es?', '<b>Zahlungen:</b> Stripe, PayPal und weitere Zahlungsanbieter.<br>'
+            '<b>Kommunikation:</b> eigene E-Mail-Domain (CRM-Mail), Gmail, eigener SMTP/IMAP-Server, SendGrid, Mailgun, Slack, Facebook Messenger und Instagram-Direktnachrichten.<br>'
+            '<b>Lead-Formulare:</b> Facebook Lead Ads.<br>'
+            '<b>Reviews:</b> Google-Unternehmensprofil, Facebook, Yelp, Trustpilot.<br>'
+            '<b>Konto-Importer:</b> Umzug von HighLevel.<br>'
+            '<b>Tracking:</b> Facebook Conversions API, Google Analytics.<br>'
+            '<b>Social:</b> YouTube, Facebook-Beiträge, Instagram-Posting.<br>'
+            '<b>Weitere Apps:</b> Google Sheets.'),
+        ('bild', '02-kommunikation.jpg', 'Reiter Kommunikation mit CRM-Mail, Gmail und Slack', [[28.2, 18.0, 9.6, 3.8], [18.0, 28.6, 25.4, 54.6], [45.0, 28.6, 25.4, 54.6]]),
+        ('schritt', 3, 'Einen Dienst verbinden', 'Klicke auf der Karte des Dienstes auf <span class="ui">Verbinden</span>, <span class="ui">Hinzufügen</span> oder <span class="ui">Connect</span>. Meist öffnet sich ein Fenster des Anbieters (z.&nbsp;B. Google), in dem du dich anmeldest und condooOS den Zugriff erlaubst. Bei manchen Diensten trägst du stattdessen einen Schlüssel ein, den du beim Anbieter erzeugst. Karten mit <b>Demnächst</b> sind noch nicht verfügbar.'),
+        ('hinweis', 'Verbinde nur Konten, die dir bzw. deiner Firma gehören, und gib dabei nur die Rechte frei, die wirklich nötig sind. Schlüssel und Passwörter teilst du nie per E-Mail oder Chat.'),
+        ('schritt', 4, 'Von HighLevel umziehen', 'Kommst du von HighLevel? Im Reiter <span class="ui">Konto-Importer</span> verbindest du dein altes Konto und holst <b>Kontakte, Pipelines und Konversationen</b> nach condooOS.'),
+        ('bild', '03-importer.jpg', 'Konto-Importer für HighLevel', [[18.0, 28.6, 25.6, 17.4]]),
+    ],
+    faq=[
+        ('Was ist der Unterschied zwischen CRM-Mail und Gmail?', 'Mit <b>CRM-Mail</b> verschickst du E-Mails über deine eigene Domain direkt aus condooOS (dafür sind DNS-Einträge nötig). Mit <b>Gmail</b> verbindest du dein bestehendes Google-Postfach und sendest darüber.'),
+        ('Wo verbinde ich meinen Google- oder Outlook-Kalender?', 'Das machst du in deinem persönlichen Profil – siehe <a href="../arbeitszeiten-kalender/">Arbeitszeiten &amp; Kalender verbinden</a>.'),
+    ],
+    weiter=[('einstellungen-ueberblick/', 'Überblick', 'Die Einstellungen im Überblick')],
+))
+
+if __name__ == '__main__':
+    for a in ARTIKEL:
+        bauen(a, WURZEL)

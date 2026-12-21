@@ -1,0 +1,24 @@
+# condooOS Hilfe-Center (geplant: hilfe.condoo.io)
+
+Reines HTML, kein Server-Code nötig. Noch NICHT online – Hochladen/Domain vorher mit Marco klären.
+
+- `index.html` – Startseite: Suche (sucht in Titel, Text, Stichworten), 12 Themen-Kacheln, „Neue Anleitungen“.
+  Direktlinks: `hilfe.condoo.io/#crm` (Thema) oder `/#suche=kontakt`.
+- `assets/artikel.js` – Liste aller Themen + Artikel. **Neuer Artikel = ein Eintrag hier**, dann erscheint er in Suche und Kategorien.
+- `assets/hilfe.css` – gemeinsame CI (von condoo.io): Space Grotesk, Blau #2a4dd1, Verlauf Blau → Himmelblau → Türkis.
+  Hell + Dunkel: folgt dem Gerät, Umschalter oben (merkt sich die Wahl). Logo wechselt automatisch (condooos-logo.svg / condooos-logo-light.svg).
+- `assets/hilfe.js` – Umschalter Hell/Dunkel.
+- Ein Artikel pro Ordner: `<thema>/index.html` + `bilder/` + Video `<thema>.mp4`. Vorlage: `kontakt-anlegen/`.
+- Videos entstehen in `Videos/NN_condooOS-Hilfe-…` (Vorlage Projekt 39), `mix.sh` kopiert das fertige Video in den Artikel-Ordner.
+
+Lokal ansehen: im Ordner `python3 -m http.server 8772`, dann http://127.0.0.1:8772/
+
+## Werkzeug (Ordner `werkzeug/`)
+- `vorlage.py` – gemeinsame Artikel-Vorlage (Kopf, Hero, Schritte, Bilder mit Markierungen, Tipp/Wichtig, FAQ, „Wie geht es weiter?“).
+- Ein Skript pro Kategorie – Texte IMMER dort ändern, dann neu bauen (überschreibt die index.html der Ordner):
+  `erste_schritte.py` (7), `crm.py` (7), `pipelines.py` (3), `kalender.py` (2), `formulare.py` (2), `webseiten.py` (3), `automatisierungen.py` (2), `ki_agenten.py` (2), `konto.py` (3), `posteingang.py` (3), `marketing.py` (1; QR-Code-Artikel zurückgestellt, Bilder liegen in qr-code-erstellen/bilder).
+  Beispiel: `python3 werkzeug/crm.py`
+- `kontakte-importieren/beispiel-import.csv` – Vorlage zum Herunterladen für Leser.
+- `abdecken.py` – private Daten in Screenshots übermalen: `python3 werkzeug/abdecken.py bild.jpg x0 y0 x1 y1 "Ersatztext"`.
+- Markierungen: `[links, oben, breite, höhe]` in Prozent des 1280×720-Screenshots.
+- In `assets/artikel.js` steuert `reihe` die Reihenfolge innerhalb einer Kategorie; die letzten 6 Einträge erscheinen unter „Neue Anleitungen“.
