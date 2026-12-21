@@ -16,7 +16,7 @@ Lokal ansehen: im Ordner `python3 -m http.server 8772`, dann http://127.0.0.1:87
 ## Werkzeug (Ordner `werkzeug/`)
 - `vorlage.py` – gemeinsame Artikel-Vorlage (Kopf, Hero, Schritte, Bilder mit Markierungen, Tipp/Wichtig, FAQ, „Wie geht es weiter?“).
 - Ein Skript pro Kategorie – Texte IMMER dort ändern, dann neu bauen (überschreibt die index.html der Ordner):
-  `erste_schritte.py` (7), `crm.py` (7), `pipelines.py` (3), `kalender.py` (2) + `kalender2.py` (6), `formulare.py` (2), `webseiten.py` (3), `automatisierungen.py` (2), `ki_agenten.py` (2), `konto.py` (3), `posteingang.py` (3), `marketing.py` (1) + `marketing2.py` (5; QR-Code-Artikel zurückgestellt wegen Listenfehler, Bilder liegen in qr-code-erstellen/bilder; Broadcasts gehören zu Runde 2).
+  `erste_schritte.py` (7), `crm.py` (7), `pipelines.py` (3), `kalender.py` (2) + `kalender2.py` (6), `formulare.py` (2) + `formulare2.py` (5: Checkout, Verwalten, Gestalten & Logik, Gespeicherte Felder, Signaturen; Checkout ohne Produkt-Bild, weil das Produktnamen-Feld in condooOS sich sofort leert – Bild nachreichen, wenn behoben), `webseiten.py` (3), `automatisierungen.py` (2), `ki_agenten.py` (2), `konto.py` (3), `posteingang.py` (3), `marketing.py` (1) + `marketing2.py` (5; QR-Code-Artikel zurückgestellt wegen Listenfehler, Bilder liegen in qr-code-erstellen/bilder; Broadcasts gehören zu Runde 2).
   Beispiel: `python3 werkzeug/crm.py`
 - `kontakte-importieren/beispiel-import.csv` – Vorlage zum Herunterladen für Leser.
 - `abdecken.py` – private Daten in Screenshots übermalen: `python3 werkzeug/abdecken.py bild.jpg x0 y0 x1 y1 "Ersatztext"`.
