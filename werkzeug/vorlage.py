@@ -82,8 +82,13 @@ def bauen(a, wurzel):
     pills = ''.join(f'<span class="pill">{p}</span>' for p in a['pills'])
     out = KOPF.format(pills=pills, **{k: a[k] for k in (
         'seitentitel', 'beschreibung', 'kat_id', 'kat_name', 'kurz', 'titel', 'lead')})
+    # Video automatisch einbinden, sobald <ordner>/<ordner>.mp4 existiert (Videoserie Projekt 40)
+    if not a.get('video') and os.path.exists(os.path.join(wurzel, a['ordner'], a['ordner'] + '.mp4')):
+        a['video'] = a['ordner'] + '.mp4'
     if a.get('video'):
-        out += f'  <div class="video">\n    <video src="{a["video"]}" controls preload="metadata"></video>\n  </div>\n\n'
+        bild = next((b[1] for b in a['inhalt'] if b[0] == 'bild'), None)
+        poster = f' poster="bilder/{bild}"' if bild and '/' not in bild else ''
+        out += f'  <div class="video">\n    <video src="{a["video"]}" controls preload="metadata"{poster}></video>\n  </div>\n\n'
     out += ''.join(block(b) for b in a['inhalt'])
     if a.get('faq'):
         out += '\n  <h2>Häufige Fragen</h2>\n  <dl class="faq">\n'
