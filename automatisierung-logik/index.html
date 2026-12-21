@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bedingung, Warten, A/B-Test – die Logik-Bausteine in condooOS-Automatisierungen – condooOS Hilfe</title>
+<meta name="description" content="So steuerst du in condooOS-Automatisierungen, wann und für wen etwas passiert: Bedingung (Wenn/Sonst), Warten, Auf Antwort warten, A/B-Test, Ratenbegrenzung und weitere Logik-Bausteine.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#automation">Automatisierungen</a> › Logik-Bausteine</div>
+  <h1>Bedingungen, Warten &amp; <span>Logik</span></h1>
+  <p class="lead">Mit Logik-Bausteinen wird aus einer einfachen Kette ein kluger Ablauf: Er wartet, prüft etwas und geht je nach Ergebnis einen anderen Weg.</p>
+  <div class="meta"><span class="pill">⏱ ca. 6 Minuten</span><span class="pill">Bereich: Automatisierungen</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="step"><div class="num">1</div><div>
+    <h3>Die Logik-Bausteine finden</h3>
+    <p>Öffne eine Automatisierung und klicke oben links auf das <b>Seitenleisten-Symbol</b>. Wechsle auf den Reiter <span class="ui">Logik</span>. Ziehe einen Baustein auf die Fläche oder klicke ihn an – er wird dann am Ende des Ablaufs angehängt.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-palette.jpg" alt="Seitenleiste mit Reiter Logik und allen Logik-Bausteinen" loading="lazy">
+    <span class="mark" style="left:6.9%;top:6.9%;width:6.2%;height:3.8%"></span>
+    <span class="mark" style="left:1.1%;top:44.7%;width:17.8%;height:50.6%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Ziehe einen Baustein auf eine bestehende Verbindungslinie und halte ihn kurz dort – dann wird er automatisch zwischen die beiden Schritte eingefügt.</div>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Bedingung (Wenn/Sonst)</h3>
+    <p>Die <b>Bedingung</b> prüft etwas und teilt den Ablauf in zwei Wege: <b>Wahr</b> (grüner Punkt) und <b>Falsch</b> (roter Punkt). Rechts stellst du ein:<br>• <b>Eigenschaft</b> – was geprüft wird, z.&nbsp;B. Tags, E-Mail, ein eigenes Kontaktfeld, der Status in einer Pipeline, ein Kurs oder eine Mitgliedschaft,<br>• <b>Operator</b> – gleich, ungleich, enthält, enthält nicht, beginnt mit, endet mit, ist gesetzt, ist nicht gesetzt,<br>• <b>Wert</b> – womit verglichen wird, z.&nbsp;B. der Tag „Kunde“.<br>Mit <span class="ui">Bedingung hinzufügen</span> prüfst du mehrere Dinge auf einmal – verbunden mit <b>UND</b> (alle müssen stimmen) oder <b>ODER</b> (eines reicht).</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-bedingung.jpg" alt="Bedingung mit Eigenschaft Tags, Operator Enthält und Wert Kunde" loading="lazy">
+    <span class="mark" style="left:77.9%;top:41.8%;width:19.9%;height:24.9%"></span>
+    <span class="mark" style="left:46.0%;top:66.7%;width:8.0%;height:3.5%"></span>
+    <span class="mark" style="left:77.9%;top:73.9%;width:19.9%;height:9.7%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Verbinde <b>beide</b> Ausgänge – Wahr und Falsch – mit einem nächsten Schritt. Soll auf einem Weg nichts mehr passieren, hänge dort den Baustein <b>Flow verlassen</b> an.</div>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Mehrere Wege mit „Verzweigung hinzufügen“</h3>
+    <p>Brauchst du mehr als zwei Wege (z.&nbsp;B. je nach Quelle des Kontakts), klicke in der Bedingung oben auf <span class="ui">Verzweigung hinzufügen</span>. Jede Verzweigung bekommt eigene Kriterien und einen eigenen Ausgang.</p>
+  </div></div>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Warten</h3>
+    <p>Der Baustein <b>Warten</b> hält den Ablauf an. Unter <b>Wartetyp</b> wählst du:<br>• <b>Dauer</b> – z.&nbsp;B. 2 Tage, 3 Stunden oder 30 Minuten,<br>• <b>Random duration / Random time</b> – eine zufällige Dauer oder Uhrzeit, damit Nachrichten natürlicher wirken,<br>• <b>Bestimmtes Datum</b> oder <b>Bestimmter Tag</b> – bis zu einem festen Termin oder Wochentag,<br>• <b>Vor Kalenderbuchung</b> – z.&nbsp;B. bis 24 Stunden vor dem gebuchten Termin,<br>• <b>Auf Feldinhalt warten</b> – bis ein Kontaktfeld ausgefüllt ist.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-warten.jpg" alt="Schritt Warten mit Wartetyp Dauer, 2 Tage" loading="lazy">
+    <span class="mark" style="left:77.8%;top:27.4%;width:20.6%;height:27.2%"></span>
+  </figure>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Auf Antwort oder Link-Klick warten</h3>
+    <p><b>Auf Antwort warten</b> pausiert, bis der Kontakt per SMS oder WhatsApp antwortet. Mit <span class="ui">Schlüsselwort-Zweig hinzufügen</span> leitest du je nach Antwort weiter (z.&nbsp;B. „JA“ oder „STOP“). Kommt keine Antwort, geht es nach der eingestellten Zeit über den Ausgang <b>Zeitüberschreitung</b> weiter.<br><b>Auf Link-Klick warten</b> geht erst weiter, wenn der Kontakt auf einen Link in deiner Nachricht klickt – oder nach der Zeitüberschreitung.</p>
+  </div></div>
+  <div class="step"><div class="num">6</div><div>
+    <h3>A/B-Test, Zufällige Route und Ziel</h3>
+    <p>Mit <b>A/B Split</b> testest du zwei (oder mehr) Varianten gegeneinander, z.&nbsp;B. zwei verschiedene Nachrichten. Lege fest, wie viel Prozent der Kontakte welche Variante bekommen. Ein <b>Goal</b>-Schritt (Ziel) dahinter zählt, welche Variante besser funktioniert. Mit <b>Automatic winner</b> bekommt die bessere Variante nach einer bestimmten Zahl von Kontakten automatisch alle weiteren.<br>Die <b>Zufällige Route</b> verteilt Kontakte nach Prozent auf mehrere Wege – ganz ohne Auswertung.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-ab-split.jpg" alt="A/B Split mit zwei Varianten zu je 50 Prozent" loading="lazy">
+    <span class="mark" style="left:77.8%;top:44.2%;width:19.9%;height:26.1%"></span>
+    <span class="mark" style="left:77.8%;top:87.2%;width:19.9%;height:2.6%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Speicherst du den Ablauf, während ein A/B-Test läuft, wird der Test beendet.</div>
+  <div class="step"><div class="num">7</div><div>
+    <h3>Weitere Bausteine</h3>
+    <p>• <b>Ratenbegrenzung</b> – begrenzt, wie oft ein Schritt insgesamt pro Sekunde/Minute/Stunde/Tag oder pro Kontakt laufen darf,<br>• <b>Mathematischer Ausdruck</b> – rechnet mit Zahlen (z.&nbsp;B. Punkte addieren) und speichert das Ergebnis in einem Kontaktfeld,<br>• <b>Zum Flow hinzufügen</b> – schickt den Kontakt in eine andere Automatisierung,<br>• <b>Flow verlassen</b> – beendet den Ablauf an dieser Stelle.</p>
+  </div></div>
+  <div class="step"><div class="num">8</div><div>
+    <h3>Wichtig: richtig speichern</h3>
+    <p>Mit <span class="ui">Speichern</span> unten im Schritt übernimmst du die Einstellung nur auf der Fläche. Damit sie wirklich gesichert ist, öffne danach oben rechts das <b>Speichern-Menü</b> und wähle <span class="ui">Als Entwurf speichern</span> oder <span class="ui">Save &amp; Publish Live</span>.</p>
+  </div></div>
+  <div class="tipp hinweis"><b>Wichtig:</b> Lädst du die Seite neu, ohne die ganze Automatisierung zu speichern, sind deine Änderungen an den Schritten weg.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Was passiert, wenn ein Kontakt die Automatisierung zweimal auslöst?</dt>
+    <dd>Das stellst du in der Bedingung unten unter <b>Wenn bereits in diesem Flow</b> ein: jedes Mal neu starten, die aktuelle Position behalten oder von vorne beginnen.</dd>
+    <dt>Kann ich nach einem eigenen Feld fragen?</dt>
+    <dd>Ja. In der Bedingung stehen unter Eigenschaft auch alle deine eigenen Kontaktfelder – zum Beispiel Antworten aus einem Formular.</dd>
+    <dt>Wie teste ich, ob der richtige Weg genommen wird?</dt>
+    <dd>Mit einem Testlauf ohne echte Folgen – siehe <a href="../automatisierung-testen/">Automatisierung testen</a>.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../automatisierung-testen/"><small>Weiter</small><b>Automatisierung testen, Versionen und Statistik</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>
