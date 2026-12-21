@@ -68,6 +68,18 @@ window.HILFE_ARTIKEL = [
   { url:'ki-agent-erstellen/', titel:'Deinen ersten KI-Agenten erstellen', kat:'ki', reihe:1, dauer:'8 Min.', video:false,
     text:'Agent aus Vorlage bauen, Anweisungen schreiben, Werkzeuge freigeben und im Test-Chat prüfen.',
     stichworte:'ki agent chatbot bot kundenservice vorlage prompt anweisungen kanäle werkzeuge tools testen sandbox stimme telefon offline aktiv assistent aria' },
+  { url:'ki-agent-werkzeuge/', titel:'Was dein Agent tun darf (Werkzeuge)', kat:'ki', reihe:3, dauer:'4 Min.', video:false,
+    text:'Termine prüfen und buchen, Kontakte anlegen – und den Agenten auf bestimmte Kalender beschränken.',
+    stichworte:'ki agent werkzeuge tools termin buchen verfügbarkeit kalender kontakt anlegen formular rechte erlauben beschränken destructive' },
+  { url:'ki-agent-erreichbarkeit/', titel:'Kanäle, Erreichbarkeit & online schalten', kat:'ki', reihe:4, dauer:'4 Min.', video:false,
+    text:'Website-Chat oder Telefon, rund um die Uhr oder nur nach Feierabend – und den Agenten live schalten.',
+    stichworte:'ki agent kanal chat telefon nummer zeiten öffnungszeiten feierabend nachts 24 stunden online offline live schalten ordner liste' },
+  { url:'ki-agent-stimme/', titel:'Stimme & Sprach-Orb', kat:'ki', reihe:5, dauer:'5 Min.', video:false,
+    text:'Stimme wählen, mit Mikrofon testen und den sprechenden Orb auf der Website einbinden.',
+    stichworte:'ki agent stimme voice sprache sprechen telefon orb kugel website einbinden code sprachtest mikrofon' },
+  { url:'ki-assistent/', titel:'Dein KI-Assistent im Konto', kat:'ki', reihe:6, dauer:'4 Min.', video:false,
+    text:'Fragen zu Kontakten, Terminen und Pipeline stellen – und Name, Persönlichkeit und Aussehen anpassen.',
+    stichworte:'ki assistent aria frage fragen zusammenfassen termine pipeline follow up entwurf orb persönlichkeit whatsapp telegram' },
 
   /* Automatisierungen */
   { url:'automatisierung-verlauf/', titel:'Automatisierung einschalten & Verlauf prüfen', kat:'automation', reihe:2, dauer:'3 Min.', video:false,
