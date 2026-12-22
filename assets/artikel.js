@@ -16,6 +16,7 @@ window.HILFE_KATEGORIEN = [
   { id:'webseiten',    bereich:'nutzer', name:'Webseiten & Sitebuilder',   text:'Websites, Funnels, Kurse, Webinare und Communitys',                icon:'globe' },
   { id:'formulare',    bereich:'nutzer', name:'Formulare',                 text:'Formulare, Checkout, Logik, Felder und Signaturen',           icon:'form' },
   { id:'automation',   bereich:'nutzer', name:'Automatisierungen',         text:'Abläufe, die von selbst laufen',                       icon:'bolt' },
+  { id:'praxis',       bereich:'nutzer', name:'Automationen in der Praxis', text:'Fertige Abläufe Schritt für Schritt nachbauen',         icon:'bolt' },
   { id:'ki',           bereich:'nutzer', name:'KI-Agenten',                text:'Chat- und Sprach-Agenten einrichten',                  icon:'bot' },
   { id:'konto',        bereich:'nutzer', name:'Konto & Einstellungen',     text:'Team, Rechte, Domains, Datenschutz',                   icon:'gear' },
   { id:'wl-marke',     bereich:'white-label', name:'Marke & Design',        text:'Firmenname, Logos, Farben und Anmeldeseite',            icon:'palette' },
@@ -269,6 +270,11 @@ window.HILFE_ARTIKEL = [
   { url:'double-opt-in-einrichten/', titel:'Double-Opt-in einrichten', kat:'automation', reihe:8, dauer:'6 Min.', video:true,
     text:'Newsletter-Anmeldungen per E-Mail bestätigen lassen: Liste, Bestätigungsmail und beide Wege danach.',
     stichworte:'double opt-in doppelt opt in doi newsletter anmeldung bestätigen bestätigungsmail bestätigungslink einwilligung dsgvo liste opt-in-liste abmelden flow' },
+
+  /* Automationen in der Praxis */
+  { url:'webhook-empfangen/', titel:'Daten per Webhook empfangen', kat:'praxis', reihe:1, dauer:'7 Min.', video:true,
+    text:'Daten aus Shop, Zapier, Make und anderen Tools empfangen und daraus Kontakte anlegen.',
+    stichworte:'webhook eingehend inbound empfangen url zapier make shop schnittstelle api json payload daten übernehmen externes tool verbinden 404 secret bearer' },
 
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
