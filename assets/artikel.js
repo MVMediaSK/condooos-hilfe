@@ -18,7 +18,8 @@ window.HILFE_KATEGORIEN = [
   { id:'automation',   bereich:'nutzer', name:'Automatisierungen',         text:'Abläufe, die von selbst laufen',                       icon:'bolt' },
   { id:'ki',           bereich:'nutzer', name:'KI-Agenten',                text:'Chat- und Sprach-Agenten einrichten',                  icon:'bot' },
   { id:'konto',        bereich:'nutzer', name:'Konto & Einstellungen',     text:'Team, Rechte, Domains, Datenschutz',                   icon:'gear' },
-  { id:'wl-marke',     bereich:'white-label', name:'Marke & Design',        text:'Firmenname, Logos, Farben und Anmeldeseite',            icon:'palette' }
+  { id:'wl-marke',     bereich:'white-label', name:'Marke & Design',        text:'Firmenname, Logos, Farben und Anmeldeseite',            icon:'palette' },
+  { id:'wl-tarife',    bereich:'white-label', name:'Tarife & Funktionen',   text:'Preise festlegen, Funktionen freischalten, Aufschläge',   icon:'layers' }
 ];
 window.HILFE_ARTIKEL = [
   { url:'kontakt-anlegen/', titel:'Einen neuen Kontakt anlegen', kat:'crm', reihe:1, dauer:'1 Min.', video:true,
@@ -285,5 +286,17 @@ window.HILFE_ARTIKEL = [
     stichworte:'white label menü navigation seitenleiste sidebar reihenfolge umbenennen ausblenden symbol icon trennlinie sortieren' },
   { url:'white-label-menue-links/', titel:'Eigene Menü-Links hinzufügen', kat:'wl-marke', reihe:6, dauer:'3 Min.', video:true,
     text:'Tutorial-Seite, externes Tool oder Bilderdatenbank ins Menü bringen – im System oder in neuem Tab.',
-    stichworte:'white label menü link custom menu eigener link iframe externes tool tutorial seite bilderdatenbank neuer tab einbinden' }
+    stichworte:'white label menü link custom menu eigener link iframe externes tool tutorial seite bilderdatenbank neuer tab einbinden' },
+  { url:'white-label-tarif-anlegen/', titel:'Tarif anlegen und Preis festlegen', kat:'wl-tarife', reihe:1, dauer:'5 Min.', video:true,
+    text:'Eigenen Tarif anlegen: Preis, Währung, Laufzeit, Testphase und Steuer.',
+    stichworte:'white label tarif plan preis anlegen erstellen währung euro testphase monatlich jährlich steuer mwst abo paket' },
+  { url:'white-label-tarif-region/', titel:'Server, Guthaben und Sichtbarkeit', kat:'wl-tarife', reihe:2, dauer:'5 Min.', video:false,
+    text:'EU-Server, Sprache, Startguthaben, Weiterverkauf und Updates im Tarif einstellen.',
+    stichworte:'white label tarif server eu1 us1 region sprache guthaben wallet startguthaben weiterverkauf reseller unterkonten updates sichtbar' },
+  { url:'white-label-tarif-funktionen/', titel:'Funktionen im Tarif freischalten', kat:'wl-tarife', reihe:3, dauer:'15 Min.', video:false,
+    text:'Ganze Bereiche oder einzelne Funktionen für deine Kunden ein- und ausschalten.',
+    stichworte:'white label tarif funktionen freischalten features bereiche sperren aktivieren planfunktionen einzeln paket' },
+  { url:'white-label-tarif-aufschlaege/', titel:'Aufschläge auf Nutzungskosten', kat:'wl-tarife', reihe:4, dauer:'10 Min.', video:false,
+    text:'An E-Mail, SMS, Telefon und KI mitverdienen: Multiplikator, Festbetrag, Inklusivmenge.',
+    stichworte:'white label tarif aufschlag markup rebilling nutzungskosten verbrauch multiplikator festbetrag inklusive email sms ki verdienen' }
 ];

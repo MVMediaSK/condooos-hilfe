@@ -1,0 +1,151 @@
+"""Bereich „White Label“ – Kategorie „Tarife & Funktionen“.
+Neu bauen: python3 werkzeug/wltarife.py"""
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from vorlage import bauen
+
+WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+K = dict(kat_id='wl-tarife', kat_name='Tarife &amp; Funktionen')
+ARTIKEL = []
+
+ARTIKEL.append(dict(K,
+    ordner='white-label-tarif-anlegen', kurz='Tarif anlegen und Preis festlegen',
+    seitentitel='Eigenen Tarif in condooOS anlegen: Preis, Laufzeit, Testphase und Steuer',
+    titel='<span>Tarif anlegen</span> und Preis festlegen',
+    beschreibung='So legst du als White-Label-Partner deinen ersten eigenen Tarif an: Name, Preis, Währung, Abrechnungszeitraum, kostenlose Testphase und Steuer.',
+    lead='Mit Tarifen bestimmst du, was deine Kunden bezahlen und was sie dafür bekommen. In dieser Anleitung legst du den Tarif und seinen Preis an. Danach folgen Server, Guthaben und Funktionen.',
+    pills=['⏱ ca. 5 Minuten', 'Bereich: Einstellungen', 'Für White-Label-Partner'],
+    inhalt=[
+        ('html', '  <p><b>So hängt alles zusammen:</b></p>\n  <ul>\n    <li><b>Tarif:</b> Was hat dein Kunde gekauft? Er legt Preis, Server, Guthaben und Funktionen fest.</li>\n    <li><b>Rolle:</b> Was darf eine einzelne Person im Kundenkonto davon benutzen?</li>\n    <li><b>Kundenkonto:</b> Hier kommt beides zusammen. Jedes Konto bekommt einen Tarif und mindestens eine Person mit einer Rolle.</li>\n  </ul>'),
+        ('schritt', 1, 'Tarife öffnen', 'Klicke links auf <span class="ui">Einstellungen</span>, dann oben auf <span class="ui">Benutzer &amp; Zugriff</span> › <span class="ui">Tarife</span>. Im System heißt die Seite auch „Pläne“. Klicke oben rechts auf <span class="ui">Neuer Plan</span>.'),
+        ('bild', '01-oeffnen.jpg', 'Seite Pläne mit dem Knopf Neuer Plan', [[21.4, 1.5, 11.0, 3.6], [89.0, 8.7, 9.2, 4.6]]),
+        ('schritt', 2, 'Name und Beschreibung eintragen', 'Gib deinem Tarif einen klaren Namen und schreibe kurz dazu, für wen er gedacht ist. Klicke auf <span class="ui">Plan speichern</span>. Danach öffnet sich der Tarif-Editor von allein.'),
+        ('bild', '02-name.jpg', 'Fenster Neuen Plan erstellen mit Name und Beschreibung', [[67.7, 16.8, 30.9, 17.6], [83.4, 91.5, 14.7, 5.0]]),
+        ('schritt', 3, 'Preis, Währung und Testphase', 'Stelle zuerst die <b>Währung des Tarifs</b> auf <b>EUR</b>. Ein neuer Tarif startet immer mit US-Dollar. Trage dann links den <b>Planpreis</b> ein. Möchtest du eine kostenlose Testphase anbieten, schalte sie ein und gib die Anzahl der <b>Tage</b> an.'),
+        ('bild', '03-preis.jpg', 'Tarifpreis 97 Euro, Währung Euro und 14 Tage Testphase', [[2.5, 33.3, 74.1, 4.8], [2.5, 44.6, 46.5, 8.0]]),
+        ('schritt', 4, 'Abrechnungszeitraum wählen', 'Rechts neben der Währung legst du fest, wie oft abgerechnet wird: <b>Wochen</b>, <b>Monate</b>, <b>Jahre</b> oder <b>Einmalig</b>. Mit der Zahl davor bestimmst du den Abstand, z.&nbsp;B. „alle 3 Monate“. Unter <b>Anzahl der Zahlungen</b> bedeutet <b>0</b>: Der Tarif läuft unbegrenzt weiter.'),
+        ('bild', '04-zeitraum.jpg', 'Auswahl des Zeitraums mit Wochen, Monate, Jahre und Einmalig', [[77.0, 33.3, 15.7, 20.9], [2.5, 38.7, 22.0, 4.3]]),
+        ('tipp', 'Für einen Jahrestarif legst du einen zweiten Tarif an. Dupliziere dazu einfach deinen fertigen Monatstarif und ändere nur Name, Preis und Zeitraum.'),
+        ('schritt', 5, 'Steuer einstellen', 'Lass <b>Steuerpflichtig</b> eingeschaltet, wenn auf deinen Preis Steuer anfällt. Ist <b>Inkl. MwSt.</b> ausgeschaltet, ist dein Preis ein <b>Nettopreis</b>, und die Steuer kommt an der Kasse dazu. Schaltest du es ein, ist die Steuer im Preis schon enthalten.'),
+        ('bild', '05-steuer.jpg', 'Steuer-Einstellungen mit Steuerpflichtig und Inkl. MwSt.', [[1.5, 57.0, 96.1, 23.7]]),
+        ('hinweis', 'Welche Einstellung für dich richtig ist, hängt von deinem Unternehmen und deinen Kunden ab. Kläre das im Zweifel mit deiner Steuerberatung.'),
+        ('schritt', 6, 'Speichern', 'Klicke oben rechts auf <span class="ui">Save</span>. Solange dort <b>Ungespeicherte Änderungen</b> steht, ist noch nichts übernommen. Nach dem Speichern erscheint kurz die Meldung <b>Gespeichert</b>.'),
+        ('bild', '06-speichern.jpg', 'Meldung Gespeichert oben rechts im Tarif-Editor', [[76.2, 2.6, 22.4, 6.1]]),
+        ('schritt', 7, 'Tarif in der Liste prüfen', 'Mit dem <b>Pfeil</b> oben links kommst du zurück zur Übersicht. Dort siehst du Preis, Sichtbarkeit und die Anzahl der Funktionen. Rechts kannst du einen Tarif <b>duplizieren</b>, <b>bearbeiten</b> oder <b>löschen</b>.'),
+        ('bild', '07-liste.jpg', 'Der neue Tarif Stark Business in der Übersicht', [[18.0, 44.8, 80.0, 5.7]]),
+    ],
+    faq=[
+        ('Welche Währung ist die richtige?', 'Die Währung, in der deine Kunden bezahlen sollen. Für Deutschland, Österreich und viele andere Länder in Europa ist das der Euro.'),
+        ('Kann ich den Preis später ändern?', 'Ja. Bestehende Kunden behalten ihren bisherigen Preis, solange du <b>Auch Unterkonten aktualisieren, die bereits diesen Tarif nutzen</b> ausgeschaltet lässt.'),
+        ('Kann ich einen gelöschten Tarif zurückholen?', 'Nein. Dupliziere ihn vorher, wenn du dir nicht sicher bist, oder blende ihn stattdessen aus.'),
+        ('Ist mein Tarif jetzt fertig?', 'Noch nicht ganz. Stelle als Nächstes unbedingt den Server und die Sprache ein und schalte danach die Funktionen frei.'),
+    ],
+    weiter=[('white-label-tarif-region/', 'Nächster Schritt', 'Server, Guthaben und Sichtbarkeit'), ('white-label-tarif-funktionen/', 'Danach', 'Funktionen im Tarif freischalten')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='white-label-tarif-region', kurz='Server, Guthaben und Sichtbarkeit',
+    seitentitel='Tarif in condooOS einstellen: EU-Server, Guthaben, Weiterverkauf, Updates',
+    titel='Tarif einstellen: <span>Server, Guthaben, Sichtbarkeit</span>',
+    beschreibung='So stellst du im Tarif den EU-Server, die Sprache, das Startguthaben, den Weiterverkauf und die Sichtbarkeit richtig ein.',
+    lead='Nach dem Preis kommen die Einstellungen, die für jedes neue Kundenkonto gelten. Die wichtigste davon ist der Server: Er bestimmt, wo die Daten deiner Kunden liegen.',
+    pills=['⏱ ca. 5 Minuten', 'Bereich: Einstellungen', 'Für White-Label-Partner'],
+    inhalt=[
+        ('schritt', 1, 'Tarif öffnen', 'Gehe zu <span class="ui">Einstellungen</span> › <span class="ui">Benutzer &amp; Zugriff</span> › <span class="ui">Tarife</span> und klicke bei deinem Tarif auf den <b>Stift</b>.'),
+        ('bild', '01-oeffnen.jpg', 'Stift-Symbol in der Tarifliste', [[93.2, 45.6, 2.4, 4.2]]),
+        ('schritt', 2, 'Server und Sprache wählen', 'Scrolle zu <b>Region &amp; Sprache-Konfiguration</b>. Stelle den <b>Server</b> auf <b>EU1</b>, damit neue Kundenkonten in der EU angelegt werden. Stelle rechts daneben die <b>Sprache</b> auf Deutsch. Die <b>Wallet-Währung</b> ist die Währung für das Guthaben deiner Kunden.'),
+        ('bild', '02-server.jpg', 'Auswahl des Servers mit AU1, EU1 und US1', [[34.4, 48.2, 30.3, 19.7]]),
+        ('hinweis', '<b>Ganz wichtig:</b> Ein neuer Tarif steht zuerst auf <b>US1</b> und auf <b>Englisch</b>. Prüfe das bei jedem neuen Tarif, bevor du den ersten Kunden anlegst.'),
+        ('schritt', 3, 'Guthaben festlegen', 'Aus seinem Guthaben (Wallet) bezahlt dein Kunde alles, was nach Verbrauch abgerechnet wird, z.&nbsp;B. E-Mails, Telefonate oder KI.<br><b>Startguthaben:</b> bekommt er einmal am Anfang.<br><b>Erneuerungsguthaben:</b> bekommt er bei jeder Verlängerung.<br><b>Max. negatives Guthaben:</b> so weit darf er ins Minus.<br>Mit dem Schalter darunter bestimmst du, ob nicht verbrauchtes Guthaben in die nächste Periode mitgenommen wird.'),
+        ('bild', '03-guthaben.jpg', 'Felder für Startguthaben, Erneuerungsguthaben und negatives Guthaben', [[1.5, 21.0, 96.1, 11.8]]),
+        ('schritt', 4, 'Weiterverkauf erlauben – oder nicht', 'Schalte <b>Weiterverkauf &amp; Unterkonten</b> nur ein, wenn dein Kunde selbst eigene Kundenkonten anlegen und abrechnen soll. Für normale Endkunden bleibt der Schalter aus.'),
+        ('bild', '04-weiterverkauf.jpg', 'Schalter Weiterverkauf und Unterkonten', [[1.5, 54.9, 96.1, 7.0]]),
+        ('schritt', 5, 'Zukünftige Aktualisierungen', 'Kommen neue Funktionen in condooOS dazu, kannst du sie automatisch freischalten lassen. <b>Alle zukünftigen Konto-Aktualisierungen</b> gilt für normale Kunden, <b>Reseller-Aktualisierungen</b> für Kunden mit eigenen Unterkonten. Funktionen, die nach Verbrauch kosten, werden nie automatisch eingeschaltet.'),
+        ('bild', '05-updates.jpg', 'Schalter für zukünftige Konto- und Reseller-Aktualisierungen', [[1.5, 64.4, 96.1, 23.9]]),
+        ('tipp', 'Willst du selbst entscheiden, was deine Kunden bekommen, lass beide Schalter aus. So kannst du neue Funktionen auch in einen teureren Tarif packen.'),
+        ('schritt', 6, 'Sichtbarkeit festlegen', 'Ist <b>In der Unterkonto-Abrechnung sichtbar</b> eingeschaltet, sehen deine Kunden diesen Tarif auf ihrer Seite <b>Plan ändern</b>. Schalte ihn aus für Tarife, die du nur persönlich vergibst, z.&nbsp;B. einen Sonderpreis.'),
+        ('bild', '06-sichtbar.jpg', 'Schalter In der Unterkonto-Abrechnung sichtbar', [[1.5, 90.8, 96.1, 7.0]]),
+        ('schritt', 7, 'Bestehende Kunden und Speichern', 'Mit <b>Auch Unterkonten aktualisieren, die bereits diesen Tarif nutzen</b> gelten geänderte Preise auch für Kunden, die den Tarif schon haben. Lässt du den Schalter aus, behalten sie ihren bisherigen Preis. Klicke zum Schluss oben rechts auf <span class="ui">Save</span>.'),
+        ('bild', '07-bestehende.jpg', 'Schalter für bestehende Unterkonten und Speichern-Knopf', [[3.6, 75.0, 91.9, 5.8], [93.4, 0.8, 5.9, 4.6]]),
+    ],
+    faq=[
+        ('Kann ein bestehendes Konto den Server wechseln?', 'Der Server im Tarif gilt für neue Konten, die mit diesem Tarif erstellt werden. Achte deshalb vor dem ersten Kunden auf die richtige Einstellung. Bei einem Konto auf dem falschen Server hilft dir der Support weiter.'),
+        ('Warum steht bei den Nutzungspreisen US-Dollar?', 'Verbrauch wird im System immer in US-Dollar berechnet und zum Tageskurs vom Guthaben deines Kunden abgezogen. Dein fester Tarifpreis in Euro ändert sich dadurch nicht.'),
+        ('Muss ich Startguthaben geben?', 'Nein, du kannst dort auch 0 eintragen. Ein kleines Startguthaben hilft aber, damit dein Kunde E-Mail oder KI gleich ausprobieren kann.'),
+    ],
+    weiter=[('white-label-tarif-funktionen/', 'Nächster Schritt', 'Funktionen im Tarif freischalten'), ('white-label-tarif-aufschlaege/', 'Danach', 'Aufschläge auf Nutzungskosten')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='white-label-tarif-funktionen', kurz='Funktionen im Tarif freischalten',
+    seitentitel='Funktionen im condooOS-Tarif freischalten: Bereiche und einzelne Rechte',
+    titel='<span>Funktionen</span> im Tarif freischalten',
+    beschreibung='So bestimmst du genau, welche Bereiche und Funktionen deine Kunden in ihrem Tarif bekommen – ganze Bereiche oder jede Funktion einzeln.',
+    lead='Hier entscheidest du, was in deinem Tarif steckt. Du kannst ganze Bereiche freischalten oder jede Funktion einzeln auswählen. So baust du z.&nbsp;B. einen günstigen Einsteiger-Tarif und einen großen Komplett-Tarif.',
+    pills=['⏱ ca. 15 Minuten', 'Bereich: Einstellungen', 'Für White-Label-Partner'],
+    inhalt=[
+        ('schritt', 1, 'Zu den Planfunktionen gehen', 'Öffne deinen Tarif unter <span class="ui">Einstellungen</span> › <span class="ui">Benutzer &amp; Zugriff</span> › <span class="ui">Tarife</span> und scrolle nach unten bis <b>Planfunktionen</b>. Jede Zeile ist ein Bereich, z.&nbsp;B. Nachrichten, Kontakte oder Kalender. In einem neuen Tarif ist fast alles ausgeschaltet.'),
+        ('bild', '01-funktionen.jpg', 'Planfunktionen mit den einzelnen Bereichen', [[1.4, 22.7, 96.4, 77.0]]),
+        ('schritt', 2, 'Ganze Bereiche freischalten', 'Setze rechts den Haken bei <b>Bereich umschalten</b>. Damit schaltest du alle Funktionen in diesem Bereich auf einmal frei. Nimmst du den Haken weg, ist der ganze Bereich wieder gesperrt.'),
+        ('bild', '02-bereiche.jpg', 'Haken bei Bereich umschalten für mehrere Bereiche', [[85.4, 24.4, 10.0, 35.8]]),
+        ('schritt', 3, 'Bereich aufklappen', 'Klicke auf den <b>kleinen Pfeil</b> ganz rechts. Jetzt siehst du jede einzelne Funktion in diesem Bereich.'),
+        ('bild', '03-aufklappen.jpg', 'Aufgeklappter Bereich Kontakte', [[94.8, 57.0, 2.6, 5.0], [1.5, 62.5, 96.1, 37.0]]),
+        ('schritt', 4, 'Einzelne Funktionen ein- und ausschalten', 'Links steht vor jeder Funktion ein Schalter unter <b>Aktiviert</b>. <b>Blau</b> heißt: Dein Kunde bekommt die Funktion. <b>Grau</b> heißt: Er bekommt sie nicht. So kannst du z.&nbsp;B. Kontakte freigeben, aber den Datenexport sperren. Bei einigen Funktionen zeigt dir das kleine <b>i</b> weitere Infos.'),
+        ('bild', '04-einzeln.jpg', 'Schalter vor jeder einzelnen Funktion im Bereich Kontakte', [[2.3, 18.4, 4.0, 75.4], [2.3, 61.3, 22.6, 5.7]]),
+        ('schritt', 5, 'Alles freischalten oder suchen', 'Für einen Komplett-Tarif klickst du auf <span class="ui">Alle aktivieren</span>. Suchst du etwas Bestimmtes, tippst du es in das <b>Suchfeld</b>. Über <b>Benutzerdefinierte Spalten</b> blendest du Spalten aus, die du nicht brauchst.'),
+        ('bild', '05-alle.jpg', 'Knopf Alle aktivieren, Suchfeld und Spaltenauswahl', [[27.8, 23.0, 43.4, 4.2]]),
+        ('tipp', 'So geht es am schnellsten: Klicke auf <b>Alle aktivieren</b> und nimm danach heraus, was nicht in den Tarif gehört. Für einen kleinen Tarif machst du es umgekehrt.'),
+        ('schritt', 6, 'Speichern', 'Klicke oben rechts auf <span class="ui">Save</span>. Erst danach gelten deine Änderungen.'),
+        ('bild', '06-speichern.jpg', 'Meldung Gespeichert nach dem Freischalten der Bereiche', [[76.2, 2.6, 22.4, 6.1]]),
+        ('schritt', 7, 'Anzahl der Funktionen prüfen', 'In der Tarif-Übersicht steht unter <b>Plan Features</b>, wie viele Funktionen ein Tarif enthält. So siehst du auf einen Blick, ob dein großer Tarif wirklich mehr bietet als der kleine.'),
+        ('bild', '07-anzahl.jpg', 'Spalte Plan Features in der Tarifliste', [[60.5, 28.6, 9.0, 21.8]]),
+        ('h2', 'Das solltest du beim Freischalten bedenken'),
+        ('html', '  <ul>\n    <li><b>Kanäle extra freischalten:</b> Der Bereich „Nachrichten“ ist der Posteingang. E-Mail, SMS, WhatsApp und Telefonate stehen weiter unten als eigene Bereiche.</li>\n    <li><b>Automatisierungen brauchen drei Bereiche:</b> „Automatisierungen“, dazu „Flow-Auslöser“ und „Flow-Aktionen“. Fehlen die letzten beiden, kann dein Kunde zwar einen Ablauf öffnen, aber kaum etwas hineinziehen.</li>\n    <li><b>Einstellungen nicht vergessen:</b> Im Bereich „Einstellungen“ stecken z.&nbsp;B. Unternehmensprofil, Abteilungen, Domains und Abrechnung.</li>\n    <li><b>Datenschutz:</b> Unter „Sonstiges“ gibt es Sprach-KI mit Standort <b>USA</b> und <b>Singapur</b>. Lass beides aus, wenn die Daten in der EU bleiben sollen.</li>\n    <li><b>Speicher &amp; Bandbreite</b> ist immer eingeschaltet und lässt sich nicht abwählen.</li>\n  </ul>'),
+    ],
+    faq=[
+        ('Mein Kunde sieht eine Funktion nicht, obwohl sie im Tarif ist. Warum?', 'Dann fehlt ihm wahrscheinlich das Recht in seiner Rolle. Der Tarif bestimmt, was das Konto kann. Die Rolle bestimmt, was die einzelne Person davon benutzen darf. Beides muss eingeschaltet sein.'),
+        ('Kann ich Funktionen selbst verkaufen, die ich nicht habe?', 'Nein. Du kannst nur weitergeben, was in deinem eigenen condooOS-Tarif enthalten ist.'),
+        ('Was passiert, wenn ich eine Funktion später ausschalte?', 'Speichere solche Änderungen mit Bedacht: Kunden, die den Tarif nutzen, können die Funktion dann verlieren. Sage ihnen am besten vorher Bescheid. Für neue Pakete ist ein neuer Tarif oft die bessere Lösung.'),
+        ('Muss ich für jeden Tarif alles neu anklicken?', 'Nein. Dupliziere in der Übersicht einen fertigen Tarif. Die Kopie enthält schon alle Funktionen.'),
+    ],
+    weiter=[('white-label-tarif-aufschlaege/', 'Nächster Schritt', 'Aufschläge auf Nutzungskosten'), ('white-label-tarif-region/', 'Passend dazu', 'Server, Guthaben und Sichtbarkeit')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='white-label-tarif-aufschlaege', kurz='Aufschläge auf Nutzungskosten',
+    seitentitel='Aufschläge in condooOS-Tarifen: an E-Mail, SMS, Telefon und KI mitverdienen',
+    titel='<span>Aufschläge</span> auf Nutzungskosten festlegen',
+    beschreibung='So legst du fest, was deine Kunden für E-Mails, SMS, Telefonate und KI bezahlen: mit Multiplikator, Festbetrag und Inklusivmenge.',
+    lead='Einige Funktionen kosten nach Verbrauch, z.&nbsp;B. E-Mails, SMS, Telefonate oder KI. Mit einem Aufschlag bestimmst du, was dein Kunde dafür bezahlt. Der Unterschied zu deinen Kosten bleibt bei dir.',
+    pills=['⏱ ca. 10 Minuten', 'Bereich: Einstellungen', 'Für White-Label-Partner'],
+    inhalt=[
+        ('schritt', 1, 'Bereich mit Nutzungskosten suchen', 'Öffne deinen Tarif und scrolle zu den <b>Planfunktionen</b>. Steht bei einem Bereich der Schalter <b>Aufschlag</b>, kannst du dort Preise festlegen, z.&nbsp;B. bei E-Mail, SMS oder Telefonate.'),
+        ('bild', '01-bereiche.jpg', 'Bereiche mit dem Schalter Aufschlag', [[78.2, 18.2, 7.3, 53.7]]),
+        ('schritt', 2, 'Die Tabelle verstehen', 'Klappe den Bereich mit dem kleinen Pfeil auf.<br><b>Ihre Kosten:</b> das bezahlst du selbst.<br><b>Kundenpreis:</b> das bezahlt dein Kunde.<br><b>Einheit:</b> wofür der Preis gilt, z.&nbsp;B. pro Nachricht.'),
+        ('bild', '02-tabelle.jpg', 'Tabelle mit Ihre Kosten, Einheit und Kundenpreis', [[26.8, 56.5, 14.7, 10.3], [76.6, 56.5, 20.9, 10.3]]),
+        ('hinweis', 'Die Preise in den Bildern sind <b>Beispielwerte</b>. Deine echten Kosten siehst du in deinem eigenen Konto. Alle Nutzungspreise stehen dort in US-Dollar.'),
+        ('schritt', 3, 'Aufschlag für den ganzen Bereich', 'Schalte oben im Bereich <b>Aufschlag</b> ein und trage eine Zahl ein. <b>× 2</b> heißt: Dein Kunde bezahlt das Doppelte deiner Kosten. Im Beispiel werden aus 0,001 Dollar Kosten 0,002 Dollar Kundenpreis.'),
+        ('bild', '03-aufschlag.jpg', 'Eingeschalteter Aufschlag mit Multiplikator 2', [[71.1, 51.3, 14.2, 4.2], [80.6, 61.8, 17.0, 4.6]]),
+        ('schritt', 4, 'Multiplikator oder Festbetrag', 'Möchtest du eine einzelne Funktion anders berechnen, änderst du in ihrer Zeile den <b>Typ</b>:<br><b>Multiplikator (×):</b> deine Kosten mal deine Zahl.<br><b>Festbetrag ($):</b> ein fester Betrag als Aufschlag auf deine Kosten.'),
+        ('bild', '04-typ.jpg', 'Auswahl zwischen Multiplikator und Festbetrag', [[51.2, 61.6, 9.5, 13.9]]),
+        ('schritt', 5, 'Inklusivmenge schenken', 'Unter <b>Inklusive</b> trägst du ein, welche Menge im Tarif schon enthalten ist. Im Beispiel sind das 1000 E-Mails. Erst was darüber hinausgeht, kostet deinen Kunden Guthaben.'),
+        ('bild', '05-inklusive.jpg', 'Feld Inklusive mit 1000 E-Mails', [[69.0, 61.8, 5.9, 4.6]]),
+        ('tipp', 'Eine Inklusivmenge ist ein starkes Verkaufsargument: „1000 E-Mails inklusive“ versteht jeder sofort. Denk daran, dass du die Kosten für diese Menge selbst trägst, und plane sie in deinen Tarifpreis ein.'),
+        ('schritt', 6, 'Modell: Zugriff oder Verbrauch', 'Unter <b>Modell</b> steht, wie eine Funktion abgerechnet wird. <b>Zugriff</b> heißt: Sie ist einfach freigeschaltet und kostet nichts extra. <b>Menge</b> heißt: Es wird nach Anzahl abgerechnet. <b>Kosten × Ist</b> rechnet mit den tatsächlich entstandenen Kosten. Die Voreinstellung passt fast immer. Ändere sie nur, wenn du genau weißt, warum.'),
+        ('bild', '06-modell.jpg', 'Auswahl des Abrechnungsmodells', [[43.7, 23.0, 8.2, 17.6]]),
+        ('schritt', 7, 'Preise aus einem anderen Tarif übernehmen', 'Hast du schon einen Tarif mit fertigen Preisen? Klicke oben auf <span class="ui">Preise kopieren von…</span> und wähle ihn aus. Es werden nur Preise kopiert, keine Funktionen freigeschaltet. Bei allen anderen Änderungen klickst du zum Schluss auf <span class="ui">Save</span>.'),
+        ('bild', '07-kopieren.jpg', 'Liste Preise kopieren von mit den vorhandenen Tarifen', [[76.1, 0.8, 14.0, 13.6]]),
+        ('hinweis', '<b>Preise kopieren</b> wird nach deiner Bestätigung <b>sofort gespeichert</b> und lässt sich nicht rückgängig machen. Es überschreibt die Preise aller Funktionen, die in beiden Tarifen vorkommen.'),
+    ],
+    faq=[
+        ('Welcher Aufschlag ist üblich?', 'Dafür gibt es keine feste Regel. Rechne für einen typischen Kunden durch, was er im Monat verbraucht, und achte darauf, dass dein Preis für ihn fair und verständlich bleibt.'),
+        ('Was passiert ohne Aufschlag?', 'Mit × 1 bezahlt dein Kunde genau deine Kosten. Du verdienst dann nichts daran, zahlst aber auch nichts drauf.'),
+        ('Woher kommt das Geld für den Verbrauch?', 'Aus dem Guthaben (Wallet) deines Kunden. Dort sieht er auch, wofür es ausgegeben wurde.'),
+        ('Warum lässt sich bei manchen Funktionen kein Aufschlag eintragen?', 'Weil sie nach dem Modell „Zugriff“ laufen. Sie kosten nichts nach Verbrauch, deshalb gibt es nichts aufzuschlagen.'),
+    ],
+    weiter=[('white-label-tarif-region/', 'Passend dazu', 'Server, Guthaben und Sichtbarkeit'), ('white-label-tarif-funktionen/', 'Auch hilfreich', 'Funktionen im Tarif freischalten')],
+))
+
+if __name__ == '__main__':
+    for a in ARTIKEL:
+        bauen(a, WURZEL)
