@@ -681,6 +681,62 @@ ARTIKEL.append(dict(K,
             ('anfrage-melden/', 'Mehr dazu', 'Team bei neuen Anfragen informieren')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='kunde-oder-neu', kurz='Kunden anders anschreiben',
+    seitentitel='Kunden und neue Kontakte unterschiedlich anschreiben – condooOS',
+    titel='Kunden und neue Kontakte <span>unterschiedlich anschreiben</span>',
+    beschreibung='Mit einer Bedingung entscheidet condooOS selbst, wer welche Nachricht bekommt.',
+    lead='Ein Stammkunde braucht keine Vorstellung, ein neuer Kontakt schon. Mit einer Bedingung teilt sich dein Ablauf, und jeder bekommt die passende Nachricht.',
+    pills=['⏱ ca. 6 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Im Beispiel erkennt condooOS deine Kunden am Tag „Kunde“. Wie das Tag automatisch gesetzt wird, steht unter <a href="../danke-nach-zahlung/">Nach der Zahlung automatisch danken</a>.</p>'),
+        ('schritt', 1, 'Auslöser wählen', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Termin gebucht</span>. Suche deinen Kalender aus und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-ausloeser.jpg', 'Auslöser Termin gebucht mit dem Kalender Erstgespräch', P((925, 441, 320, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Bedingung: Ist das schon ein Kunde?', 'Füge aus <span class="ui">Logik</span> den Schritt <span class="ui">Bedingung</span> hinzu und klicke auf <span class="ui">Bedingung hinzufügen</span>. Stelle ein: Eigenschaft „Tags“, Operator „Enthält“, Wert „Kunde“. Klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '02-bedingung.jpg', 'Bedingung Tags enthält Kunde', P((942, 391, 286, 36), (942, 459, 286, 36), (942, 527, 286, 36), (16, 276, 287, 42))),
+        ('schritt', 3, 'Zwei E-Mails schreiben', 'Füge zweimal <span class="ui">E-Mail senden</span> hinzu. Die erste ist für Kunden, die zweite für neue Kontakte. Gib beiden einen klaren Namen, dann verwechselst du sie nicht.'),
+        ('bild', '03-email.jpg', 'E-Mail an Kunden mit persönlichem Text', P((925, 425, 320, 158), (925, 245, 320, 40), (925, 78, 291, 28), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Beide Wege verbinden', 'Unter der Bedingung siehst du zwei Punkte. Ziehe vom grünen Punkt <b>Wahr</b> eine Linie zur E-Mail an Kunden und vom roten Punkt <b>Falsch</b> eine Linie zur E-Mail an Neue. Dann klickst du auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Ablauf mit zwei Wegen für Wahr und Falsch', P((437, 438, 727, 104), (1015, 106, 251, 44), (1202, 8, 66, 39))),
+        ('tipp', 'Schiebe die beiden E-Mails nebeneinander. So siehst du auf einen Blick, wer welchen Weg nimmt.'),
+    ],
+    faq=[
+        ('Kann ich mehrere Bedingungen kombinieren?', 'Ja. Mit <b>UND</b> müssen alle zutreffen, mit <b>ODER</b> reicht eine davon.'),
+        ('Geht das auch mit anderen Angaben als Tags?', 'Ja, zum Beispiel mit Land, Quelle, eigenen Kontaktfeldern oder der Phase in der Pipeline.'),
+        ('Muss an beiden Wegen etwas hängen?', 'Nein. Lässt du einen Weg leer, endet der Ablauf für diese Kontakte einfach dort.'),
+    ],
+    weiter=[('automatisierung-logik/', 'Mehr dazu', 'Logik in Automatisierungen'),
+            ('tags-vergeben/', 'Passt dazu', 'Tags vergeben')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='freebie-verschicken', kurz='Freebie verschicken',
+    seitentitel='Freebie automatisch per E-Mail verschicken – condooOS',
+    titel='Freebie automatisch <span>per E-Mail verschicken</span>',
+    beschreibung='Formular ausgefüllt, Freebie im Postfach: So verschickt condooOS dein PDF oder deine Checkliste von allein.',
+    lead='Ein kostenloses PDF gegen eine E-Mail-Adresse: Das ist einer der einfachsten Wege zu neuen Kontakten. Den Versand übernimmt condooOS.',
+    pills=['⏱ ca. 5 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Du brauchst ein Formular und einen <b>Tracking-Link</b> zu deinem PDF. Wie du den anlegst, steht unter <a href="../tracking-links/">Tracking-Links</a>. Damit siehst du später, wie oft dein Freebie geöffnet wurde.</p>'),
+        ('schritt', 1, 'Auslöser: Formular gesendet', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Formular gesendet</span>. Wähle dein Formular und eine Opt-in-Liste aus und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-formular.jpg', 'Formular und Opt-in-Liste im Auslöser', P((925, 254, 331, 40), (925, 346, 331, 100), (1095, 664, 169, 40))),
+        ('schritt', 2, 'E-Mail mit dem Link', 'Füge <span class="ui">E-Mail senden</span> hinzu und schreibe deinen Text. Klicke an die Stelle, an der der Link stehen soll, und wähle ihn bei <span class="ui">Tracking-Link einfügen</span> aus.'),
+        ('bild', '02-email.jpg', 'E-Mail mit eingefügtem Tracking-Link', P((925, 421, 320, 32), (925, 465, 320, 118), (925, 285, 320, 40), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Kontakt markieren', 'Füge <span class="ui">Tag hinzufügen</span> hinzu. Wähle ein Tag oder tippe einen neuen Namen ein, z.&nbsp;B. „Interessiert“, und drücke Enter. So findest du alle wieder, die dein Freebie angefordert haben.'),
+        ('bild', '03-tag.jpg', 'Tag Interessiert im Schritt Tag hinzufügen', P((925, 338, 165, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und live schalten', 'Verbinde die drei Kästen von oben nach unten. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (636, 87, 327, 603))),
+        ('hinweis', 'Möchtest du diesen Kontakten danach Werbung oder einen Newsletter schicken, brauchst du ihre Einwilligung. Am sichersten geht das mit <a href="../double-opt-in-einrichten/">Double-Opt-in</a>.'),
+    ],
+    faq=[
+        ('Kann ich das PDF auch als Anhang verschicken?', 'Ein Link ist besser: Die E-Mail bleibt klein, landet seltener im Spam, und du siehst, wie oft er geöffnet wurde.'),
+        ('Kann ich danach automatisch weitere E-Mails schicken?', 'Ja, mit einer Sequenz. So geht es: <a href="../email-sequenz-14-tage/">E-Mail-Sequenz über 14 Tage</a>.'),
+        ('In der Liste steht kein Tracking-Link. Was tun?', 'Dann hast du noch keinen angelegt. Speichere deinen Ablauf als Entwurf, lege den Link an und komm danach zurück.'),
+    ],
+    weiter=[('tracking-links/', 'Vorher', 'Tracking-Links'),
+            ('email-sequenz-14-tage/', 'Nächster Schritt', 'E-Mail-Sequenz über 14 Tage')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)

@@ -360,6 +360,14 @@ window.HILFE_ARTIKEL = [
     text:'Kundenfragen landen von allein auf deinem Support-Board.',
     stichworte:'ticket support anfrage formular board automatisch kundenservice hilfe' },
 
+  { url:'kunde-oder-neu/', titel:'Kunden und neue Kontakte unterschiedlich anschreiben', kat:'praxis', reihe:23, dauer:'6 Min.', video:true,
+    text:'Eine Bedingung entscheidet, wer welche Nachricht bekommt.',
+    stichworte:'bedingung wenn dann sonst verzweigung kunde neu tag unterschiedlich wahr falsch if else' },
+
+  { url:'freebie-verschicken/', titel:'Freebie automatisch per E-Mail verschicken', kat:'praxis', reihe:24, dauer:'5 Min.', video:true,
+    text:'Formular ausgefüllt, PDF im Postfach, ganz ohne Handarbeit.',
+    stichworte:'freebie leadmagnet lead magnet pdf download checkliste e-mail automatisch formular tracking-link' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
