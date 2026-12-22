@@ -5,6 +5,7 @@ Reines HTML, kein Server-Code nötig. Noch NICHT online – Hochladen/Domain vor
 - `index.html` – Startseite: Suche (sucht in Titel, Text, Stichworten), 12 Themen-Kacheln, „Neue Anleitungen“.
   Direktlinks: `hilfe.condoo.io/#crm` (Thema) oder `/#suche=kontakt`.
 - `assets/artikel.js` – Liste aller Themen + Artikel. **Neuer Artikel = ein Eintrag hier**, dann erscheint er in Suche und Kategorien.
+- **Unterkategorien:** Zuordnung nur in `werkzeug/unterkategorien.py` (Liste UNTER) pflegen, dann `python3 werkzeug/unterkategorien.py`. Setzt kat/sub in artikel.js und die Pfadanzeige aller Artikel. Leere Unterkategorien zeigt die Startseite nicht. Direktlink: `/#webseiten/kurse`.
 - `assets/hilfe.css` – gemeinsame CI (von condoo.io): Space Grotesk, Blau #2a4dd1, Verlauf Blau → Himmelblau → Türkis.
   Hell + Dunkel: folgt dem Gerät, Umschalter oben (merkt sich die Wahl). Logo wechselt automatisch (condooos-logo.svg / condooos-logo-light.svg).
 - `assets/hilfe.js` – Umschalter Hell/Dunkel.
