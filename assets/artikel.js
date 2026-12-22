@@ -280,6 +280,10 @@ window.HILFE_ARTIKEL = [
     text:'Käufer bekommen sofort Zugang zu deinem Kurs – über das Produkt oder per Automatisierung mit Zugangs-Mail.',
     stichworte:'kurs kurszugang freischalten kauf käufer zugang mitglied mitgliedschaft automatisch rechnung bezahlt passwort zugangsdaten login zugangs-mail produkt' },
 
+  { url:'email-sequenz-14-tage/', titel:'Eine E-Mail-Sequenz über 14 Tage erstellen', kat:'praxis', reihe:3, dauer:'15 Min.', video:true,
+    text:'Fünf Mails in 14 Tagen, automatisch verschickt – mit Wartezeiten dazwischen.',
+    stichworte:'e-mail sequenz serie newsletter follow-up autoresponder 14 tage warten wartezeit willkommen willkommensserie automatisch nurture liste beigetreten' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

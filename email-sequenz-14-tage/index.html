@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Mail-Sequenz über 14 Tage erstellen – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="So baust du in condooOS eine automatische E-Mail-Serie: fünf Mails in 14 Tagen, mit Wartezeiten dazwischen und Start bei der Newsletter-Anmeldung.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#praxis">Automationen in der Praxis</a> › E-Mail-Sequenz über 14 Tage</div>
+  <h1>Eine <span>E-Mail-Sequenz</span> über 14 Tage erstellen</h1>
+  <p class="lead">Jemand trägt sich in deinen Newsletter ein und bekommt in den nächsten 14 Tagen fünf Mails von dir. Du schreibst sie einmal, condooOS verschickt sie automatisch, für jeden Kontakt ab seinem eigenen Starttag.</p>
+  <div class="meta"><span class="pill">⏱ ca. 15 Minuten</span><span class="pill">Bereich: Automatisierungen</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="email-sequenz-14-tage.mp4" controls preload="metadata" poster="bilder/01-ausloeser.jpg"></video>
+  </div>
+
+  <p><b>So sieht unser Plan aus:</b></p>
+  <ul>
+    <li><b>Sofort:</b> Mail 1 – Willkommen</li>
+    <li><b>Nach 2 Tagen:</b> Mail 2 – eine kleine Übung</li>
+    <li><b>Nach 5 Tagen:</b> Mail 3 – deine Geschichte</li>
+    <li><b>Nach 9 Tagen:</b> Mail 4 – häufige Fragen</li>
+    <li><b>Nach 14 Tagen:</b> Mail 5 – dein Angebot</li>
+  </ul>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Auslöser „Liste beigetreten“ einfügen</h3>
+    <p>Klicke links auf <span class="ui">Automatisierungen</span>, dann auf <span class="ui">Neue Automatisierung</span> und <span class="ui">Trigger auswählen</span>. Suche nach „Liste“ und klicke auf <span class="ui">Liste beigetreten</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-ausloeser.jpg" alt="Suche nach dem Auslöser Liste beigetreten" loading="lazy">
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+    <span class="mark" style="left:0.9%;top:17.1%;width:23.0%;height:5.0%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Liste auswählen</h3>
+    <p>Wähle rechts die Liste, bei der die Sequenz starten soll, z.&nbsp;B. <b>Newsletter</b>. Dann <span class="ui">Speichern</span>. Ab jetzt startet der Ablauf für jeden, der neu in diese Liste kommt.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-liste.jpg" alt="Auslöser mit der ausgewählten Liste Newsletter" loading="lazy">
+    <span class="mark" style="left:72.3%;top:35.3%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.3%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Erste E-Mail: Empfänger festlegen</h3>
+    <p>Wechsle links auf <span class="ui">Aktionen</span> und klicke auf <span class="ui">E-Mail senden</span>. Gib dem Schritt oben einen klaren Namen, z.&nbsp;B. „Mail 1 – Willkommen“. <b>Senden an</b> bleibt auf „Kontakt im Ablauf“. Bei <b>Opt-in-Liste</b> wählst du wieder deine Newsletter-Liste. So geht die Mail nur an Kontakte, die diese Liste abonniert haben.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-empfaenger.jpg" alt="E-Mail-Schritt mit Empfänger und Opt-in-Liste Newsletter" loading="lazy">
+    <span class="mark" style="left:72.3%;top:49.4%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:31.1%;width:25.0%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Betreff und Text schreiben</h3>
+    <p>Scrolle rechts nach unten und trage Betreff und Text ein. Mit <code>{{contact.first_name}}</code> steht der Vorname des Empfängers in der Mail. Weitere Platzhalter findest du unter <span class="ui">Merge-Felder</span>. Willst du die Mail gestalten, nimm oben den <span class="ui">Visuellen Builder</span>. Dann <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-mail.jpg" alt="Betreff, Merge-Felder und Text der ersten Mail" loading="lazy">
+    <span class="mark" style="left:72.3%;top:49.4%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:62.2%;width:25.0%;height:4.4%"></span>
+    <span class="mark" style="left:72.3%;top:30.0%;width:25.0%;height:4.4%"></span>
+  </figure>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Wartezeit einfügen</h3>
+    <p>Wechsle links auf <span class="ui">Logik</span> und klicke auf <span class="ui">Warten</span>. Der <b>Wartetyp</b> bleibt auf „Dauer“. Trage die Zahl ein und wähle als Einheit <b>Tage</b>. Dann <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/05-warten.jpg" alt="Warten-Schritt mit zwei Tagen" loading="lazy">
+    <span class="mark" style="left:72.3%;top:48.1%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:59.7%;width:25.9%;height:5.6%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Die Wartezeit zählt immer ab dem Schritt davor, nicht ab der Anmeldung. Für die Tage 2, 5, 9 und 14 trägst du deshalb <b>2, 3, 4 und 5 Tage</b> ein.</div>
+  <div class="step"><div class="num">6</div><div>
+    <h3>Restliche Mails anhängen und alles verbinden</h3>
+    <p>Wiederhole die Schritte 3 bis 5, bis alle fünf Mails da sind: Mail, Warten, Mail, Warten und so weiter. Verbinde dann jeden Schritt mit dem nächsten: Punkt unten am Schritt anklicken, gedrückt halten und zum Punkt oben am nächsten Schritt ziehen. Ein roter Rand heißt: Dieser Schritt ist noch nicht verbunden oder es fehlt etwas.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/06-ablauf.jpg" alt="Fertiger Ablauf mit Mails und Wartezeiten im Wechsel" loading="lazy">
+    <span class="mark" style="left:45.5%;top:13.9%;width:8.9%;height:50.0%"></span>
+    <span class="mark" style="left:65.0%;top:1.4%;width:2.8%;height:5.0%"></span>
+  </figure>
+  <div class="step"><div class="num">7</div><div>
+    <h3>Live schalten</h3>
+    <p>Gib der Automatisierung oben einen Namen, z.&nbsp;B. „Willkommen 14 Tage“. Klicke dann auf den Pfeil am Speichern-Knopf und auf <span class="ui">Save &amp; Publish Live</span>. Trage dich danach selbst in die Liste ein und prüfe, ob Mail 1 ankommt.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/07-live.jpg" alt="Speichern-Menü mit Save und Publish Live" loading="lazy">
+    <span class="mark" style="left:79.3%;top:14.7%;width:19.6%;height:6.1%"></span>
+    <span class="mark" style="left:93.9%;top:1.1%;width:5.2%;height:5.4%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Zum Testen stellst du die Wartezeiten kurz auf <b>Minuten</b>. Dann siehst du alle fünf Mails in einer Viertelstunde. Vergiss nicht, sie danach wieder auf Tage zu stellen.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Jemand kauft schon nach der zweiten Mail. Wie stoppe ich die Serie?</dt>
+    <dd>Lege eine zweite Automatisierung an, z.&nbsp;B. mit dem Auslöser „Rechnung bezahlt“. Hänge die Aktion <b>Aus Flow entfernen</b> an und wähle deine Sequenz aus.</dd>
+    <dt>Bekommen auch Kontakte die Mails, die schon in der Liste sind?</dt>
+    <dd>Nein. Der Ablauf startet nur, wenn jemand neu in die Liste kommt.</dd>
+    <dt>Eine Mail wurde nicht verschickt. Woran liegt das?</dt>
+    <dd>Schau in den Verlauf der Automatisierung. Häufig hat der Kontakt die gewählte <b>Opt-in-Liste</b> nicht abonniert oder sich inzwischen abgemeldet. Dann wird der Schritt übersprungen.</dd>
+    <dt>Brauche ich eine Einwilligung?</dt>
+    <dd>Ja, für Werbe-Mails brauchst du die Zustimmung des Empfängers. Am sichersten geht das mit <a href="../double-opt-in-einrichten/">Double-Opt-in</a>.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../double-opt-in-einrichten/"><small>Passend dazu</small><b>Double-Opt-in einrichten</b></a>
+    <a class="weiter-k" href="../automatisierung-verlauf/"><small>Nächster Schritt</small><b>Automatisierung einschalten &amp; Verlauf prüfen</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>

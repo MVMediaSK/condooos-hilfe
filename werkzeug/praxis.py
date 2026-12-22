@@ -95,6 +95,43 @@ ARTIKEL.append(dict(K,
             ('mitgliederbereich/', 'Passend dazu', 'Einen Mitgliederbereich einrichten')],
 ))
 
+# ---------------------------------------------------------------- 14-Tage-Sequenz
+ARTIKEL.append(dict(K,
+    ordner='email-sequenz-14-tage', kurz='E-Mail-Sequenz über 14 Tage',
+    seitentitel='E-Mail-Sequenz über 14 Tage erstellen – condooOS',
+    titel='Eine <span>E-Mail-Sequenz</span> über 14 Tage erstellen',
+    beschreibung='So baust du in condooOS eine automatische E-Mail-Serie: fünf Mails in 14 Tagen, mit Wartezeiten dazwischen und Start bei der Newsletter-Anmeldung.',
+    lead='Jemand trägt sich in deinen Newsletter ein und bekommt in den nächsten 14 Tagen fünf Mails von dir. Du schreibst sie einmal, condooOS verschickt sie automatisch, für jeden Kontakt ab seinem eigenen Starttag.',
+    pills=['⏱ ca. 15 Minuten', 'Bereich: Automatisierungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '  <p><b>So sieht unser Plan aus:</b></p>\n  <ul>\n    <li><b>Sofort:</b> Mail 1 – Willkommen</li>\n    <li><b>Nach 2 Tagen:</b> Mail 2 – eine kleine Übung</li>\n    <li><b>Nach 5 Tagen:</b> Mail 3 – deine Geschichte</li>\n    <li><b>Nach 9 Tagen:</b> Mail 4 – häufige Fragen</li>\n    <li><b>Nach 14 Tagen:</b> Mail 5 – dein Angebot</li>\n  </ul>'),
+        ('schritt', 1, 'Auslöser „Liste beigetreten“ einfügen', 'Klicke links auf <span class="ui">Automatisierungen</span>, dann auf <span class="ui">Neue Automatisierung</span> und <span class="ui">Trigger auswählen</span>. Suche nach „Liste“ und klicke auf <span class="ui">Liste beigetreten</span>.'),
+        ('bild', '01-ausloeser.jpg', 'Suche nach dem Auslöser Liste beigetreten', P((16, 276, 287, 42), (12, 123, 295, 36))),
+        ('schritt', 2, 'Liste auswählen', 'Wähle rechts die Liste, bei der die Sequenz starten soll, z.&nbsp;B. <b>Newsletter</b>. Dann <span class="ui">Speichern</span>. Ab jetzt startet der Ablauf für jeden, der neu in diese Liste kommt.'),
+        ('bild', '02-liste.jpg', 'Auslöser mit der ausgewählten Liste Newsletter', P((925, 254, 331, 40), (1095, 664, 170, 40))),
+        ('schritt', 3, 'Erste E-Mail: Empfänger festlegen', 'Wechsle links auf <span class="ui">Aktionen</span> und klicke auf <span class="ui">E-Mail senden</span>. Gib dem Schritt oben einen klaren Namen, z.&nbsp;B. „Mail 1 – Willkommen“. <b>Senden an</b> bleibt auf „Kontakt im Ablauf“. Bei <b>Opt-in-Liste</b> wählst du wieder deine Newsletter-Liste. So geht die Mail nur an Kontakte, die diese Liste abonniert haben.'),
+        ('bild', '03-empfaenger.jpg', 'E-Mail-Schritt mit Empfänger und Opt-in-Liste Newsletter', P((925, 356, 320, 40), (925, 224, 320, 40))),
+        ('schritt', 4, 'Betreff und Text schreiben', 'Scrolle rechts nach unten und trage Betreff und Text ein. Mit <code>{{contact.first_name}}</code> steht der Vorname des Empfängers in der Mail. Weitere Platzhalter findest du unter <span class="ui">Merge-Felder</span>. Willst du die Mail gestalten, nimm oben den <span class="ui">Visuellen Builder</span>. Dann <span class="ui">Speichern</span>.'),
+        ('bild', '04-mail.jpg', 'Betreff, Merge-Felder und Text der ersten Mail', P((925, 356, 320, 40), (925, 448, 320, 32), (925, 216, 320, 32))),
+        ('schritt', 5, 'Wartezeit einfügen', 'Wechsle links auf <span class="ui">Logik</span> und klicke auf <span class="ui">Warten</span>. Der <b>Wartetyp</b> bleibt auf „Dauer“. Trage die Zahl ein und wähle als Einheit <b>Tage</b>. Dann <span class="ui">Speichern</span>.'),
+        ('bild', '05-warten.jpg', 'Warten-Schritt mit zwei Tagen', P((925, 346, 331, 40), (925, 430, 331, 40))),
+        ('hinweis', 'Die Wartezeit zählt immer ab dem Schritt davor, nicht ab der Anmeldung. Für die Tage 2, 5, 9 und 14 trägst du deshalb <b>2, 3, 4 und 5 Tage</b> ein.'),
+        ('schritt', 6, 'Restliche Mails anhängen und alles verbinden', 'Wiederhole die Schritte 3 bis 5, bis alle fünf Mails da sind: Mail, Warten, Mail, Warten und so weiter. Verbinde dann jeden Schritt mit dem nächsten: Punkt unten am Schritt anklicken, gedrückt halten und zum Punkt oben am nächsten Schritt ziehen. Ein roter Rand heißt: Dieser Schritt ist noch nicht verbunden oder es fehlt etwas.'),
+        ('bild', '06-ablauf.jpg', 'Fertiger Ablauf mit Mails und Wartezeiten im Wechsel', P((583, 100, 114, 360), (832, 10, 36, 36))),
+        ('schritt', 7, 'Live schalten', 'Gib der Automatisierung oben einen Namen, z.&nbsp;B. „Willkommen 14 Tage“. Klicke dann auf den Pfeil am Speichern-Knopf und auf <span class="ui">Save &amp; Publish Live</span>. Trage dich danach selbst in die Liste ein und prüfe, ob Mail 1 ankommt.'),
+        ('bild', '07-live.jpg', 'Speichern-Menü mit Save und Publish Live', P((1015, 106, 251, 44), (1202, 8, 66, 39))),
+        ('tipp', 'Zum Testen stellst du die Wartezeiten kurz auf <b>Minuten</b>. Dann siehst du alle fünf Mails in einer Viertelstunde. Vergiss nicht, sie danach wieder auf Tage zu stellen.'),
+    ],
+    faq=[
+        ('Jemand kauft schon nach der zweiten Mail. Wie stoppe ich die Serie?', 'Lege eine zweite Automatisierung an, z.&nbsp;B. mit dem Auslöser „Rechnung bezahlt“. Hänge die Aktion <b>Aus Flow entfernen</b> an und wähle deine Sequenz aus.'),
+        ('Bekommen auch Kontakte die Mails, die schon in der Liste sind?', 'Nein. Der Ablauf startet nur, wenn jemand neu in die Liste kommt.'),
+        ('Eine Mail wurde nicht verschickt. Woran liegt das?', 'Schau in den Verlauf der Automatisierung. Häufig hat der Kontakt die gewählte <b>Opt-in-Liste</b> nicht abonniert oder sich inzwischen abgemeldet. Dann wird der Schritt übersprungen.'),
+        ('Brauche ich eine Einwilligung?', 'Ja, für Werbe-Mails brauchst du die Zustimmung des Empfängers. Am sichersten geht das mit <a href="../double-opt-in-einrichten/">Double-Opt-in</a>.'),
+    ],
+    weiter=[('double-opt-in-einrichten/', 'Passend dazu', 'Double-Opt-in einrichten'),
+            ('automatisierung-verlauf/', 'Nächster Schritt', 'Automatisierung einschalten &amp; Verlauf prüfen')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)
