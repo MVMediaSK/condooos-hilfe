@@ -288,6 +288,18 @@ window.HILFE_ARTIKEL = [
     text:'Kontaktabgleich für das ganze Konto oder eine eigene Regel in der Automatisierung.',
     stichworte:'doppelt doppelte kontakte duplikate dubletten zusammenführen merge kontaktabgleich contact matching abgleich e-mail telefon bereinigen import' },
 
+  { url:'newsletter-versenden/', titel:'Einen Newsletter versenden', kat:'praxis', reihe:5, dauer:'5 Min.', video:true,
+    text:'Eine einzelne E-Mail an viele Kontakte: schreiben, Empfänger wählen, testen, absenden.',
+    stichworte:'newsletter versenden senden e-mail mailing rundmail broadcast monatsmail betreff test empfänger kampagne' },
+
+  { url:'broadcast-versenden/', titel:'Einen Broadcast versenden und planen', kat:'praxis', reihe:6, dauer:'5 Min.', video:true,
+    text:'Nachricht an viele Kontakte: Kanal, Zeitpunkt, Tempo und Auswertung.',
+    stichworte:'broadcast versenden planen zeitpunkt massenversand sms whatsapp e-mail auswertung gesendet fehlgeschlagen übersprungen limit pro minute' },
+
+  { url:'broadcast-empfaenger/', titel:'Empfänger für Newsletter und Broadcast auswählen', kat:'praxis', reihe:7, dauer:'4 Min.', video:true,
+    text:'Nach Tag, Liste oder Filter auswählen und einzelne Gruppen ausschließen.',
+    stichworte:'empfänger zielgruppe auswählen newsletter broadcast tag liste smart-liste filter ausschließen segment abmeldung' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
