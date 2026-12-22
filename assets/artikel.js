@@ -279,5 +279,11 @@ window.HILFE_ARTIKEL = [
     stichworte:'white label design theme farben styling markenfarbe akzentfarbe seitenleiste sidebar verlauf gradient knopf button dunkel hell css javascript unterkonten übertragen' },
   { url:'white-label-anmeldeseite/', titel:'Anmeldeseite gestalten', kat:'wl-marke', reihe:4, dauer:'10 Min.', video:true,
     text:'Layout, Logo, Farben, Hintergrundbild und Begrüßung für deine Login-Seite.',
-    stichworte:'white label anmeldeseite login loginseite anmelden hintergrundbild logo layout begrüßung datenschutz nutzungsbedingungen' }
+    stichworte:'white label anmeldeseite login loginseite anmelden hintergrundbild logo layout begrüßung datenschutz nutzungsbedingungen' },
+  { url:'white-label-menue/', titel:'Menü anpassen', kat:'wl-marke', reihe:5, dauer:'10 Min.', video:true,
+    text:'Menüpunkte verschieben, umbenennen, ausblenden und neue Seiten hinzufügen.',
+    stichworte:'white label menü navigation seitenleiste sidebar reihenfolge umbenennen ausblenden symbol icon trennlinie sortieren' },
+  { url:'white-label-menue-links/', titel:'Eigene Menü-Links hinzufügen', kat:'wl-marke', reihe:6, dauer:'3 Min.', video:true,
+    text:'Tutorial-Seite, externes Tool oder Bilderdatenbank ins Menü bringen – im System oder in neuem Tab.',
+    stichworte:'white label menü link custom menu eigener link iframe externes tool tutorial seite bilderdatenbank neuer tab einbinden' }
 ];
