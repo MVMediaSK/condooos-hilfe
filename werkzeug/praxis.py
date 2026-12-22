@@ -545,6 +545,63 @@ ARTIKEL.append(dict(K,
             ('termin-verpasst/', 'Passt dazu', 'Verpassten Termin neu anbieten')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='danke-nach-zahlung', kurz='Danke nach Zahlung',
+    seitentitel='Nach der Zahlung automatisch danken – condooOS',
+    titel='Nach der Zahlung <span>automatisch danken</span>',
+    beschreibung='Sobald eine Rechnung bezahlt ist, markiert condooOS den Kontakt als Kunde und schickt eine Dankes-E-Mail.',
+    lead='Rechnung bezahlt? Dann bekommt dein Kunde sofort ein Dankeschön, und du erkennst ihn in deinen Kontakten auf einen Blick als Kunden.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('schritt', 1, 'Auslöser: Rechnung bezahlt', 'Lege eine neue Automatisierung an und klicke auf <span class="ui">Trigger auswählen</span>. Suche nach „Rechnung“ und klicke auf <span class="ui">Rechnung bezahlt</span>. Danach auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-ausloeser.jpg', 'Auslöser Rechnung bezahlt in der Suche', P((16, 322, 287, 42), (12, 123, 295, 36))),
+        ('schritt', 2, 'Als Kunde markieren', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Tag hinzufügen</span> hinzu. Wähle dein Tag aus, hier „Kunde“. Du kannst auch einen neuen Namen eintippen und Enter drücken.'),
+        ('bild', '02-tag.jpg', 'Tag Kunde im Schritt Tag hinzufügen', P((925, 338, 117, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Dankes-E-Mail schreiben', 'Füge <span class="ui">E-Mail senden</span> hinzu, wähle eine Opt-in-Liste und schreibe deinen Text. Diese Platzhalter füllt condooOS von allein aus: <code>{{invoice.number}}</code> für die Rechnungsnummer, <code>{{invoice.total}}</code> für den Betrag und <code>{{invoice.link}}</code> für den Link zur Rechnung.'),
+        ('bild', '03-email.jpg', 'Dankes-E-Mail mit Platzhaltern der Rechnung', P((925, 345, 320, 238), (925, 165, 320, 40), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und live schalten', 'Verbinde die drei Kästen von oben nach unten. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (646, 87, 308, 604))),
+        ('tipp', 'Mit dem Tag „Kunde“ kannst du später gezielt nur Kunden anschreiben. Wie das geht, steht unter <a href="../broadcast-empfaenger/">Empfänger auswählen</a>.'),
+    ],
+    faq=[
+        ('Startet der Ablauf auch bei einer Anzahlung?', 'Dafür gibt es einen eigenen Auslöser: <b>Rechnungsanzahlung bezahlt</b>.'),
+        ('Kann ich den Ablauf auf bestimmte Kontakte beschränken?', 'Ja. Im Auslöser kannst du einen Kontakttyp oder ein Kontakt-Tag wählen. Dann startet er nur bei diesen Kontakten.'),
+        ('Kann ich nach der Zahlung auch einen Kurs freischalten?', 'Ja. So geht es: <a href="../kurszugang-nach-kauf/">Kurszugang nach Kauf</a>.'),
+    ],
+    weiter=[('zahlungserinnerung/', 'Passt dazu', 'An offene Rechnungen erinnern'),
+            ('kurszugang-nach-kauf/', 'Nächster Schritt', 'Kurszugang nach Kauf')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='zahlungserinnerung', kurz='Zahlungserinnerung',
+    seitentitel='Automatisch an offene Rechnungen erinnern – condooOS',
+    titel='Automatisch an <span>offene Rechnungen erinnern</span>',
+    beschreibung='condooOS erinnert deine Kunden nach ein paar Tagen freundlich an eine offene Rechnung und hört auf, sobald bezahlt ist.',
+    lead='Rechnungen bleiben oft einfach nur liegen. Hier baust du eine freundliche Erinnerung, die von allein aufhört, sobald bezahlt wurde.',
+    pills=['⏱ ca. 6 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Du baust zwei kleine Abläufe: Der erste erinnert, der zweite stoppt die Erinnerung nach der Zahlung. Du brauchst beide.</p>'),
+        ('schritt', 1, 'Auslöser: Rechnung wurde gesendet', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Rechnungsstatus geändert</span>. Stelle bei <b>Zielstatus</b> „Gesendet“ ein und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-status.jpg', 'Zielstatus Gesendet im Auslöser', P((925, 357, 320, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Zehn Tage warten', 'Füge aus <span class="ui">Logik</span> den Schritt <span class="ui">Warten</span> hinzu. Trage bei <b>Dauer</b> die <b>10</b> ein und wähle „Tage“. Die Zahl richtet sich nach deinem Zahlungsziel. Nimm am besten ein paar Tage mehr.'),
+        ('bild', '02-warten.jpg', 'Wartezeit von zehn Tagen', P((925, 346, 331, 40), (925, 430, 331, 40), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Freundlich erinnern', 'Füge <span class="ui">E-Mail senden</span> hinzu, wähle eine Opt-in-Liste und schreibe deinen Text. Mit <code>{{invoice.link}}</code> kommt der Kunde direkt zu seiner Rechnung.'),
+        ('bild', '03-email.jpg', 'Erinnerungs-E-Mail mit Link zur Rechnung', P((925, 345, 320, 238), (925, 165, 320, 40), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und Namen geben', 'Verbinde die drei Kästen von oben nach unten und nenne den Ablauf „Zahlungserinnerung“. Klicke auf den Pfeil neben dem Speichern-Symbol und erst einmal auf <span class="ui">Als Entwurf speichern</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf Zahlungserinnerung', P((1015, 60, 251, 42), (1202, 8, 66, 39), (100, 6, 224, 44), (640, 87, 320, 602))),
+        ('schritt', 5, 'Nach der Zahlung stoppen', 'Lege eine <b>zweite</b> Automatisierung an, mit dem Auslöser <span class="ui">Rechnung bezahlt</span>. Füge den Schritt <span class="ui">Aus Flow entfernen</span> hinzu und wähle „Zahlungserinnerung“. Verbinde beide Kästen. Schalte nun <b>beide</b> Abläufe über <span class="ui">Save &amp; Publish Live</span> frei.'),
+        ('bild', '05-stoppen.jpg', 'Aus Flow entfernen mit dem Ziel Zahlungserinnerung', P((925, 254, 331, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('hinweis', 'Gestoppt wird immer für den ganzen Kontakt. Hat ein Kunde zwei offene Rechnungen und bezahlt eine davon, endet auch die Erinnerung für die andere. Schau bei solchen Kunden selbst nach.'),
+    ],
+    faq=[
+        ('Ist das schon eine Mahnung?', 'Nein, nur eine freundliche Erinnerung. Wenn du Mahnungen verschicken möchtest, besprich die Texte am besten mit deinem Steuerberater oder Rechtsberater.'),
+        ('Kann ich ein zweites Mal erinnern?', 'Ja. Füge einfach noch einmal <b>Warten</b> und <b>E-Mail senden</b> hinzu.'),
+        ('Und wenn der Kunde per Überweisung bezahlt?', 'Dann trage die Zahlung in condooOS bei der Rechnung ein, bevor die Erinnerung fällig ist. Sonst weiß condooOS nichts davon.'),
+    ],
+    weiter=[('danke-nach-zahlung/', 'Passt dazu', 'Nach der Zahlung automatisch danken'),
+            ('nachfassen-stoppen/', 'Mehr dazu', 'Abläufe automatisch stoppen')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)

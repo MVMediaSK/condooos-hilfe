@@ -340,6 +340,14 @@ window.HILFE_ARTIKEL = [
     text:'Am Tag danach kommt eine E-Mail mit deinem Bewertungslink.',
     stichworte:'bewertung bitten google rezension nach termin attended automatisch e-mail' },
 
+  { url:'danke-nach-zahlung/', titel:'Nach der Zahlung automatisch danken', kat:'praxis', reihe:18, dauer:'4 Min.', video:true,
+    text:'Rechnung bezahlt: Kontakt als Kunde markieren und Danke sagen.',
+    stichworte:'rechnung bezahlt zahlung danke e-mail kunde tag invoice paid automatisch' },
+
+  { url:'zahlungserinnerung/', titel:'Automatisch an offene Rechnungen erinnern', kat:'praxis', reihe:19, dauer:'6 Min.', video:true,
+    text:'Freundliche Erinnerung, die nach der Zahlung von allein aufhört.',
+    stichworte:'zahlungserinnerung offene rechnung unbezahlt mahnung erinnern invoice automatisch stoppen' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

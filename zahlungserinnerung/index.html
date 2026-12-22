@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automatisch an offene Rechnungen erinnern – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="condooOS erinnert deine Kunden nach ein paar Tagen freundlich an eine offene Rechnung und hört auf, sobald bezahlt ist.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#praxis">Automationen in der Praxis</a> › Zahlungserinnerung</div>
+  <h1>Automatisch an <span>offene Rechnungen erinnern</span></h1>
+  <p class="lead">Rechnungen bleiben oft einfach nur liegen. Hier baust du eine freundliche Erinnerung, die von allein aufhört, sobald bezahlt wurde.</p>
+  <div class="meta"><span class="pill">⏱ ca. 6 Minuten</span><span class="pill">Bereich: Automatisierung</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="zahlungserinnerung.mp4" controls preload="metadata" poster="bilder/01-status.jpg"></video>
+  </div>
+
+<p>Du baust zwei kleine Abläufe: Der erste erinnert, der zweite stoppt die Erinnerung nach der Zahlung. Du brauchst beide.</p>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Auslöser: Rechnung wurde gesendet</h3>
+    <p>Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Rechnungsstatus geändert</span>. Stelle bei <b>Zielstatus</b> „Gesendet“ ein und klicke auf <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-status.jpg" alt="Zielstatus Gesendet im Auslöser" loading="lazy">
+    <span class="mark" style="left:72.3%;top:49.6%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Zehn Tage warten</h3>
+    <p>Füge aus <span class="ui">Logik</span> den Schritt <span class="ui">Warten</span> hinzu. Trage bei <b>Dauer</b> die <b>10</b> ein und wähle „Tage“. Die Zahl richtet sich nach deinem Zahlungsziel. Nimm am besten ein paar Tage mehr.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-warten.jpg" alt="Wartezeit von zehn Tagen" loading="lazy">
+    <span class="mark" style="left:72.3%;top:48.1%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:59.7%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Freundlich erinnern</h3>
+    <p>Füge <span class="ui">E-Mail senden</span> hinzu, wähle eine Opt-in-Liste und schreibe deinen Text. Mit <code>{{invoice.link}}</code> kommt der Kunde direkt zu seiner Rechnung.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-email.jpg" alt="Erinnerungs-E-Mail mit Link zur Rechnung" loading="lazy">
+    <span class="mark" style="left:72.3%;top:47.9%;width:25.0%;height:33.1%"></span>
+    <span class="mark" style="left:72.3%;top:22.9%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Verbinden und Namen geben</h3>
+    <p>Verbinde die drei Kästen von oben nach unten und nenne den Ablauf „Zahlungserinnerung“. Klicke auf den Pfeil neben dem Speichern-Symbol und erst einmal auf <span class="ui">Als Entwurf speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-live.jpg" alt="Fertiger Ablauf Zahlungserinnerung" loading="lazy">
+    <span class="mark" style="left:79.3%;top:8.3%;width:19.6%;height:5.8%"></span>
+    <span class="mark" style="left:93.9%;top:1.1%;width:5.2%;height:5.4%"></span>
+    <span class="mark" style="left:7.8%;top:0.8%;width:17.5%;height:6.1%"></span>
+    <span class="mark" style="left:50.0%;top:12.1%;width:25.0%;height:83.6%"></span>
+  </figure>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Nach der Zahlung stoppen</h3>
+    <p>Lege eine <b>zweite</b> Automatisierung an, mit dem Auslöser <span class="ui">Rechnung bezahlt</span>. Füge den Schritt <span class="ui">Aus Flow entfernen</span> hinzu und wähle „Zahlungserinnerung“. Verbinde beide Kästen. Schalte nun <b>beide</b> Abläufe über <span class="ui">Save &amp; Publish Live</span> frei.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/05-stoppen.jpg" alt="Aus Flow entfernen mit dem Ziel Zahlungserinnerung" loading="lazy">
+    <span class="mark" style="left:72.3%;top:35.3%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Gestoppt wird immer für den ganzen Kontakt. Hat ein Kunde zwei offene Rechnungen und bezahlt eine davon, endet auch die Erinnerung für die andere. Schau bei solchen Kunden selbst nach.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Ist das schon eine Mahnung?</dt>
+    <dd>Nein, nur eine freundliche Erinnerung. Wenn du Mahnungen verschicken möchtest, besprich die Texte am besten mit deinem Steuerberater oder Rechtsberater.</dd>
+    <dt>Kann ich ein zweites Mal erinnern?</dt>
+    <dd>Ja. Füge einfach noch einmal <b>Warten</b> und <b>E-Mail senden</b> hinzu.</dd>
+    <dt>Und wenn der Kunde per Überweisung bezahlt?</dt>
+    <dd>Dann trage die Zahlung in condooOS bei der Rechnung ein, bevor die Erinnerung fällig ist. Sonst weiß condooOS nichts davon.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../danke-nach-zahlung/"><small>Passt dazu</small><b>Nach der Zahlung automatisch danken</b></a>
+    <a class="weiter-k" href="../nachfassen-stoppen/"><small>Mehr dazu</small><b>Abläufe automatisch stoppen</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>
