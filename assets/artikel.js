@@ -13,7 +13,7 @@ window.HILFE_KATEGORIEN = [
   { id:'kalender', bereich:'nutzer', name:'Kalender', text:'Buchungsseiten, Termine, Erinnerungen', icon:'calendar', auch:'termine', unter:['Kalender', 'Buchungen', 'Besprechungsräume'] },
   { id:'zahlungen', bereich:'nutzer', name:'Zahlungen', text:'Produkte, Rechnungen, Angebote, Abos', icon:'wallet', auch:'rechnungen', unter:['Produkte', 'Produktarten & Felder', 'Gutscheine', 'Rechnungen', 'Angebote', 'Transaktionen & Abos', 'Zahlungsanbieter'] },
   { id:'marketing', bereich:'nutzer', name:'Marketing', text:'Newsletter, Bewertungen, Social Media, Affiliates', icon:'megaphone', auch:'', unter:['Broadcasts', 'Kampagnen', 'Social-Planer', 'Affiliates', 'Bewertungen', 'Tracking-Links', 'Aufnahmen', 'QR-Codes'] },
-  { id:'webseiten', bereich:'nutzer', name:'Webseiten', text:'Websites, Funnels, Kurse, Webinare und Communitys', icon:'globe', auch:'sitebuilder', unter:['Webseiten', 'Funnels', 'Webinare', 'Mitgliedschaften', 'Kurse', 'Communitys', 'Tracking', 'Portal'] },
+  { id:'webseiten', bereich:'nutzer', name:'Sites', text:'Websites, Funnels, Kurse, Webinare und Communitys', icon:'globe', auch:'webseiten websites sitebuilder', unter:['Webseiten', 'Funnels', 'Webinare', 'Mitgliedschaften', 'Kurse', 'Communitys', 'Tracking', 'Portal'] },
   { id:'formulare', bereich:'nutzer', name:'Formulare', text:'Formulare, Checkout, Logik, Felder und Signaturen', icon:'form', auch:'', unter:['Formulare', 'Gespeicherte Formularfelder', 'Signaturen'] },
   { id:'automation', bereich:'nutzer', name:'Automatisierungen', text:'Abläufe, die von selbst laufen', icon:'bolt', auch:'', unter:['Automatisierungen', 'Flow Maps'] },
   { id:'praxis', bereich:'nutzer', name:'Automationen in der Praxis', text:'Fertige Abläufe Schritt für Schritt nachbauen', icon:'bolt', auch:'', unter:['Anfragen & neue Kontakte', 'Nachrichten & Nachfassen', 'Termine', 'Verkauf & Zahlungen', 'Kurse & Kundenservice', 'Andere Programme'] },
@@ -463,6 +463,46 @@ window.HILFE_ARTIKEL = [
   { url:'kanal-bearbeiten/', titel:'Kanäle anpassen und ordnen', kat:'posteingang', sub:'Kanäle', reihe:4, dauer:'3 Min.', video:true,
     text:'Name, Symbol, Farbe, Zugriff und Reihenfolge deiner Kanäle ändern.',
     stichworte:'kanal bearbeiten umbenennen symbol farbe zugriff benutzer berechtigung reihenfolge sortieren löschen' },
+
+  { url:'website-mit-ki/', titel:'Website mit KI erstellen lassen', kat:'webseiten', sub:'Webseiten', reihe:3, dauer:'6 Min.', video:true,
+    text:'Beschreiben, was du brauchst – die KI baut Texte, Bilder und Farben.',
+    stichworte:'ki website erstellen lassen ai künstliche intelligenz homepage generieren landingpage klonen prompt beschreibung' },
+
+  { url:'schriften-farben/', titel:'Schriften und Farben für die ganze Website', kat:'webseiten', sub:'Webseiten', reihe:4, dauer:'4 Min.', video:true,
+    text:'Schriftart, Größe und Farben einmal zentral festlegen.',
+    stichworte:'schrift schriftart font farbe farben design globale stile style überschrift button knopf marke' },
+
+  { url:'bilder-austauschen/', titel:'Bilder hochladen und austauschen', kat:'webseiten', sub:'Webseiten', reihe:5, dauer:'3 Min.', video:true,
+    text:'Eigene Fotos einsetzen und einen guten Bildtext schreiben.',
+    stichworte:'bild bilder foto hochladen austauschen ersetzen mediathek medien alt text alternativtext' },
+
+  { url:'menue-unterseiten/', titel:'Menü mit Unterseiten verlinken', kat:'webseiten', sub:'Webseiten', reihe:6, dauer:'5 Min.', video:true,
+    text:'Neue Seite anlegen und als Punkt ins Menü aufnehmen.',
+    stichworte:'menü navigation unterseite seite hinzufügen link verlinken href menüpunkt header' },
+
+  { url:'formular-einbauen/', titel:'Formular oder Kalender einbauen', kat:'webseiten', sub:'Webseiten', reihe:7, dauer:'4 Min.', video:true,
+    text:'Anfragen und Terminbuchungen direkt auf deiner Seite.',
+    stichworte:'formular kalender einbauen einbetten kontaktformular buchung termin baustein block website' },
+
+  { url:'popup-erstellen/', titel:'Ein Popup erstellen', kat:'webseiten', sub:'Webseiten', reihe:8, dauer:'5 Min.', video:true,
+    text:'Popup mit Formular bauen und festlegen, wann es erscheint.',
+    stichworte:'popup pop-up fenster newsletter anmeldung auslöser scroll overlay' },
+
+  { url:'website-handy/', titel:'Website auf dem Handy prüfen', kat:'webseiten', sub:'Webseiten', reihe:9, dauer:'4 Min.', video:true,
+    text:'Ansicht für Handy und Tablet öffnen und Texte anpassen.',
+    stichworte:'handy mobil smartphone tablet responsive ansicht schriftgröße mobile' },
+
+  { url:'seitenvorlage/', titel:'Eine Seite als Vorlage speichern', kat:'webseiten', sub:'Webseiten', reihe:10, dauer:'3 Min.', video:true,
+    text:'Fertige Seite sichern und für neue Seiten wiederverwenden.',
+    stichworte:'vorlage template seitenvorlage kopieren duplizieren wiederverwenden website-vorlage' },
+
+  { url:'seite-google/', titel:'Eine Seite für Google einrichten', kat:'webseiten', sub:'Webseiten', reihe:11, dauer:'4 Min.', video:true,
+    text:'Titel, Beschreibung und Vorschaubild für Suchergebnisse festlegen.',
+    stichworte:'google seo titel beschreibung suchmaschine meta description vorschau noindex pfad bild teilen' },
+
+  { url:'cookie-hinweis/', titel:'Cookie-Hinweis einrichten', kat:'webseiten', sub:'Webseiten', reihe:12, dauer:'4 Min.', video:true,
+    text:'Cookie-Banner einschalten, Texte übersetzen, Farben wählen.',
+    stichworte:'cookie banner cookies einwilligung dsgvo consent datenschutz hinweis' },
 
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
