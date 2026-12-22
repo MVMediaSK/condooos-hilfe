@@ -9,7 +9,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/hilfe.css">
 <script src="assets/hilfe.js"></script>
-<script src="assets/artikel.js?v=36"></script>
+<script src="assets/artikel.js?v=37"></script>
 <style>
 .hero.big .in{max-width:900px;padding:76px 24px 96px;text-align:center}
 .hero.big h1{font-size:56px;margin-bottom:14px}
@@ -81,7 +81,7 @@ mark{background:rgba(75,162,227,.28);color:inherit;border-radius:3px;padding:0 2
 
 <section class="hero big"><div class="in">
   <h1>Wie können wir dir <span>helfen?</span></h1>
-  <p class="lead">Kurze Anleitungen mit Bildern und Videos zu allem, was du in condooOS machen kannst.</p>
+  <p class="lead"><span id="anzahl-gesamt">130</span> kurze Anleitungen mit Bildern und Videos zu allem, was du in condooOS machen kannst.</p>
   <div class="search">
     <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <input id="q" type="search" placeholder="Suche, z. B. „Kontakt anlegen“ oder „E-Mail schreiben“" autocomplete="off" aria-label="Hilfe durchsuchen">
@@ -119,6 +119,8 @@ mark{background:rgba(75,162,227,.28);color:inherit;border-radius:3px;padding:0 2
 </div></footer>
 
 <script>
+/* Anzahl der Anleitungen zählt sich selbst */
+document.getElementById('anzahl-gesamt').textContent = window.HILFE_ARTIKEL.length;
 (function(){
 var K=window.HILFE_KATEGORIEN, A=window.HILFE_ARTIKEL;
 var I={rocket:'<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 12a12 12 0 0 1 11-9 12 12 0 0 1-9 11l-2-2z"/><path d="M9 12H5l2-4h4M12 15v4l4-2v-4"/>',
