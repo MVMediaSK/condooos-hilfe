@@ -396,6 +396,18 @@ window.HILFE_ARTIKEL = [
     text:'Du setzt das Ticket auf Gelöst, condooOS schreibt dem Kunden.',
     stichworte:'ticket gelöst support status geändert kunde informieren helpdesk geschlossen' },
 
+  { url:'kunden-begruessen/', titel:'Neue Kunden automatisch begrüßen', kat:'praxis', reihe:32, dauer:'5 Min.', video:true,
+    text:'Willkommens-Mail sofort, Nachfrage nach drei Tagen.',
+    stichworte:'onboarding willkommen neue kunden begrüßen tag hinzugefügt auslöser tag geändert serie' },
+
+  { url:'google-sheets/', titel:'Neue Anfragen automatisch in Google Sheets eintragen', kat:'praxis', reihe:33, dauer:'5 Min.', video:true,
+    text:'Jede Anfrage bekommt eine eigene Zeile in deiner Tabelle.',
+    stichworte:'google sheets tabelle excel export anfragen liste zeile anhängen' },
+
+  { url:'slack-nachricht/', titel:'Neue Anfragen automatisch in Slack melden', kat:'praxis', reihe:34, dauer:'3 Min.', video:true,
+    text:'Dein Team sieht jede neue Anfrage direkt im Kanal.',
+    stichworte:'slack nachricht kanal team benachrichtigung anfrage melden' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
