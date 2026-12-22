@@ -32,7 +32,7 @@ ARTIKEL.append(dict(K,
         ('bild', '05-rolle.jpg', 'Absender der Willkommens-E-Mail und Rolle', [P(880,435,356,149)]),
         ('tipp', 'Verbinde vorher deinen eigenen E-Mail-Absender. Dann kommt schon die erste E-Mail unter deiner Marke an.'),
         ('schritt', 6, 'Konto erstellen', 'Prüfe noch einmal die E-Mail-Adresse und klicke auf <span class="ui">Erstellen</span>. Der Knopf wird erst aktiv, wenn alle Pflichtfelder ausgefüllt sind. Danach erscheint das Konto in der Liste.'),
-        ('bild', '06-erstellen.jpg', 'Knopf Erstellen im Fenster Unterkonto erstellen', [P(1068,655,187,39)]),
+        ('bild', '06-erstellen.jpg', 'E-Mail-Adresse prüfen und auf Erstellen klicken', [P(880,248,356,52), P(1068,655,187,39)]),
     ],
     faq=[
         ('Bekommt mein Kunde sofort eine E-Mail?', 'Ja, die Zugangsdaten gehen automatisch an die eingetragene Adresse. Lege das Konto deshalb erst an, wenn dein Kunde starten soll.'),
