@@ -602,6 +602,85 @@ ARTIKEL.append(dict(K,
             ('nachfassen-stoppen/', 'Mehr dazu', 'Abläufe automatisch stoppen')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='deal-faellig', kurz='An fällige Deals erinnern',
+    seitentitel='Automatisch an fällige Deals erinnern – condooOS',
+    titel='Automatisch an <span>fällige Deals erinnern</span>',
+    beschreibung='condooOS meldet sich bei der zuständigen Person, sobald ein Deal in der Pipeline fällig ist.',
+    lead='In einer vollen Pipeline bleibt schnell etwas liegen. Mit diesem kleinen Ablauf meldet sich condooOS von allein, wenn ein Deal fällig ist.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Damit das klappt, braucht der Deal ein <b>Fälligkeitsdatum</b>. Das trägst du direkt auf der Karte ein, siehe <a href="../deals-bearbeiten/">Deals bearbeiten</a>.</p>'),
+        ('schritt', 1, 'Auslöser: Pipeline-Fälligkeit', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Pipeline-Fälligkeit</span>. Wähle deine Pipeline aus und lass darunter „Ist heute“ stehen. Klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-faelligkeit.jpg', 'Pipeline Vertrieb mit der Fälligkeit Ist heute', P((925, 355, 331, 40), (925, 254, 331, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Zuständige Person informieren', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Benachrichtigung senden</span> hinzu. Wähle „Den Kontaktinhaber“ und schreibe einen Titel und eine kurze Nachricht.'),
+        ('bild', '02-nachricht.jpg', 'Benachrichtigung an den Kontaktinhaber', P((925, 310, 320, 40), (925, 442, 320, 40), (925, 574, 320, 64), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Verbinden und live schalten', 'Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '03-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (784, 319, 32, 123))),
+        ('hinweis', 'Die Benachrichtigung bekommt der Kontaktinhaber. Hat der Kontakt noch keinen, wähle bei <b>Senden an</b> lieber „Bestimmte Teammitglieder“.'),
+    ],
+    faq=[
+        ('Kann ich schon ein paar Tage vorher erinnert werden?', 'Ja. Wähle im Auslöser „Ist in nächsten“ und trage die Anzahl der Tage ein.'),
+        ('Und wenn ein Deal schon überfällig ist?', 'Dafür gibt es die Auswahl „War in der Vergangenheit“.'),
+        ('Kommt die Erinnerung auch per E-Mail?', 'Diese Benachrichtigung erscheint nur in condooOS. Für eine E-Mail fügst du zusätzlich den Schritt <b>E-Mail senden</b> hinzu.'),
+    ],
+    weiter=[('deals-bearbeiten/', 'Vorher', 'Deals bearbeiten'),
+            ('anfrage-wird-deal/', 'Passt dazu', 'Aus einer Anfrage einen Deal machen')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='kurszugang-entziehen', kurz='Kurszugang entziehen',
+    seitentitel='Kurszugang nach einer Erstattung automatisch entziehen – condooOS',
+    titel='Kurszugang nach einer Erstattung <span>automatisch entziehen</span>',
+    beschreibung='Wird eine Rechnung erstattet, nimmt condooOS dem Kunden automatisch den Zugang zu deinem Kurs.',
+    lead='Geld zurück heißt meistens auch: kein Zugang mehr. Mit diesem Ablauf musst du daran nicht selbst denken.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Das ist das Gegenstück zur Anleitung <a href="../kurszugang-nach-kauf/">Kurszugang nach Kauf</a>.</p>'),
+        ('schritt', 1, 'Auslöser: Rechnung erstattet', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Rechnungsstatus geändert</span>. Stelle bei <b>Zielstatus</b> „Erstattet“ ein und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-status.jpg', 'Zielstatus Erstattet im Auslöser', P((925, 357, 320, 40), (925, 563, 320, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Zugang entziehen', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Mitgliedschaftszugriff aktualisieren</span> hinzu. Wähle deinen Mitgliederbereich und trage bei E-Mail <code>{{contact.email}}</code> ein. Bei <b>Aktion</b> wählst du „Zugriff entziehen“ und darunter „Alle Kurse in der Mitgliedschaft“.'),
+        ('bild', '02-entziehen.jpg', 'Zugriff auf alle Kurse der Atemraum Akademie entziehen', P((925, 486, 320, 40), (925, 318, 320, 40), (925, 402, 320, 40), (925, 570, 320, 40), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Verbinden und live schalten', 'Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '03-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (784, 332, 32, 123))),
+        ('hinweis', 'Dieser Schritt nimmt nur Zugänge zurück, die du über eine Automatisierung oder von Hand vergeben hast. Zugänge, die direkt an einem gekauften <b>Produkt</b> hängen, bleiben bestehen. Schau in dem Fall selbst im Mitgliederbereich nach.'),
+    ],
+    faq=[
+        ('Der Ablauf startet bei jeder erstatteten Rechnung. Kann ich das eingrenzen?', 'Ja. Wähle im Auslöser ein <b>Kontakt-Tag</b>, z.&nbsp;B. „Kurs“. Dann startet er nur bei Kontakten mit diesem Tag.'),
+        ('Kann ich nur einen einzelnen Kurs sperren?', 'Ja. Wähle bei <b>Kurszugriff</b> „Nur die Kurse, die ich auswähle“ und klicke darunter den Kurs an.'),
+        ('Kann ich den Zugang später wieder geben?', 'Ja, mit demselben Schritt und der Aktion „Zugriff gewähren“.'),
+    ],
+    weiter=[('kurszugang-nach-kauf/', 'Vorher', 'Kurszugang nach Kauf'),
+            ('mitgliederbereich/', 'Mehr dazu', 'Mitgliederbereich')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='anfrage-wird-ticket', kurz='Anfrage wird Ticket',
+    seitentitel='Aus einer Anfrage automatisch ein Ticket machen – condooOS',
+    titel='Aus einer Anfrage automatisch <span>ein Ticket machen</span>',
+    beschreibung='Kundenfragen aus deinem Formular landen automatisch als Ticket auf deinem Support-Board.',
+    lead='Kundenfragen gehören auf eine Liste, nicht ins Gedächtnis. So wird aus jedem ausgefüllten Formular automatisch ein Ticket.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('schritt', 1, 'Auslöser: Formular gesendet', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Formular gesendet</span>. Wähle dein Formular und eine Opt-in-Liste aus und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-formular.jpg', 'Formular und Opt-in-Liste im Auslöser', P((925, 254, 331, 40), (925, 346, 331, 100), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Board, Phase und Betreff', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Ticket erstellen</span> hinzu. Wähle dein Ticket-Board und die erste Phase. Als Betreff schreibst du <code>Anfrage von {{contact.full_name}}</code>.'),
+        ('bild', '02-ticket.jpg', 'Ticket-Board Standard-Support mit Betreff', P((925, 254, 320, 40), (925, 338, 320, 40), (925, 466, 320, 40), (16, 276, 287, 42))),
+        ('schritt', 3, 'Priorität und zuständige Person', 'Scrolle nach unten. Lege die <b>Priorität</b> fest und wähle bei <b>Zugewiesene Benutzer</b>, wer sich kümmert. Der Kontakt aus dem Formular ist automatisch mit dem Ticket verknüpft. Klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '03-zustaendig.jpg', 'Priorität und zugewiesene Benutzer des Tickets', P((925, 548, 320, 44), (1093, 174, 152, 40), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und live schalten', 'Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (784, 322, 32, 108))),
+        ('tipp', 'Hänge noch den Schritt <b>E-Mail senden</b> an und bestätige dem Kunden kurz, dass seine Frage angekommen ist. Das spart viele Nachfragen.'),
+    ],
+    faq=[
+        ('Deal oder Ticket, was nehme ich?', 'Ein <b>Deal</b> passt, wenn jemand vielleicht kaufen möchte. Ein <b>Ticket</b> passt, wenn ein Kunde Hilfe braucht.'),
+        ('Kann ich für jedes Formular ein eigenes Board nutzen?', 'Ja. Baue einfach für jedes Formular einen eigenen Ablauf und wähle darin das passende Board.'),
+        ('Kann ich den Kunden informieren, wenn sein Ticket gelöst ist?', 'Ja. Es gibt dafür einen eigenen Auslöser, der startet, wenn sich der Status eines Tickets ändert.'),
+    ],
+    weiter=[('anfrage-wird-deal/', 'Passt dazu', 'Aus einer Anfrage einen Deal machen'),
+            ('anfrage-melden/', 'Mehr dazu', 'Team bei neuen Anfragen informieren')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)

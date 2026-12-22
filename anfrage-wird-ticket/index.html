@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aus einer Anfrage automatisch ein Ticket machen – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Kundenfragen aus deinem Formular landen automatisch als Ticket auf deinem Support-Board.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#praxis">Automationen in der Praxis</a> › Anfrage wird Ticket</div>
+  <h1>Aus einer Anfrage automatisch <span>ein Ticket machen</span></h1>
+  <p class="lead">Kundenfragen gehören auf eine Liste, nicht ins Gedächtnis. So wird aus jedem ausgefüllten Formular automatisch ein Ticket.</p>
+  <div class="meta"><span class="pill">⏱ ca. 4 Minuten</span><span class="pill">Bereich: Automatisierung</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="anfrage-wird-ticket.mp4" controls preload="metadata" poster="bilder/01-formular.jpg"></video>
+  </div>
+
+  <div class="step"><div class="num">1</div><div>
+    <h3>Auslöser: Formular gesendet</h3>
+    <p>Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Formular gesendet</span>. Wähle dein Formular und eine Opt-in-Liste aus und klicke auf <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-formular.jpg" alt="Formular und Opt-in-Liste im Auslöser" loading="lazy">
+    <span class="mark" style="left:72.3%;top:35.3%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:48.1%;width:25.9%;height:13.9%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Board, Phase und Betreff</h3>
+    <p>Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Ticket erstellen</span> hinzu. Wähle dein Ticket-Board und die erste Phase. Als Betreff schreibst du <code>Anfrage von {{contact.full_name}}</code>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-ticket.jpg" alt="Ticket-Board Standard-Support mit Betreff" loading="lazy">
+    <span class="mark" style="left:72.3%;top:35.3%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:46.9%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:64.7%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Priorität und zuständige Person</h3>
+    <p>Scrolle nach unten. Lege die <b>Priorität</b> fest und wähle bei <b>Zugewiesene Benutzer</b>, wer sich kümmert. Der Kontakt aus dem Formular ist automatisch mit dem Ticket verknüpft. Klicke auf <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-zustaendig.jpg" alt="Priorität und zugewiesene Benutzer des Tickets" loading="lazy">
+    <span class="mark" style="left:72.3%;top:76.1%;width:25.0%;height:6.1%"></span>
+    <span class="mark" style="left:85.4%;top:24.2%;width:11.9%;height:5.6%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Verbinden und live schalten</h3>
+    <p>Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-live.jpg" alt="Fertiger Ablauf mit dem Menü zum Veröffentlichen" loading="lazy">
+    <span class="mark" style="left:79.3%;top:14.7%;width:19.6%;height:6.1%"></span>
+    <span class="mark" style="left:93.9%;top:1.1%;width:5.2%;height:5.4%"></span>
+    <span class="mark" style="left:61.2%;top:44.7%;width:2.5%;height:15.0%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Hänge noch den Schritt <b>E-Mail senden</b> an und bestätige dem Kunden kurz, dass seine Frage angekommen ist. Das spart viele Nachfragen.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Deal oder Ticket, was nehme ich?</dt>
+    <dd>Ein <b>Deal</b> passt, wenn jemand vielleicht kaufen möchte. Ein <b>Ticket</b> passt, wenn ein Kunde Hilfe braucht.</dd>
+    <dt>Kann ich für jedes Formular ein eigenes Board nutzen?</dt>
+    <dd>Ja. Baue einfach für jedes Formular einen eigenen Ablauf und wähle darin das passende Board.</dd>
+    <dt>Kann ich den Kunden informieren, wenn sein Ticket gelöst ist?</dt>
+    <dd>Ja. Es gibt dafür einen eigenen Auslöser, der startet, wenn sich der Status eines Tickets ändert.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../anfrage-wird-deal/"><small>Passt dazu</small><b>Aus einer Anfrage einen Deal machen</b></a>
+    <a class="weiter-k" href="../anfrage-melden/"><small>Mehr dazu</small><b>Team bei neuen Anfragen informieren</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>

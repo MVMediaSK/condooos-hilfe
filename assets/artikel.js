@@ -348,6 +348,18 @@ window.HILFE_ARTIKEL = [
     text:'Freundliche Erinnerung, die nach der Zahlung von allein aufhört.',
     stichworte:'zahlungserinnerung offene rechnung unbezahlt mahnung erinnern invoice automatisch stoppen' },
 
+  { url:'deal-faellig/', titel:'Automatisch an fällige Deals erinnern', kat:'praxis', reihe:20, dauer:'3 Min.', video:true,
+    text:'Die zuständige Person bekommt Bescheid, wenn ein Deal fällig ist.',
+    stichworte:'deal fällig fälligkeit pipeline erinnerung benachrichtigung liegt lange überfällig' },
+
+  { url:'kurszugang-entziehen/', titel:'Kurszugang nach einer Erstattung entziehen', kat:'praxis', reihe:21, dauer:'3 Min.', video:true,
+    text:'Rechnung erstattet: condooOS nimmt den Zugang zum Kurs zurück.',
+    stichworte:'kurs zugang entziehen sperren erstattung refund mitgliedschaft mitgliederbereich' },
+
+  { url:'anfrage-wird-ticket/', titel:'Aus einer Anfrage automatisch ein Ticket machen', kat:'praxis', reihe:22, dauer:'4 Min.', video:true,
+    text:'Kundenfragen landen von allein auf deinem Support-Board.',
+    stichworte:'ticket support anfrage formular board automatisch kundenservice hilfe' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
