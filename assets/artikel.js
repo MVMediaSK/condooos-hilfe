@@ -17,7 +17,8 @@ window.HILFE_KATEGORIEN = [
   { id:'formulare',    bereich:'nutzer', name:'Formulare',                 text:'Formulare, Checkout, Logik, Felder und Signaturen',           icon:'form' },
   { id:'automation',   bereich:'nutzer', name:'Automatisierungen',         text:'Abläufe, die von selbst laufen',                       icon:'bolt' },
   { id:'ki',           bereich:'nutzer', name:'KI-Agenten',                text:'Chat- und Sprach-Agenten einrichten',                  icon:'bot' },
-  { id:'konto',        bereich:'nutzer', name:'Konto & Einstellungen',     text:'Team, Rechte, Domains, Datenschutz',                   icon:'gear' }
+  { id:'konto',        bereich:'nutzer', name:'Konto & Einstellungen',     text:'Team, Rechte, Domains, Datenschutz',                   icon:'gear' },
+  { id:'wl-marke',     bereich:'white-label', name:'Marke & Design',        text:'Firmenname, Logos, Farben und Anmeldeseite',            icon:'palette' }
 ];
 window.HILFE_ARTIKEL = [
   { url:'kontakt-anlegen/', titel:'Einen neuen Kontakt anlegen', kat:'crm', reihe:1, dauer:'1 Min.', video:true,
@@ -264,5 +265,10 @@ window.HILFE_ARTIKEL = [
     stichworte:'stripe paypal gocardless zahlungsanbieter gateway verbinden api schlüssel online bezahlen karte lastschrift klarna einstellungen integrationen' },
   { url:'double-opt-in-einrichten/', titel:'Double-Opt-in einrichten', kat:'automation', reihe:8, dauer:'6 Min.', video:true,
     text:'Newsletter-Anmeldungen per E-Mail bestätigen lassen: Liste, Bestätigungsmail und beide Wege danach.',
-    stichworte:'double opt-in doppelt opt in doi newsletter anmeldung bestätigen bestätigungsmail bestätigungslink einwilligung dsgvo liste opt-in-liste abmelden flow' }
+    stichworte:'double opt-in doppelt opt in doi newsletter anmeldung bestätigen bestätigungsmail bestätigungslink einwilligung dsgvo liste opt-in-liste abmelden flow' },
+
+  /* White Label */
+  { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
+    text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
+    stichworte:'white label whitelabel logo hochladen firmenname unternehmensname favicon branding marke app symbol dunkler modus heller modus mediathek' }
 ];
