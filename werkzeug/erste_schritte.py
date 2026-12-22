@@ -24,7 +24,7 @@ CHECK = [
     ('firmendaten-hinterlegen/', 'Firmendaten hinterlegen', 'Firmenname, Adresse, USt-ID, Währung und Zeitzone.', '5 Min.'),
     ('karte-hinterlegen/', 'Karte hinterlegen', 'Damit E-Mails, SMS und KI ohne Unterbrechung laufen.', '2 Min.', 'karte'),
     ('wallet-aufladen/', 'Guthaben prüfen & aufladen', 'Je nach Plan sind im Schnitt 10 € pro Monat schon dabei. Aufladen musst du nur, wenn du mehr verbrauchst.', '2 Min.', 'wallet'),
-    (None, 'E-Mail-Adresse verbinden', 'Damit E-Mails mit deiner eigenen Domain verschickt werden. <i>Anleitung folgt in Kürze.</i>', '10 Min.'),
+    ('email-domain-verbinden/', 'E-Mail-Adresse verbinden', 'Damit E-Mails mit deiner eigenen Domain verschickt werden.', '10 Min.'),
     ('arbeitszeiten-kalender/', 'Arbeitszeiten & Kalender verbinden', 'Wann du buchbar bist – und Google oder Microsoft verbinden.', '5 Min.'),
     ('team-einladen/', 'Team einladen & Rollen festlegen', 'Kolleginnen und Kollegen dazuholen und Rechte vergeben.', '5 Min.'),
     ('kontakt-anlegen/', 'Deinen ersten Kontakt anlegen', 'Der erste Schritt im CRM.', '1 Min.'),

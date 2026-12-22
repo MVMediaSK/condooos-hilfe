@@ -432,6 +432,10 @@ window.HILFE_ARTIKEL = [
     text:'Sehen, wofür dein Guthaben verbraucht wird und was es kostet.',
     stichworte:'ausgaben kosten verbrauch preise nutzungstarife gebühren wallet guthaben sms e-mail ki 10 euro' },
 
+  { url:'email-domain-verbinden/', titel:'E-Mails mit eigener Domain verschicken', kat:'start', reihe:8, dauer:'10 Min.', video:true,
+    text:'Domain verbinden, DNS-Einträge setzen und Absender anlegen.',
+    stichworte:'e-mail email domain verbinden dns spf dkim dmarc mx absender adresse crm-mail postfach versenden kanal spam' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

@@ -72,7 +72,7 @@ ARTIKEL.append(dict(K,
         ('schritt', 1, 'Integrationen öffnen', 'Gehe zu <span class="ui">Einstellungen</span> und klicke oben auf <span class="ui">Entwickler</span> – die Seite <b>Integrationen</b> öffnet sich. Die Dienste sind in Reitern sortiert.'),
         ('bild', '01-uebersicht.jpg', 'Seite Integrationen mit den Reitern', [[18.0, 17.6, 80.0, 6.4], [30.8, 1.6, 6.0, 4.0]]),
         ('schritt', 2, 'Welche Dienste gibt es?', '<b>Zahlungen:</b> Stripe, PayPal und weitere Zahlungsanbieter.<br>'
-            '<b>Kommunikation:</b> eigene E-Mail-Domain (CRM-Mail), Gmail, eigener SMTP/IMAP-Server, SendGrid, Mailgun, Slack, Facebook Messenger und Instagram-Direktnachrichten.<br>'
+            '<b>Kommunikation:</b> <a href="../email-domain-verbinden/">eigene E-Mail-Domain (CRM-Mail)</a>, Gmail, eigener SMTP/IMAP-Server, SendGrid, Mailgun, Slack, Facebook Messenger und Instagram-Direktnachrichten.<br>'
             '<b>Lead-Formulare:</b> Facebook Lead Ads.<br>'
             '<b>Reviews:</b> Google-Unternehmensprofil, Facebook, Yelp, Trustpilot.<br>'
             '<b>Konto-Importer:</b> Umzug von HighLevel.<br>'
