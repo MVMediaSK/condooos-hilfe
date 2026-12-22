@@ -1,0 +1,175 @@
+"""Bereich „White Label“ – Kategorie „Rollen & Berechtigungen“.
+Neu bauen: python3 werkzeug/wlrollen.py"""
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from vorlage import bauen
+
+WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+K = dict(kat_id='wl-rollen', kat_name='Rollen &amp; Berechtigungen')
+P = lambda x, y, w, h: [round(x/12.8, 1), round(y/7.19, 1), round(w/12.8, 1), round(h/7.19, 1)]
+ARTIKEL = []
+
+ARTIKEL.append(dict(K,
+    ordner='white-label-rolle-anlegen', kurz='Eigene Rolle anlegen',
+    seitentitel='Eigene Rolle in condooOS anlegen: Zugriff für Mitarbeiter und Kunden festlegen',
+    titel='Eigene <span>Rolle anlegen</span>',
+    beschreibung='So legst du in condooOS eine eigene Rolle an und schaltest ganze Bereiche mit einem Klick frei. Schritt für Schritt mit Bildern.',
+    lead='Eine Rolle bestimmt, was eine Person im System sehen und tun darf. In dieser Anleitung legst du als Beispiel die Rolle „Vertrieb“ an. Sie darf mit Kontakten, Nachrichten, Pipelines und Terminen arbeiten und sonst nichts.',
+    pills=['⏱ ca. 5 Minuten', 'Bereich: Einstellungen', 'Für White-Label-Partner'],
+    inhalt=[
+        ('schritt', 1, 'Rollen öffnen', 'Klicke links auf <span class="ui">Einstellungen</span>, dann oben auf <span class="ui">Benutzer &amp; Zugriff</span> › <span class="ui">Rollen &amp; Berechtigungen</span>. Du siehst alle Rollen, wie viele Personen sie haben und wie viele Rechte darin stecken.'),
+        ('bild', '01-liste.jpg', 'Übersicht der Rollen mit dem Knopf Neue Rolle', [P(273,10,142,27), P(1140,69,117,33)]),
+        ('tipp', 'Rollen mit dem Zeichen <b>System role</b> gehören fest zum System und lassen sich nicht löschen. Lege für deine Wünsche immer eine eigene Rolle an.'),
+        ('schritt', 2, 'Name und Beschreibung eintragen', 'Klicke auf <span class="ui">Neue Rolle</span>. Gib der Rolle einen klaren Namen, z.&nbsp;B. „Vertrieb“, und schreibe kurz dazu, wofür sie gedacht ist. Klicke dann auf <span class="ui">Rolle speichern</span>.'),
+        ('bild', '02-neu.jpg', 'Fenster Neue Rolle erstellen mit Name und Beschreibung', [P(1068,660,187,34)]),
+        ('schritt', 3, 'Die leere Rolle ansehen', 'Die neue Rolle öffnet sich von allein. Oben links steht <b>0 Permissions</b>. Das ist Absicht: Eine neue Rolle darf zuerst gar nichts. Du gibst nur frei, was wirklich gebraucht wird.'),
+        ('bild', '03-leer.jpg', 'Neue Rolle Vertrieb mit null Berechtigungen', [P(48,4,138,37)]),
+        ('schritt', 4, 'Zu den Berechtigungen scrollen', 'Scrolle nach unten bis zur Überschrift <b>Berechtigungen</b>. Jede Zeile ist ein Bereich des Systems. Die Namen stehen hier zum Teil noch auf Englisch: <b>Contacts</b> sind die Kontakte, <b>Messages</b> die Nachrichten, <b>Calendars</b> die Kalender.'),
+        ('bild', '04-bereiche.jpg', 'Liste der Bereiche unter Berechtigungen', [P(19,327,1231,392)]),
+        ('schritt', 5, 'Bereiche freischalten', 'Setze rechts bei <span class="ui">Bereich umschalten</span> einen Haken. Damit gibst du alle Rechte in diesem Bereich auf einmal frei. Für den Vertrieb sind das <b>Dashboard</b>, <b>Calendars</b>, <b>Messages</b>, <b>Contacts</b> und <b>Pipelines</b>.'),
+        ('bild', '05-haken.jpg', 'Haken bei Calendars, Messages, Contacts und Pipelines', [P(1090,108,124,120), P(1090,378,124,28)]),
+        ('hinweis', 'Sei vorsichtig mit <span class="ui">Alle aktivieren</span>. Damit bekommt die Rolle auch Zugriff auf Einstellungen und Zahlungen.'),
+        ('schritt', 6, 'Speichern', 'Klicke oben rechts auf <span class="ui">Save</span>. Es erscheint die Meldung <b>Berechtigungen erfolgreich gespeichert</b>.'),
+        ('bild', '06-gespeichert.jpg', 'Meldung Berechtigungen erfolgreich gespeichert', [P(976,19,285,43)]),
+        ('schritt', 7, 'Rolle in der Übersicht prüfen', 'Mit dem <b>Pfeil</b> oben links kommst du zurück. Deine Rolle steht jetzt in der Liste. Rechts kannst du sie <b>duplizieren</b>, <b>bearbeiten</b> oder <b>löschen</b>.'),
+        ('bild', '07-fertig.jpg', 'Die Rolle Vertrieb in der Übersicht', [P(230,298,1026,41)]),
+        ('tipp', 'Brauchst du eine ähnliche Rolle, z.&nbsp;B. „Vertrieb Leitung“? Dupliziere die fertige Rolle und ändere nur die Unterschiede.'),
+    ],
+    faq=[
+        ('Was ist der Unterschied zwischen Tarif und Rolle?', 'Der Tarif bestimmt, was das ganze Konto kann. Die Rolle bestimmt, was eine einzelne Person davon benutzen darf.'),
+        ('Warum lässt sich meine Rolle nicht speichern?', 'Du kannst nur Rechte vergeben, die du selbst hast. Nimm das Recht heraus, das dir fehlt, oder lass es dir zuerst geben.'),
+        ('Was passiert, wenn ich eine Rolle lösche?', 'Alle Personen mit dieser Rolle verlieren sofort ihre Rechte daraus. Das lässt sich nicht rückgängig machen. Gib ihnen vorher eine andere Rolle.'),
+        ('Wie viele Rollen brauche ich?', 'So wenige wie möglich. Oft reichen drei: eine für die Leitung, eine für den Vertrieb und eine für Endkunden.'),
+    ],
+    weiter=[('white-label-rolle-rechte/', 'Nächster Schritt', 'Rechte im Detail einstellen'), ('white-label-rolle-zuweisen/', 'Danach', 'Rollen an Personen vergeben')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='white-label-rolle-rechte', kurz='Rechte im Detail einstellen',
+    seitentitel='Berechtigungen in condooOS genau einstellen: Lesen, Erstellen, Aktualisieren, Löschen',
+    titel='<span>Rechte im Detail</span> einstellen',
+    beschreibung='So legst du in condooOS für jede Rolle genau fest, wer etwas ansehen, anlegen, ändern oder löschen darf.',
+    lead='Ganze Bereiche freizuschalten geht schnell. Oft möchtest du es aber genauer: Der Vertrieb soll Kontakte bearbeiten, aber nicht löschen und auch nicht als Datei herunterladen. Genau das stellst du hier ein.',
+    pills=['⏱ ca. 5 Minuten', 'Bereich: Einstellungen', 'Für White-Label-Partner'],
+    inhalt=[
+        ('schritt', 1, 'Rolle öffnen', 'Gehe zu <span class="ui">Einstellungen</span> › <span class="ui">Benutzer &amp; Zugriff</span> › <span class="ui">Rollen &amp; Berechtigungen</span> und klicke bei deiner Rolle auf den <b>Stift</b>.'),
+        ('bild', '01-oeffnen.jpg', 'Stift-Symbol bei der Rolle Vertrieb', [P(1194,304,27,29)]),
+        ('schritt', 2, 'Bereich aufklappen', 'Scrolle zu den <b>Berechtigungen</b> und klicke bei einem Bereich ganz rechts auf den kleinen <b>Pfeil</b>. In unserem Beispiel ist das <b>Contacts</b>, also die Kontakte.'),
+        ('bild', '02-aufklappen.jpg', 'Pfeil zum Aufklappen beim Bereich Contacts', [P(1216,199,27,27)]),
+        ('schritt', 3, 'Die vier Rechte verstehen', 'Jede Zeile ist ein Teil des Bereichs. Die Spalten zeigen, was erlaubt ist:<br><b>Lesen:</b> ansehen<br><b>Erstellen:</b> neu anlegen<br><b>Aktualisieren:</b> ändern<br><b>Löschen:</b> entfernen<br>Mit <b>Alle</b> ganz rechts schaltest du die ganze Zeile auf einmal um.'),
+        ('bild', '03-spalten.jpg', 'Tabelle mit den Spalten Lesen, Erstellen, Aktualisieren, Löschen und Alle', [P(465,236,750,26)]),
+        ('schritt', 4, 'Das Löschen verbieten', 'Nimm in der Zeile <b>Contacts</b> den Haken bei <b>Löschen</b> heraus. Der Vertrieb kann Kontakte jetzt anlegen und bearbeiten, aber keinen mehr löschen. In unserem Beispiel sperren wir das Löschen auch bei den Kontaktfeldern.'),
+        ('bild', '04-loeschen.jpg', 'Haken bei Löschen in der Zeile Contacts entfernt', [P(1048,441,28,28), P(1048,272,28,28)]),
+        ('schritt', 5, 'Den Datenexport sperren', 'Suche die Zeile <b>Data Export (CSV)</b> und nimm ganz rechts den Haken bei <b>Alle</b> heraus. So kann niemand mit dieser Rolle deine Kontaktliste als Datei mitnehmen.'),
+        ('bild', '05-export.jpg', 'Zeile Data Export CSV ohne Haken', [P(22,652,1194,29)]),
+        ('tipp', 'Den Datenexport solltest du nur ganz wenigen Personen erlauben. Deine Kontakte gehören zu den wertvollsten Daten in deinem Unternehmen.'),
+        ('schritt', 6, 'Betroffene Seiten anzeigen', 'Du bist unsicher, wofür ein Recht gut ist? Fahre mit der Maus über das kleine <b>i</b> hinter dem Namen. Dann siehst du, welche Seite im System davon betroffen ist.'),
+        ('bild', '06-info.jpg', 'Hinweis Betroffene Seiten beim Recht Contacts', [P(38,398,105,66)]),
+        ('schritt', 7, 'Speichern', 'Klicke oben rechts auf <span class="ui">Save</span>. Solange dort <b>Ungespeicherte Änderungen</b> steht, ist noch nichts übernommen.'),
+        ('bild', '07-speichern.jpg', 'Knopf Save und Hinweis Ungespeicherte Änderungen', [P(986,5,286,34)]),
+    ],
+    faq=[
+        ('Reicht es, nur „Erstellen“ zu erlauben?', 'Nein. Wer etwas anlegen oder ändern soll, muss es auch sehen können. Lass „Lesen“ deshalb immer mit eingeschaltet.'),
+        ('Wie sperre ich einen Bereich ganz?', 'Nimm den Haken bei „Bereich umschalten“ heraus. Dann sind alle Rechte in diesem Bereich aus.'),
+        ('Ich finde ein Recht nicht. Was tun?', 'Nutze das Suchfeld über der Liste. Prüfe auch, ob die Funktion in deinem Tarif enthalten ist.'),
+        ('Wie teste ich eine Rolle?', 'Gib sie zuerst nur einer Person, der du vertraust, und lass sie kurz ausprobieren, ob alles Nötige da ist.'),
+    ],
+    weiter=[('white-label-rolle-sicherheit/', 'Nächster Schritt', 'Sicherheit und Startseite einstellen'), ('white-label-rolle-zuweisen/', 'Danach', 'Rollen an Personen vergeben')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='white-label-rolle-sicherheit', kurz='Sicherheit und Startseite je Rolle',
+    seitentitel='Sicherheit je Rolle in condooOS: Abmeldung, Unterkonten, Startseite, Zwei-Faktor',
+    titel='<span>Sicherheit und Startseite</span> je Rolle',
+    beschreibung='Automatisch abmelden, Zugriff auf Unterkonten, Startseite nach dem Login und Zwei-Faktor-Pflicht: So stellst du jede Rolle sicher ein.',
+    lead='Ganz oben in jeder Rolle findest du die Sicherheitseinstellungen. Sie gelten für alle Personen mit dieser Rolle. Hier gehen wir sie der Reihe nach durch.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Einstellungen', 'Für White-Label-Partner'],
+    inhalt=[
+        ('schritt', 1, 'Automatisch abmelden', 'Öffne deine Rolle über den <b>Stift</b>. Ist <b>Automatisches Abmelden</b> eingeschaltet, wird eine Person abgemeldet, wenn sie eine Zeit lang nichts macht. Trage darunter die Dauer ein, z.&nbsp;B. 24 Stunden.'),
+        ('bild', '01-abmelden.jpg', 'Automatisches Abmelden nach 24 Stunden', [P(38,192,1194,116)]),
+        ('schritt', 2, 'Zugriff auf Unterkonten', 'Mit <b>Unterkontozugriff</b> darf eine Person zwischen deinem Konto und den Kundenkonten wechseln. Schalte das nur für Mitarbeiter ein, die deine Kunden betreuen.'),
+        ('bild', '02-unterkonten.jpg', 'Schalter Unterkontozugriff', [P(28,342,1212,42)]),
+        ('hinweis', 'Bei Rollen für deine Endkunden bleibt der Unterkontozugriff <b>immer aus</b>.'),
+        ('schritt', 3, 'Neue Funktionen automatisch freigeben', 'Ist <b>In zukünftige Funktionsupdates einbeziehen</b> eingeschaltet, bekommt die Rolle neue Funktionen von allein dazu. Lass es aus, wenn du selbst entscheiden willst.'),
+        ('bild', '03-updates.jpg', 'Schalter In zukünftige Funktionsupdates einbeziehen', [P(28,412,1212,52)]),
+        ('schritt', 4, 'Startseite wählen', 'Unter <b>Standardseite nach dem Login</b> legst du fest, was eine Person nach dem Anmelden zuerst sieht. Für den Vertrieb passen z.&nbsp;B. die <b>Pipelines</b>, für den Kundenservice der <b>Posteingang</b>.'),
+        ('bild', '04-startseite.jpg', 'Auswahl der Startseite mit Dashboard, Posteingang, Kontakte und mehr', [P(2,2,357,528)]),
+        ('tipp', 'Wähle nur eine Seite, die diese Rolle auch öffnen darf.'),
+        ('schritt', 5, 'Als anderer Benutzer anmelden', 'Mit <b>Als Benutzer anmelden</b> darf jemand das Konto aus der Sicht einer anderen Person öffnen. Das ist praktisch für den Support, aber auch sehr mächtig. Gib dieses Recht nur ganz wenigen Personen.'),
+        ('bild', '05-anmelden-als.jpg', 'Schalter Als Benutzer anmelden', [P(28,605,1212,42)]),
+        ('schritt', 6, 'Zwei-Faktor-Anmeldung zur Pflicht machen', 'Schaltest du <b>MFA Required</b> ein, müssen alle mit dieser Rolle bei der nächsten Anmeldung die Zwei-Faktor-Anmeldung einrichten. Dann reicht das Passwort allein nicht mehr aus. Klicke zum Schluss oben rechts auf <span class="ui">Save</span>.'),
+        ('bild', '06-mfa.jpg', 'Schalter MFA Required für die Zwei-Faktor-Anmeldung', [P(28,196,1212,42)]),
+        ('tipp', 'Sage deinem Team vorher Bescheid, bevor du die Zwei-Faktor-Pflicht einschaltest. Dann ist beim nächsten Anmelden niemand überrascht.'),
+    ],
+    faq=[
+        ('Welche Einstellungen empfehlt ihr für Administratoren?', 'Zwei-Faktor-Pflicht einschalten und automatisch abmelden lassen. Wer viel darf, sollte besonders gut geschützt sein.'),
+        ('Was bedeutet MFA?', 'MFA ist die Zwei-Faktor-Anmeldung. Nach dem Passwort wird noch ein zweiter Nachweis abgefragt, z.&nbsp;B. ein Code aus einer App.'),
+        ('Gelten die Einstellungen auch für bestehende Personen?', 'Ja, sie gelten für alle Personen mit dieser Rolle.'),
+    ],
+    weiter=[('white-label-rolle-zuweisen/', 'Nächster Schritt', 'Rollen an Personen vergeben'), ('white-label-rolle-rechte/', 'Auch hilfreich', 'Rechte im Detail einstellen')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='white-label-rolle-zuweisen', kurz='Rollen an Personen vergeben',
+    seitentitel='Rollen in condooOS zuweisen: Teammitglieder und Personen im Kundenkonto',
+    titel='Rollen an <span>Personen vergeben</span>',
+    beschreibung='So gibst du neuen und bestehenden Teammitgliedern eine Rolle und änderst die Rolle einer Person im Konto deines Kunden.',
+    lead='Eine Rolle wirkt erst, wenn sie jemand hat. Hier siehst du, wie du sie in deinem eigenen Team vergibst und wie du sie im Konto eines Kunden änderst.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Einstellungen', 'Für White-Label-Partner'],
+    inhalt=[
+        ('schritt', 1, 'Team öffnen', 'Gehe zu <span class="ui">Einstellungen</span> › <span class="ui">Benutzer &amp; Zugriff</span> › <span class="ui">Team</span>. In der Spalte <b>Rolle</b> siehst du, welche Rolle jede Person gerade hat.'),
+        ('bild', '01-team.jpg', 'Teamverwaltung mit der Spalte Rolle', [P(543,212,119,25)]),
+        ('schritt', 2, 'Rolle bei bestehenden Personen ändern', 'Klicke in der Spalte <b>Rolle</b> auf den Namen der Rolle und wähle eine andere aus. Die Änderung gilt <b>sofort</b>, du musst nicht extra speichern. Deine eigene Rolle kannst du nicht ändern. So sperrst du dich nicht aus Versehen aus.'),
+        ('bild', '02-aendern.jpg', 'Auswahl der Rolle in der Teamliste', [P(543,212,119,25)]),
+        ('schritt', 3, 'Neues Teammitglied mit Rolle anlegen', 'Klicke oben rechts auf <span class="ui">Neues Teammitglied</span>. Trage E-Mail-Adresse, Vorname und Nachname ein und wähle bei <b>Rolle</b> die passende aus. Vergib ein Passwort und klicke auf <span class="ui">Mitglied erstellen</span>.'),
+        ('bild', '03-neu.jpg', 'Neues Teammitglied mit der Rolle Vertrieb', [P(867,291,394,37)]),
+        ('hinweis', 'Das Teammitglied kann sich mit dem Passwort sofort anmelden. Gib es deshalb nur auf einem sicheren Weg weiter.'),
+        ('schritt', 4, 'Rollen im Kundenkonto öffnen', 'Auch bei deinen Kunden kannst du Rollen ändern. Gehe zu <span class="ui">Benutzer &amp; Zugriff</span> › <span class="ui">Accounts</span> und klicke beim Kunden auf das Symbol mit den <b>zwei Personen</b>.'),
+        ('bild', '04-konten.jpg', 'Symbol Team und Rollen in der Kontenliste', [P(1108,211,27,28)]),
+        ('schritt', 5, 'Rolle im Kundenkonto ändern', 'Du siehst alle Personen in diesem Konto. Wähle rechts neben dem Namen die neue Rolle und klicke auf <span class="ui">Rollen speichern</span>.'),
+        ('bild', '05-kunde.jpg', 'Team und Rollen eines Kundenkontos', [P(1122,253,102,24), P(1068,655,187,39)]),
+        ('schritt', 6, 'Geänderte Rolle neu anwenden', 'Ein Kundenkonto arbeitet mit einer <b>Kopie</b> deiner Rolle. Hast du die Rolle später geändert, klicke hier auf den <b>runden Pfeil</b>. Dann bekommt das Konto den neuesten Stand.'),
+        ('bild', '06-erneut.jpg', 'Runder Pfeil zum erneuten Anwenden der Rolle', [P(1225,253,25,25)]),
+    ],
+    faq=[
+        ('Kann eine Person mehrere Rollen haben?', 'Pro Konto wählst du eine Rolle. Braucht jemand mehr Rechte, lege dafür eine passende neue Rolle an.'),
+        ('Meine Rolle erscheint nicht in der Auswahl.', 'Die Rolle muss zuerst unter „Rollen &amp; Berechtigungen“ angelegt und gespeichert sein. Lade danach die Seite neu.'),
+        ('Ich habe eine Rolle geändert, beim Kunden passiert aber nichts.', 'Öffne „Team &amp; Rollen“ beim Kundenkonto und klicke auf den runden Pfeil. Damit wird die Rolle dort aufgefrischt.'),
+    ],
+    weiter=[('white-label-tarif-oder-rolle/', 'Nächster Schritt', 'Tarif oder Rolle? So hängt es zusammen'), ('white-label-rolle-rechte/', 'Auch hilfreich', 'Rechte im Detail einstellen')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='white-label-tarif-oder-rolle', kurz='Tarif oder Rolle? So hängt es zusammen',
+    seitentitel='Tarif und Rolle in condooOS: Warum ein Kunde eine Funktion nicht sieht',
+    titel='<span>Tarif oder Rolle?</span> So hängt es zusammen',
+    beschreibung='Ein Kunde sieht eine Funktion nicht? Hier erfährst du, wie Tarif und Rolle zusammenspielen und wo du nachsehen musst.',
+    lead='Das ist die häufigste Frage von White-Label-Partnern: „Ich habe es doch freigeschaltet, warum sieht mein Kunde es nicht?“ Die Antwort steckt fast immer im Tarif oder in der Rolle.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Einstellungen', 'Für White-Label-Partner'],
+    inhalt=[
+        ('html', '  <p><b>Stell dir ein Bürohaus vor:</b></p>\n  <ul>\n    <li><b>Der Tarif</b> bestimmt, welche Räume es im Haus überhaupt gibt.</li>\n    <li><b>Die Rolle</b> ist der Schlüsselbund einer Person. Er bestimmt, welche dieser Räume sie öffnen darf.</li>\n  </ul>\n  <p>Eine Funktion ist nur sichtbar, wenn <b>beides</b> passt: Sie ist im Tarif enthalten <b>und</b> in der Rolle erlaubt.</p>'),
+        ('schritt', 1, 'Den Tarif des Kunden nachsehen', 'Gehe zu <span class="ui">Einstellungen</span> › <span class="ui">Benutzer &amp; Zugriff</span> › <span class="ui">Accounts</span>. In der Spalte <b>Plan</b> steht, welchen Tarif dein Kunde hat.'),
+        ('bild', '01-plan.jpg', 'Spalte Plan in der Kontenliste', [P(530,176,65,62)]),
+        ('schritt', 2, 'Prüfen, ob die Funktion im Tarif ist', 'Öffne diesen Tarif unter <span class="ui">Tarife</span> und scrolle zu den <b>Planfunktionen</b>. Klappe den Bereich auf. Der Schalter bei der Funktion muss blau sein.'),
+        ('bild', '02-tarif.jpg', 'Einzelne Funktionen im Tarif mit Schaltern', [[2.3, 18.4, 4.0, 75.4]]),
+        ('schritt', 3, 'Die Rolle der Person nachsehen', 'Gehe zurück zu <span class="ui">Accounts</span> und klicke beim Kunden auf das Symbol mit den <b>zwei Personen</b>. Dort steht neben jedem Namen die Rolle.'),
+        ('bild', '03-rolle.jpg', 'Rolle einer Person im Kundenkonto', [P(1122,253,102,24)]),
+        ('schritt', 4, 'Prüfen, ob die Rolle es erlaubt', 'Öffne die Rolle unter <span class="ui">Rollen &amp; Berechtigungen</span> und klappe denselben Bereich auf. Mindestens der Haken bei <b>Lesen</b> muss gesetzt sein, sonst sieht die Person die Funktion nicht.'),
+        ('bild', '04-rechte.jpg', 'Rechte im Bereich Contacts mit der Spalte Lesen', [P(470,236,46,482)]),
+        ('schritt', 5, 'Änderungen beim Kunden ankommen lassen', 'Hast du die <b>Rolle</b> geändert, klicke beim Kundenkonto unter „Team &amp; Rollen“ auf den <b>runden Pfeil</b>. Hast du den <b>Tarif</b> geändert, weise ihn dem Konto über <span class="ui">Tarif ändern</span> noch einmal zu. Wähle dabei <b>Abrechnungsdatum beibehalten</b>, dann wird nichts extra abgebucht. Damit werden die Funktionen im Konto aktualisiert.'),
+        ('bild', '05-auffrischen.jpg', 'Denselben Tarif erneut anwenden', [P(880,309,356,40)]),
+        ('tipp', 'Bitte deinen Kunden danach, die Seite neu zu laden oder sich einmal ab- und wieder anzumelden.'),
+        ('h2', 'Kurz zusammengefasst'),
+        ('html', '  <ul>\n    <li><b>Niemand im Konto sieht die Funktion:</b> Schau zuerst in den <b>Tarif</b>.</li>\n    <li><b>Nur eine Person sieht sie nicht:</b> Schau zuerst in die <b>Rolle</b>.</li>\n    <li><b>Beides ist richtig eingestellt:</b> Wende Tarif und Rolle beim Kundenkonto neu an.</li>\n  </ul>'),
+    ],
+    faq=[
+        ('Kann eine Rolle mehr erlauben als der Tarif?', 'Nein. Was nicht im Tarif enthalten ist, gibt es in diesem Konto nicht, egal was in der Rolle steht.'),
+        ('Soll ich lieber über den Tarif oder über die Rolle sperren?', 'Geht es darum, was dein Kunde gekauft hat, nimm den Tarif. Geht es darum, was einzelne Mitarbeiter dürfen, nimm die Rolle.'),
+        ('Bekommt ein Kunde neue Funktionen automatisch?', 'Nur wenn du im Tarif und in der Rolle die zukünftigen Aktualisierungen eingeschaltet hast.'),
+    ],
+    weiter=[('white-label-tarif-funktionen/', 'Tarif', 'Funktionen im Tarif freischalten'), ('white-label-rolle-rechte/', 'Rolle', 'Rechte im Detail einstellen')],
+))
+
+if __name__ == '__main__':
+    for a in ARTIKEL:
+        bauen(a, WURZEL)

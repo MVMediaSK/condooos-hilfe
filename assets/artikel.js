@@ -19,7 +19,9 @@ window.HILFE_KATEGORIEN = [
   { id:'ki',           bereich:'nutzer', name:'KI-Agenten',                text:'Chat- und Sprach-Agenten einrichten',                  icon:'bot' },
   { id:'konto',        bereich:'nutzer', name:'Konto & Einstellungen',     text:'Team, Rechte, Domains, Datenschutz',                   icon:'gear' },
   { id:'wl-marke',     bereich:'white-label', name:'Marke & Design',        text:'Firmenname, Logos, Farben und Anmeldeseite',            icon:'palette' },
-  { id:'wl-tarife',    bereich:'white-label', name:'Tarife & Funktionen',   text:'Preise festlegen, Funktionen freischalten, Aufschläge',   icon:'layers' }
+  { id:'wl-tarife',    bereich:'white-label', name:'Tarife & Funktionen',   text:'Preise festlegen, Funktionen freischalten, Aufschläge',   icon:'layers' },
+  { id:'wl-rollen',    bereich:'white-label', name:'Rollen & Berechtigungen', text:'Festlegen, wer was sehen und tun darf',               icon:'shield' },
+  { id:'wl-kunden',    bereich:'white-label', name:'Kundenkonten & Guthaben', text:'Kunden anlegen, Tarif wechseln, Wallet, Ankündigungen', icon:'building' }
 ];
 window.HILFE_ARTIKEL = [
   { url:'kontakt-anlegen/', titel:'Einen neuen Kontakt anlegen', kat:'crm', reihe:1, dauer:'1 Min.', video:true,
@@ -293,10 +295,25 @@ window.HILFE_ARTIKEL = [
   { url:'white-label-tarif-region/', titel:'Server, Guthaben und Sichtbarkeit', kat:'wl-tarife', reihe:2, dauer:'5 Min.', video:true,
     text:'EU-Server, Sprache, Startguthaben, Weiterverkauf und Updates im Tarif einstellen.',
     stichworte:'white label tarif server eu1 us1 region sprache guthaben wallet startguthaben weiterverkauf reseller unterkonten updates sichtbar' },
-  { url:'white-label-tarif-funktionen/', titel:'Funktionen im Tarif freischalten', kat:'wl-tarife', reihe:3, dauer:'15 Min.', video:false,
+  { url:'white-label-tarif-funktionen/', titel:'Funktionen im Tarif freischalten', kat:'wl-tarife', reihe:3, dauer:'15 Min.', video:true,
     text:'Ganze Bereiche oder einzelne Funktionen für deine Kunden ein- und ausschalten.',
     stichworte:'white label tarif funktionen freischalten features bereiche sperren aktivieren planfunktionen einzeln paket' },
-  { url:'white-label-tarif-aufschlaege/', titel:'Aufschläge auf Nutzungskosten', kat:'wl-tarife', reihe:4, dauer:'10 Min.', video:false,
+  { url:'white-label-tarif-aufschlaege/', titel:'Aufschläge auf Nutzungskosten', kat:'wl-tarife', reihe:4, dauer:'10 Min.', video:true,
     text:'An E-Mail, SMS, Telefon und KI mitverdienen: Multiplikator, Festbetrag, Inklusivmenge.',
-    stichworte:'white label tarif aufschlag markup rebilling nutzungskosten verbrauch multiplikator festbetrag inklusive email sms ki verdienen' }
+    stichworte:'white label tarif aufschlag markup rebilling nutzungskosten verbrauch multiplikator festbetrag inklusive email sms ki verdienen' },
+  { url:'white-label-rolle-anlegen/', titel:'Eigene Rolle anlegen', kat:'wl-rollen', reihe:1, dauer:'5 Min.', video:false,
+    text:'Eine Rolle anlegen und ganze Bereiche mit einem Klick freischalten.',
+    stichworte:'rolle anlegen erstellen berechtigung rechte zugriff vertrieb mitarbeiter permissions white label' },
+  { url:'white-label-rolle-rechte/', titel:'Rechte im Detail einstellen', kat:'wl-rollen', reihe:2, dauer:'5 Min.', video:false,
+    text:'Lesen, Erstellen, Aktualisieren und Löschen für jede Rolle genau festlegen.',
+    stichworte:'rechte berechtigung lesen erstellen aktualisieren löschen export csv sperren verbieten rolle' },
+  { url:'white-label-rolle-sicherheit/', titel:'Sicherheit und Startseite je Rolle', kat:'wl-rollen', reihe:3, dauer:'4 Min.', video:false,
+    text:'Automatisch abmelden, Unterkonten, Startseite und Zwei-Faktor-Pflicht.',
+    stichworte:'sicherheit abmelden logout unterkonto startseite login zwei-faktor mfa 2fa rolle' },
+  { url:'white-label-rolle-zuweisen/', titel:'Rollen an Personen vergeben', kat:'wl-rollen', reihe:4, dauer:'4 Min.', video:false,
+    text:'Rollen im eigenen Team und im Kundenkonto vergeben und ändern.',
+    stichworte:'rolle zuweisen ändern team mitglied benutzer kunde unterkonto anwenden aktualisieren' },
+  { url:'white-label-tarif-oder-rolle/', titel:'Tarif oder Rolle? So hängt es zusammen', kat:'wl-rollen', reihe:5, dauer:'4 Min.', video:false,
+    text:'Dein Kunde sieht eine Funktion nicht? Hier findest du den Grund.',
+    stichworte:'tarif rolle unterschied funktion fehlt nicht sichtbar kunde sieht nicht freigeschaltet fehler' }
 ];
