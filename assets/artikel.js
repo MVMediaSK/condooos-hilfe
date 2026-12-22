@@ -290,7 +290,7 @@ window.HILFE_ARTIKEL = [
   { url:'white-label-tarif-anlegen/', titel:'Tarif anlegen und Preis festlegen', kat:'wl-tarife', reihe:1, dauer:'5 Min.', video:true,
     text:'Eigenen Tarif anlegen: Preis, Währung, Laufzeit, Testphase und Steuer.',
     stichworte:'white label tarif plan preis anlegen erstellen währung euro testphase monatlich jährlich steuer mwst abo paket' },
-  { url:'white-label-tarif-region/', titel:'Server, Guthaben und Sichtbarkeit', kat:'wl-tarife', reihe:2, dauer:'5 Min.', video:false,
+  { url:'white-label-tarif-region/', titel:'Server, Guthaben und Sichtbarkeit', kat:'wl-tarife', reihe:2, dauer:'5 Min.', video:true,
     text:'EU-Server, Sprache, Startguthaben, Weiterverkauf und Updates im Tarif einstellen.',
     stichworte:'white label tarif server eu1 us1 region sprache guthaben wallet startguthaben weiterverkauf reseller unterkonten updates sichtbar' },
   { url:'white-label-tarif-funktionen/', titel:'Funktionen im Tarif freischalten', kat:'wl-tarife', reihe:3, dauer:'15 Min.', video:false,
