@@ -270,5 +270,8 @@ window.HILFE_ARTIKEL = [
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
-    stichworte:'white label whitelabel logo hochladen firmenname unternehmensname favicon branding marke app symbol dunkler modus heller modus mediathek' }
+    stichworte:'white label whitelabel logo hochladen firmenname unternehmensname favicon branding marke app symbol dunkler modus heller modus mediathek' },
+  { url:'white-label-domains/', titel:'White-Label-Domains verbinden', kat:'wl-marke', reihe:2, dauer:'15 Min.', video:true,
+    text:'Dein System unter deiner eigenen Adresse: Frontend, Backend, Medien und Statusseite.',
+    stichworte:'white label domain subdomain cname dns frontend backend api cdn medien statusseite ssl eigene adresse testen trennen' }
 ];
