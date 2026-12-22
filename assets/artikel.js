@@ -284,6 +284,10 @@ window.HILFE_ARTIKEL = [
     text:'Fünf Mails in 14 Tagen, automatisch verschickt – mit Wartezeiten dazwischen.',
     stichworte:'e-mail sequenz serie newsletter follow-up autoresponder 14 tage warten wartezeit willkommen willkommensserie automatisch nurture liste beigetreten' },
 
+  { url:'doppelte-kontakte/', titel:'Doppelte Kontakte automatisch zusammenführen', kat:'praxis', reihe:4, dauer:'5 Min.', video:true,
+    text:'Kontaktabgleich für das ganze Konto oder eine eigene Regel in der Automatisierung.',
+    stichworte:'doppelt doppelte kontakte duplikate dubletten zusammenführen merge kontaktabgleich contact matching abgleich e-mail telefon bereinigen import' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

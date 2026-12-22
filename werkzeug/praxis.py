@@ -132,6 +132,41 @@ ARTIKEL.append(dict(K,
             ('automatisierung-verlauf/', 'Nächster Schritt', 'Automatisierung einschalten &amp; Verlauf prüfen')],
 ))
 
+# ---------------------------------------------------------------- Doppelte Kontakte
+ARTIKEL.append(dict(K,
+    ordner='doppelte-kontakte', kurz='Doppelte Kontakte zusammenführen',
+    seitentitel='Doppelte Kontakte automatisch zusammenführen – condooOS',
+    titel='Doppelte Kontakte <span>automatisch zusammenführen</span>',
+    beschreibung='So vermeidest du doppelte Kontakte in condooOS: Kontaktabgleich für das ganze Konto einstellen oder Kontakte in einer Automatisierung zusammenführen.',
+    lead='Jemand füllt dein Formular zweimal aus oder bucht einen Termin und ist schon in deiner Kontaktliste. condooOS erkennt das und führt beide Einträge zusammen. Hier siehst du, wo du das prüfst und anpasst.',
+    pills=['⏱ ca. 5 Minuten', 'Bereich: Einstellungen & Automatisierungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '  <p><b>Zwei Möglichkeiten:</b></p>\n  <ul>\n    <li><b>Kontaktabgleich (Schritte 1 bis 3):</b> gilt für dein ganzes Konto. Für die meisten reicht das völlig.</li>\n    <li><b>Schritt in einer Automatisierung (Schritte 4 bis 6):</b> wenn du für einen bestimmten Ablauf eine eigene Regel brauchst.</li>\n  </ul>'),
+        ('schritt', 1, 'Kontaktabgleich öffnen', 'Öffne die <span class="ui">Einstellungen</span>. Fahre oben mit der Maus auf <span class="ui">Daten &amp; Inhalte</span> und klicke auf <span class="ui">Contact Matching</span>. Das ist der Kontaktabgleich.'),
+        ('bild', '01-menue.jpg', 'Menü Daten und Inhalte mit dem Eintrag Contact Matching', P((695, 153, 238, 36), (687, 14, 124, 34))),
+        ('schritt', 2, 'Prüfen, was eingestellt ist', 'Jede Zeile ist ein Weg, auf dem ein Kontakt zu dir kommt, z.&nbsp;B. Formulare, Webhooks oder Kalenderbuchungen. Daneben steht, was bei einem Treffer passiert. Von Haus aus vergleicht condooOS <b>E-Mail oder Telefon</b> und führt den neuen Eintrag mit dem älteren zusammen. Passt das für dich, bist du schon fertig.'),
+        ('bild', '02-uebersicht.jpg', 'Übersicht Kontaktabgleich mit allen Eingängen', P((290, 313, 945, 38), (533, 236, 420, 36))),
+        ('schritt', 3, 'Eine Regel ändern', 'Klicke auf die Zeile, die du ändern willst. Unter <b>Was tun, wenn ein Kontakt übereinstimmt</b> wählst du, was passieren soll. Bei <b>Abgleichskriterien</b> legst du fest, welche Felder verglichen werden. <b>ODER</b> heißt: Ein Feld muss gleich sein. <b>UND</b> heißt: Alle Felder müssen gleich sein. Dann <span class="ui">Speichern</span>.'),
+        ('bild', '03-regel.jpg', 'Regel für Formularübermittlungen bearbeiten', P((760, 397, 469, 40), (1125, 497, 104, 27), (760, 535, 469, 40))),
+        ('hinweis', '<b>Vorsicht bei „Alle älteren Kontakte löschen und neuere behalten“:</b> Der ältere Kontakt wird in den neuen übernommen und danach gelöscht. Nimm im Zweifel immer den Standard „Mit älterem Kontakt zusammenführen“.'),
+        ('schritt', 4, 'Eigene Regel: Automatisierung anlegen', 'Klicke auf <span class="ui">Automatisierungen</span>, <span class="ui">Neue Automatisierung</span> und <span class="ui">Trigger auswählen</span>. Suche nach „Kontakt“, klicke auf <span class="ui">Kontakt erstellt</span> und speichere rechts.'),
+        ('bild', '04-ausloeser.jpg', 'Auslöser Kontakt erstellt in der Suche', P((16, 276, 287, 42), (12, 123, 295, 36))),
+        ('schritt', 5, 'Schritt „Kontakte zusammenführen“ einfügen', 'Wechsle auf <span class="ui">Aktionen</span> und klicke auf <span class="ui">Kontakte zusammenführen</span>. Die Strategie lässt du auf „Mit älterem bestehendem Kontakt zusammenführen“. Klicke bei <b>Abgleichkriterien</b> auf das <b>Plus</b> und wähle <b>Primäre E-Mail</b>. Klicke noch einmal auf das Plus und wähle <b>Primäres Telefon</b>. Stelle die Logik auf <b>ODER</b>. Dann <span class="ui">Speichern</span>.'),
+        ('bild', '05-abgleich.jpg', 'Abgleich nach E-Mail oder Telefon', P((925, 343, 320, 281), (1091, 305, 108, 30), (1200, 244, 32, 32))),
+        ('schritt', 6, 'Verbinden und live schalten', 'Verbinde beide Schritte mit einer Linie. Klicke dann auf den Pfeil am Speichern-Knopf und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '06-live.jpg', 'Fertiger Ablauf und Speichern-Menü', P((1015, 106, 251, 44), (1202, 8, 66, 39))),
+        ('tipp', 'Die Regel in einer Automatisierung hat immer Vorrang vor dem Kontaktabgleich in den Einstellungen.'),
+    ],
+    faq=[
+        ('Welche Felder soll ich vergleichen?', 'Am besten E-Mail oder Telefon. Nur der Name reicht nicht: Zwei Menschen können gleich heißen, und dann würden fremde Daten vermischt.'),
+        ('Woher weiß ich, welcher Kontakt übrig bleibt?', 'Beim Standard bleibt der ältere Kontakt. Die neuen Angaben werden bei ihm eingetragen.'),
+        ('Was bedeutet „Nichts tun“?', 'Im Kontaktabgleich legt condooOS dann jeden Kontakt neu an, auch wenn es ihn schon gibt. In einer Automatisierung bekommst du stattdessen zwei Wege, JA und NEIN, je nachdem, ob ein passender Kontakt gefunden wurde.'),
+        ('Gilt das auch beim Import einer CSV-Datei?', 'Ja. Dafür gibt es im Kontaktabgleich eine eigene Zeile „CSV-Importe“.'),
+    ],
+    weiter=[('kontakte-importieren/', 'Passend dazu', 'Kontakte importieren'),
+            ('automatisierung-logik/', 'Mehr dazu', 'Bedingungen, Warten &amp; Logik')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)
