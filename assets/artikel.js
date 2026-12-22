@@ -256,5 +256,8 @@ window.HILFE_ARTIKEL = [
     stichworte:'zahlungen transaktionen umsatz abonnements abo mrr disputes rückbuchung chargeback reconciliation abgleich csv export stripe' },
   { url:'zahlungsanbieter-verbinden/', titel:'Zahlungsanbieter verbinden', kat:'zahlungen', reihe:7, dauer:'3 Min.', video:true,
     text:'Stripe, PayPal oder GoCardless verbinden, damit Kunden online bezahlen können.',
-    stichworte:'stripe paypal gocardless zahlungsanbieter gateway verbinden api schlüssel online bezahlen karte lastschrift klarna einstellungen integrationen' }
+    stichworte:'stripe paypal gocardless zahlungsanbieter gateway verbinden api schlüssel online bezahlen karte lastschrift klarna einstellungen integrationen' },
+  { url:'double-opt-in-einrichten/', titel:'Double-Opt-in einrichten', kat:'automation', reihe:8, dauer:'6 Min.', video:true,
+    text:'Newsletter-Anmeldungen per E-Mail bestätigen lassen: Liste, Bestätigungsmail und beide Wege danach.',
+    stichworte:'double opt-in doppelt opt in doi newsletter anmeldung bestätigen bestätigungsmail bestätigungslink einwilligung dsgvo liste opt-in-liste abmelden flow' }
 ];
