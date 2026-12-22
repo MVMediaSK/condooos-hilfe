@@ -384,6 +384,14 @@ window.HILFE_ARTIKEL = [
     text:'Wer aktiv ist, sammelt Punkte. So weißt du, wen du zuerst anrufst.',
     stichworte:'lead scoring punkte bewertung engagement score heisse leads kontaktbewertung qualität' },
 
+  { url:'anruf-verpasst/', titel:'Nach einem verpassten Anruf automatisch eine SMS senden', kat:'praxis', reihe:29, dauer:'4 Min.', video:true,
+    text:'Der Anrufer weiß sofort, dass du dich meldest.',
+    stichworte:'verpasster anruf missed call text back telefon sms rückruf anrufer' },
+
+  { url:'angebot-wird-rechnung/', titel:'Aus einem angenommenen Angebot automatisch eine Rechnung machen', kat:'praxis', reihe:30, dauer:'4 Min.', video:true,
+    text:'Angebot angenommen, Rechnung erstellt und verschickt.',
+    stichworte:'angebot akzeptiert angenommen rechnung umwandeln automatisch erstellen quote invoice' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

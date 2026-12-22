@@ -855,6 +855,62 @@ ARTIKEL.append(dict(K,
             ('anfrage-melden/', 'Mehr dazu', 'Neue Anfragen sofort melden')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='anruf-verpasst', kurz='Verpasster Anruf',
+    seitentitel='Nach einem verpassten Anruf automatisch eine SMS senden – condooOS',
+    titel='Nach einem verpassten Anruf <span>automatisch eine SMS senden</span>',
+    beschreibung='Niemand geht ans Telefon? condooOS schickt dem Anrufer sofort eine SMS.',
+    lead='Wer niemanden erreicht, ruft oft gleich beim Nächsten an. Eine kurze SMS zeigt: Du hast den Anruf gesehen und meldest dich.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Du brauchst eine <b>Telefonnummer in condooOS</b>, die Anrufe annehmen und SMS senden kann. Eingerichtet wird sie in den Einstellungen unter Telefon.</p>'),
+        ('schritt', 1, 'Auslöser: Verpasster Anruf', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Verpasster Anruf</span>. Bei <b>Telefonnummern</b> kannst du einzelne Nummern auswählen. Lässt du das Feld leer, gilt der Ablauf für alle. Klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-ausloeser.jpg', 'Auslöser Verpasster Anruf', P((925, 366, 331, 102), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 2, 'SMS an den Anrufer', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">SMS senden</span> hinzu. Wähle bei <b>Senden an</b> „Bestimmte Telefonnummer“ und trage <code>{{payload.from}}</code> ein. Das ist die Nummer, die gerade angerufen hat.'),
+        ('bild', '02-empfaenger.jpg', 'Empfänger ist die Nummer des Anrufers', P((925, 422, 320, 40), (925, 374, 320, 40), (16, 276, 287, 42))),
+        ('schritt', 3, 'Text schreiben', 'Schreibe kurz, wer du bist und wann du zurückrufst. Klicke dann auf <span class="ui">Speichern</span>.'),
+        ('bild', '03-text.jpg', 'Kurzer SMS-Text mit der Ankündigung des Rückrufs', P((925, 473, 320, 110), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und live schalten', 'Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (580, 112, 440, 552))),
+        ('tipp', 'Damit der Rückruf nicht vergessen wird, hänge noch den Schritt <b>Benachrichtigung senden</b> an dein Team an.'),
+    ],
+    faq=[
+        ('Wann gilt ein Anruf als verpasst?', 'Wenn niemand rangeht oder der Anruf innerhalb von 15 Sekunden abgebrochen wird.'),
+        ('Klappt das auch bei Anrufen vom Festnetz?', 'Viele Festnetzanschlüsse können keine SMS empfangen. Dort kommt deine Nachricht dann nicht an.'),
+        ('Kostet die SMS etwas?', 'Ja, SMS werden pro Nachricht berechnet. Halte den Text deshalb kurz.'),
+    ],
+    weiter=[('sms-automatisch/', 'Passt dazu', 'SMS automatisch senden'),
+            ('anfrage-melden/', 'Mehr dazu', 'Neue Anfragen sofort melden')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='angebot-wird-rechnung', kurz='Angebot wird Rechnung',
+    seitentitel='Aus einem angenommenen Angebot automatisch eine Rechnung machen – condooOS',
+    titel='Aus einem angenommenen Angebot <span>automatisch eine Rechnung machen</span>',
+    beschreibung='Kunde nimmt dein Angebot an, condooOS erstellt und verschickt die Rechnung.',
+    lead='Dein Kunde sagt Ja. Jetzt alles noch einmal in eine Rechnung tippen? Nein, das erledigt condooOS.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Voraussetzung: Du schreibst deine Angebote in condooOS. Wie das geht, steht unter <a href="../angebot-erstellen/">Angebot erstellen</a>.</p>'),
+        ('schritt', 1, 'Auslöser: Angebot akzeptiert', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Angebot akzeptiert</span>. Weiter unten kannst du auf einen Kontakttyp oder ein Tag einschränken. Meistens lässt du beides so stehen und klickst auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-ausloeser.jpg', 'Auslöser Angebot akzeptiert', P((16, 276, 287, 42), (925, 526, 320, 40), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Rechnung erstellen lassen', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Angebot in Rechnung umwandeln</span> hinzu. Bei <b>Angebot</b> bleibt der Standard stehen: „Das Dokument, um das es in diesem Durchlauf geht“. Damit nimmt condooOS immer genau das Angebot, das gerade angenommen wurde.'),
+        ('bild', '02-umwandeln.jpg', 'Angebot in Rechnung umwandeln mit der Standard-Auswahl', P((925, 418, 331, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Rechnung verschicken', 'Füge <span class="ui">Rechnung senden</span> hinzu. Schreibe Betreff und Nachricht auf Deutsch, sonst geht ein englischer Standardtext raus. Der Platzhalter <code>{{invoice.link}}</code> führt deinen Kunden direkt zur Rechnung.'),
+        ('bild', '03-senden.jpg', 'Betreff und Nachricht mit dem Link zur Rechnung', P((925, 343, 320, 130), (925, 195, 320, 40), (925, 534, 320, 89), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und live schalten', 'Verbinde die drei Kästen von oben nach unten. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (634, 86, 332, 604))),
+        ('hinweis', 'Teste den Ablauf zuerst mit einem kleinen Angebot an deine eigene E-Mail-Adresse. Prüfe dabei Betrag, Steuer und Rechnungsnummer.'),
+    ],
+    faq=[
+        ('Bleibt mein Angebot erhalten?', 'Ja. Es wird nur als umgewandelt markiert. Am Angebot selbst ändert sich nichts.'),
+        ('Ich möchte die Rechnung vorher prüfen. Geht das?', 'Ja. Lass Schritt 3 weg und verschicke die Rechnung nach deiner Prüfung selbst.'),
+        ('Wie nimmt mein Kunde das Angebot an?', 'Er bekommt einen Link zu seiner Angebotsseite. Dort kann er es annehmen oder ablehnen.'),
+    ],
+    weiter=[('angebot-erstellen/', 'Vorher', 'Angebot erstellen'),
+            ('zahlungserinnerung/', 'Nächster Schritt', 'An offene Rechnungen erinnern')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)
