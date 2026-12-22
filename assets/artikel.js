@@ -316,6 +316,14 @@ window.HILFE_ARTIKEL = [
     text:'Vorname, Termin oder Link automatisch in Nachrichten einsetzen.',
     stichworte:'platzhalter merge felder variablen vorname personalisieren anrede buchungslink zusammenführungsfelder' },
 
+  { url:'nachfassen/', titel:'Automatisch nachfassen per E-Mail und SMS', kat:'praxis', reihe:12, dauer:'6 Min.', video:true,
+    text:'Erst eine E-Mail, zwei Tage später eine SMS. Ganz von allein.',
+    stichworte:'nachfassen follow up followup nachfragen anfrage lead e-mail sms warten kanäle sequenz' },
+
+  { url:'nachfassen-stoppen/', titel:'Nachfassen stoppen, sobald jemand antwortet', kat:'praxis', reihe:13, dauer:'3 Min.', video:true,
+    text:'Kontakt automatisch aus einem laufenden Ablauf nehmen.',
+    stichworte:'stoppen beenden aus flow entfernen sequenz abbrechen antwort customer replied nachfassen' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

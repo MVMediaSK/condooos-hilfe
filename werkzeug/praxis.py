@@ -378,6 +378,63 @@ ARTIKEL.append(dict(K,
             ('email-sequenz-14-tage/', 'Nächster Schritt', 'E-Mail-Sequenz über 14 Tage')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='nachfassen', kurz='Automatisch nachfassen',
+    seitentitel='Automatisch nachfassen per E-Mail und SMS – condooOS',
+    titel='Automatisch nachfassen per <span>E-Mail und SMS</span>',
+    beschreibung='Erst eine E-Mail, zwei Tage später eine SMS: So fasst condooOS bei neuen Anfragen automatisch für dich nach.',
+    lead='Viele Anfragen gehen verloren, weil niemand nachfragt. Hier baust du einen Ablauf, der das für dich übernimmt: erst per E-Mail, dann per SMS.',
+    pills=['⏱ ca. 6 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('schritt', 1, 'Auslöser: Formular gesendet', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Formular gesendet</span>. Wähle dein Formular und eine Opt-in-Liste aus und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-formular.jpg', 'Formular und Opt-in-Liste im Auslöser', P((925, 254, 331, 40), (925, 346, 331, 100), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Erste E-Mail schreiben', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">E-Mail senden</span> hinzu. Wähle dieselbe Opt-in-Liste und schreibe Betreff und Text. Stelle am Ende eine einfache Frage, auf die man leicht antworten kann.'),
+        ('bild', '02-email.jpg', 'Betreff und Text der ersten E-Mail', P((925, 405, 320, 178), (925, 225, 320, 40), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Zwei Tage warten', 'Füge aus <span class="ui">Logik</span> den Schritt <span class="ui">Warten</span> hinzu. Trage bei <b>Dauer</b> die <b>2</b> ein und wähle bei <b>Einheit</b> „Tage“.'),
+        ('bild', '03-warten.jpg', 'Wartezeit von zwei Tagen', P((925, 346, 331, 40), (925, 430, 331, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 4, 'SMS zum Nachfragen', 'Füge <span class="ui">SMS senden</span> hinzu und frage kurz und freundlich nach. Dafür brauchst du eine verbundene Telefonnummer. Hast du keine, nimm einfach eine zweite E-Mail.'),
+        ('bild', '04-sms.jpg', 'Kurze Nachfrage per SMS', P((925, 505, 320, 78), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 5, 'Verbinden und live schalten', 'Verbinde alle Kästen von oben nach unten mit Linien und gib dem Ablauf den Namen „Nachfassen“. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '05-live.jpg', 'Fertiger Ablauf mit E-Mail, Wartezeit und SMS', P((1015, 106, 251, 44), (1202, 8, 66, 39), (685, 87, 230, 604))),
+        ('hinweis', 'So wie der Ablauf jetzt ist, bekommt jeder die SMS, auch wer schon geantwortet hat. Richte deshalb gleich danach <a href="../nachfassen-stoppen/">Nachfassen stoppen</a> ein. Das dauert zwei Minuten.'),
+    ],
+    faq=[
+        ('Wie oft soll ich nachfassen?', 'Zwei bis drei Nachrichten mit ein paar Tagen Abstand sind ein guter Anfang. Danach lieber eine Pause machen.'),
+        ('Kann ich noch WhatsApp dazunehmen?', 'Ja, mit dem Schritt <b>WhatsApp senden</b>. Beachte dabei die 24-Stunden-Regel. Mehr dazu unter <a href="../whatsapp-automatisch/">WhatsApp automatisch senden</a>.'),
+        ('Warum bekommt ein Kontakt die E-Mail nicht?', 'Die E-Mail geht nur an Kontakte, die in der gewählten Opt-in-Liste stehen. Nimm deshalb im Auslöser und in der E-Mail dieselbe Liste.'),
+    ],
+    weiter=[('sms-automatisch/', 'Passt dazu', 'SMS nach einer Anfrage'),
+            ('nachfassen-stoppen/', 'Nächster Schritt', 'Nachfassen stoppen')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='nachfassen-stoppen', kurz='Nachfassen stoppen',
+    seitentitel='Nachfassen stoppen, sobald jemand antwortet – condooOS',
+    titel='Nachfassen stoppen, <span>sobald jemand antwortet</span>',
+    beschreibung='So nimmt condooOS einen Kontakt automatisch aus einer laufenden Automatisierung, sobald er dir antwortet.',
+    lead='Nichts ist peinlicher als eine Nachfrage an jemanden, der längst geantwortet hat. Mit diesem kleinen Ablauf passiert dir das nicht.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Du brauchst dafür schon einen Ablauf, der gestoppt werden soll, z.&nbsp;B. aus der Anleitung <a href="../nachfassen/">Automatisch nachfassen</a>.</p>'),
+        ('schritt', 1, 'Auslöser wählen', 'Lege eine <b>neue</b> Automatisierung an. Klicke auf <span class="ui">Trigger auswählen</span>, suche nach „Customer“ und klicke auf <span class="ui">Customer Replied</span>. Das heißt: Kunde hat geantwortet.'),
+        ('bild', '01-ausloeser.jpg', 'Auslöser Customer Replied in der Suche', P((16, 276, 287, 42), (12, 123, 295, 36))),
+        ('schritt', 2, 'Alle Kanäle gelten lassen', 'Lass bei <b>Kanal</b> „Any channel“ stehen, also jeden Kanal. Das Feld darunter bleibt leer. So zählt jede Antwort, egal ob per E-Mail, SMS, WhatsApp oder Chat. Klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '02-kanal.jpg', 'Auslöser für Antworten auf allen Kanälen', P((925, 318, 331, 40), (925, 402, 331, 40), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Kontakt aus dem Ablauf nehmen', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Aus Flow entfernen</span> hinzu. Wähle bei <b>Ziel-Flow</b> den Ablauf aus, der enden soll, hier „Nachfassen“. Klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '03-entfernen.jpg', 'Ziel-Flow Nachfassen im Schritt Aus Flow entfernen', P((925, 254, 331, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und live schalten', 'Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (784, 322, 32, 134))),
+        ('tipp', 'Das klappt auch mit anderen Auslösern. Nimm z.&nbsp;B. <b>Termin gebucht</b> oder <b>Rechnung bezahlt</b>, wenn deine Nachrichten danach aufhören sollen.'),
+    ],
+    faq=[
+        ('Bekommt der Kontakt dann gar nichts mehr von mir?', 'Doch. Gestoppt wird nur der ausgewählte Ablauf, und nur für diesen einen Kontakt. Alles andere läuft normal weiter.'),
+        ('Kann ich mehrere Abläufe auf einmal stoppen?', 'Ja. Füge den Schritt <b>Aus Flow entfernen</b> einfach mehrmals hintereinander ein und wähle jedes Mal einen anderen Ablauf.'),
+        ('Zählt auch eine automatische Abwesenheitsnotiz als Antwort?', 'Das kann passieren, denn auch sie ist eine eingehende E-Mail. Schau deshalb bei wichtigen Anfragen selbst noch einmal in den Posteingang.'),
+    ],
+    weiter=[('nachfassen/', 'Vorher', 'Automatisch nachfassen'),
+            ('email-sequenz-14-tage/', 'Passt dazu', 'E-Mail-Sequenz über 14 Tage')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)
