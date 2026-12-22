@@ -9,6 +9,7 @@ KOPF = '''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{seitentitel} – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <meta name="description" content="{beschreibung}">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="../assets/hilfe.css">
