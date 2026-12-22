@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stripe, PayPal & Co. mit condooOS verbinden – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="So verbindest du Stripe, PayPal oder einen anderen Zahlungsanbieter mit condooOS, damit Kunden Rechnungen und Checkout-Formulare online bezahlen können.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#zahlungen">Zahlungen &amp; Rechnungen</a> › Zahlungsanbieter verbinden</div>
+  <h1><span>Zahlungsanbieter</span> verbinden</h1>
+  <p class="lead">Damit Kunden online bezahlen können – per Karte, Lastschrift oder PayPal –, verbindest du einmalig deinen Zahlungsanbieter. Danach steht er in Rechnungen und Checkout-Formularen zur Auswahl.</p>
+  <div class="meta"><span class="pill">⏱ ca. 3 Minuten</span><span class="pill">Bereich: Einstellungen</span><span class="pill">Für Admins</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="zahlungsanbieter-verbinden.mp4" controls preload="metadata" poster="bilder/01-zahlungen-reiter.jpg"></video>
+  </div>
+
+  <div class="step"><div class="num">1</div><div>
+    <h3>Zahlungs-Integrationen öffnen</h3>
+    <p>Klicke links auf <span class="ui">Einstellungen</span>, oben auf <span class="ui">Entwickler</span> und dann auf <span class="ui">Integrationen</span>. Der erste Reiter heißt <span class="ui">Zahlungen</span>. Ganz oben unter <b>Verbundene Gateways</b> stehen alle Anbieter, die schon verbunden sind.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-zahlungen-reiter.jpg" alt="Reiter Zahlungen mit Verbundene Gateways" loading="lazy">
+    <span class="mark" style="left:18.3%;top:17.9%;width:9.5%;height:3.6%"></span>
+    <span class="mark" style="left:18.0%;top:28.6%;width:79.4%;height:18.5%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Anbieter auswählen</h3>
+    <p>Darunter siehst du alle Anbieter als Karten: <b>Stripe</b>, <b>Stripe (API-Schlüssel)</b>, <b>PayPal</b>, <b>GoCardless</b> für Lastschriften und weitere. Für die meisten ist <b>Stripe</b> die beste Wahl: Ein Klick auf <span class="ui">Verbinden</span> leitet dich zu Stripe weiter. Dort meldest du dich an, wählst dein Konto und bestätigst den Zugriff. Karten, Lastschrift, Klarna und alle anderen Zahlarten, die du in Stripe eingeschaltet hast, stehen danach in condooOS bereit.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-anbieter.jpg" alt="Karten der Zahlungsanbieter Stripe, PayPal, GoCardless und weitere" loading="lazy">
+    <span class="mark" style="left:44.9%;top:26.1%;width:25.5%;height:28.2%"></span>
+    <span class="mark" style="left:72.0%;top:26.1%;width:25.3%;height:28.2%"></span>
+    <span class="mark" style="left:18.0%;top:57.3%;width:79.4%;height:39.2%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Alternative: Stripe mit API-Schlüssel</h3>
+    <p>Möchtest du Stripe ohne Weiterleitung verbinden, klicke bei <b>Stripe (API-Schlüssel)</b> auf <span class="ui">Verbinden</span>. Trage den <b>öffentlichen</b> und den <b>geheimen Schlüssel</b> aus deinem Stripe-Dashboard ein (Entwickler › API-Schlüssel) und gib dem Konto eine Bezeichnung. Der geheime Schlüssel wird bei Stripe geprüft, verschlüsselt gespeichert und nie wieder angezeigt.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-api-schluessel.jpg" alt="Fenster Stripe mit einem API-Schlüssel verbinden" loading="lazy">
+    <span class="mark" style="left:68.0%;top:19.4%;width:30.3%;height:24.5%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Zum Ausprobieren nimmst du die Test-Schlüssel aus Stripe (sie beginnen mit pk_test und sk_test). Damit kannst du Rechnungen und Checkouts mit Testkarten durchspielen, ohne dass echtes Geld fließt.</div>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Nach dem Verbinden</h3>
+    <p>Der Anbieter erscheint oben unter <b>Verbundene Gateways</b>. Du kannst mehrere Stripe-Konten verbinden und dort festlegen, welches das Hauptkonto ist. In jeder Rechnung wählst du dann unter <b>Zahlungsoptionen</b>, welche Anbieter der Kunde nutzen darf, und Checkout-Formulare nehmen Zahlungen entgegen.</p>
+  </div></div>
+  <div class="tipp hinweis"><b>Wichtig:</b> Gib deinen geheimen Schlüssel nie per E-Mail oder Chat weiter – wer ihn hat, kann auf dein Stripe-Konto zugreifen. Trage ihn nur selbst direkt in condooOS ein.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Was ist CRM Pay?</dt>
+    <dd>Ein eigener Zahlungsdienst, der laut condooOS bald kommt. Er ist derzeit als „Demnächst“ markiert und nur für die USA und Kanada vorgesehen.</dd>
+    <dt>Welchen Weg soll ich bei Stripe nehmen?</dt>
+    <dd>Der normale Stripe-Knopf ist am einfachsten, weil du keine Schlüssel kopieren musst. Den Weg über API-Schlüssel nimmst du, wenn du Stripe genau so steuern willst oder die Weiterleitung nicht klappt.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../rechnung-erstellen/"><small>Weiter</small><b>Eine Rechnung erstellen</b></a>
+    <a class="weiter-k" href="../checkout-formular/"><small>Verkaufen</small><b>Ein Checkout-Formular bauen</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>

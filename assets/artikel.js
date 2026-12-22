@@ -253,5 +253,8 @@ window.HILFE_ARTIKEL = [
     stichworte:'angebot quote kostenvoranschlag entwurf angenommen abgelehnt gesendet' },
   { url:'zahlungen-ueberblick/', titel:'Zahlungen und Abos im Blick', kat:'zahlungen', reihe:6, dauer:'3 Min.', video:true,
     text:'Transaktionen, Abonnements, Rückbuchungen und Abgleich – mit CSV-Export.',
-    stichworte:'zahlungen transaktionen umsatz abonnements abo mrr disputes rückbuchung chargeback reconciliation abgleich csv export stripe' }
+    stichworte:'zahlungen transaktionen umsatz abonnements abo mrr disputes rückbuchung chargeback reconciliation abgleich csv export stripe' },
+  { url:'zahlungsanbieter-verbinden/', titel:'Zahlungsanbieter verbinden', kat:'zahlungen', reihe:7, dauer:'3 Min.', video:true,
+    text:'Stripe, PayPal oder GoCardless verbinden, damit Kunden online bezahlen können.',
+    stichworte:'stripe paypal gocardless zahlungsanbieter gateway verbinden api schlüssel online bezahlen karte lastschrift klarna einstellungen integrationen' }
 ];

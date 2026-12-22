@@ -171,13 +171,40 @@ ARTIKEL.append(dict(K,
         ('bild', '03-abgleich.jpg', 'Seite Reconciliation für die letzten 30 Tage', [[17.9, 9.0, 33.0, 5.6]]),
         ('schritt', 4, 'Abonnements', 'Im Reiter <span class="ui">Abonnements</span> siehst du alle laufenden Kunden-Abos: Anzahl aktiver Abos, den <b>monatlich wiederkehrenden Umsatz</b> und die Gesamtzahl. Oben filterst du nach Zahlungsanbieter, holst mit <span class="ui">Vom Anbieter aktualisieren</span> den neuesten Stand und exportierst die Liste als CSV.'),
         ('bild', '04-abonnements.jpg', 'Abonnements mit Kennzahlen und Anbieter-Filter', [[18.0, 19.6, 80.1, 16.5], [67.7, 10.7, 30.4, 4.4]]),
-        ('hinweis', 'Damit hier Zahlungen auftauchen, muss ein Zahlungsanbieter verbunden sein. Das machst du in den Einstellungen; in jeder Rechnung führt dich der Link „In den Einstellungen verbinden“ direkt dorthin.'),
+        ('hinweis', 'Damit hier Zahlungen auftauchen, muss ein Zahlungsanbieter verbunden sein. Wie das geht, steht in der Anleitung <a href="../zahlungsanbieter-verbinden/">Zahlungsanbieter verbinden</a>.'),
     ],
     faq=[
         ('Warum sehe ich keine Zahlungen?', 'Entweder ist noch kein Zahlungsanbieter verbunden oder es wurde noch nichts bezahlt. Zahlungen per Überweisung erscheinen nicht automatisch – markiere die Rechnung dann von Hand als bezahlt.'),
         ('Kostet condooOS extra Gebühren für Abos?', 'Laut condooOS werden Abos als einzelne Zahlungen abgerechnet, ohne zusätzliche Stripe-Abo-Gebühren.'),
     ],
-    weiter=[('produkt-anlegen/', 'Zurück zum Anfang', 'Ein Produkt anlegen')],
+    weiter=[('zahlungsanbieter-verbinden/', 'Weiter', 'Zahlungsanbieter verbinden')],
+))
+
+# ---------------------------------------------------------------- Zahlungsanbieter
+ARTIKEL.append(dict(K,
+    ordner='zahlungsanbieter-verbinden', kurz='Zahlungsanbieter verbinden',
+    seitentitel='Stripe, PayPal & Co. mit condooOS verbinden',
+    titel='<span>Zahlungsanbieter</span> verbinden',
+    beschreibung='So verbindest du Stripe, PayPal oder einen anderen Zahlungsanbieter mit condooOS, damit Kunden Rechnungen und Checkout-Formulare online bezahlen können.',
+    lead='Damit Kunden online bezahlen können – per Karte, Lastschrift oder PayPal –, verbindest du einmalig deinen Zahlungsanbieter. Danach steht er in Rechnungen und Checkout-Formularen zur Auswahl.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Einstellungen', 'Für Admins'],
+    inhalt=[
+        ('schritt', 1, 'Zahlungs-Integrationen öffnen', 'Klicke links auf <span class="ui">Einstellungen</span>, oben auf <span class="ui">Entwickler</span> und dann auf <span class="ui">Integrationen</span>. Der erste Reiter heißt <span class="ui">Zahlungen</span>. Ganz oben unter <b>Verbundene Gateways</b> stehen alle Anbieter, die schon verbunden sind.'),
+        ('bild', '01-zahlungen-reiter.jpg', 'Reiter Zahlungen mit Verbundene Gateways', [[18.3, 17.9, 9.5, 3.6], [18.0, 28.6, 79.4, 18.5]]),
+        ('schritt', 2, 'Anbieter auswählen', 'Darunter siehst du alle Anbieter als Karten: <b>Stripe</b>, <b>Stripe (API-Schlüssel)</b>, <b>PayPal</b>, <b>GoCardless</b> für Lastschriften und weitere. Für die meisten ist <b>Stripe</b> die beste Wahl: Ein Klick auf <span class="ui">Verbinden</span> leitet dich zu Stripe weiter. Dort meldest du dich an, wählst dein Konto und bestätigst den Zugriff. Karten, Lastschrift, Klarna und alle anderen Zahlarten, die du in Stripe eingeschaltet hast, stehen danach in condooOS bereit.'),
+        ('bild', '02-anbieter.jpg', 'Karten der Zahlungsanbieter Stripe, PayPal, GoCardless und weitere', [[44.9, 26.1, 25.5, 28.2], [72.0, 26.1, 25.3, 28.2], [18.0, 57.3, 79.4, 39.2]]),
+        ('schritt', 3, 'Alternative: Stripe mit API-Schlüssel', 'Möchtest du Stripe ohne Weiterleitung verbinden, klicke bei <b>Stripe (API-Schlüssel)</b> auf <span class="ui">Verbinden</span>. Trage den <b>öffentlichen</b> und den <b>geheimen Schlüssel</b> aus deinem Stripe-Dashboard ein (Entwickler › API-Schlüssel) und gib dem Konto eine Bezeichnung. Der geheime Schlüssel wird bei Stripe geprüft, verschlüsselt gespeichert und nie wieder angezeigt.'),
+        ('bild', '03-api-schluessel.jpg', 'Fenster Stripe mit einem API-Schlüssel verbinden', [[68.0, 19.4, 30.3, 24.5]]),
+        ('tipp', 'Zum Ausprobieren nimmst du die Test-Schlüssel aus Stripe (sie beginnen mit pk_test und sk_test). Damit kannst du Rechnungen und Checkouts mit Testkarten durchspielen, ohne dass echtes Geld fließt.'),
+        ('schritt', 4, 'Nach dem Verbinden', 'Der Anbieter erscheint oben unter <b>Verbundene Gateways</b>. Du kannst mehrere Stripe-Konten verbinden und dort festlegen, welches das Hauptkonto ist. In jeder Rechnung wählst du dann unter <b>Zahlungsoptionen</b>, welche Anbieter der Kunde nutzen darf, und Checkout-Formulare nehmen Zahlungen entgegen.'),
+        ('hinweis', 'Gib deinen geheimen Schlüssel nie per E-Mail oder Chat weiter – wer ihn hat, kann auf dein Stripe-Konto zugreifen. Trage ihn nur selbst direkt in condooOS ein.'),
+    ],
+    faq=[
+        ('Was ist CRM Pay?', 'Ein eigener Zahlungsdienst, der laut condooOS bald kommt. Er ist derzeit als „Demnächst“ markiert und nur für die USA und Kanada vorgesehen.'),
+        ('Welchen Weg soll ich bei Stripe nehmen?', 'Der normale Stripe-Knopf ist am einfachsten, weil du keine Schlüssel kopieren musst. Den Weg über API-Schlüssel nimmst du, wenn du Stripe genau so steuern willst oder die Weiterleitung nicht klappt.'),
+    ],
+    weiter=[('rechnung-erstellen/', 'Weiter', 'Eine Rechnung erstellen'),
+            ('checkout-formular/', 'Verkaufen', 'Ein Checkout-Formular bauen')],
 ))
 
 if __name__ == '__main__':
