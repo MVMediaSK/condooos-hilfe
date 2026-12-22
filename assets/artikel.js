@@ -300,6 +300,22 @@ window.HILFE_ARTIKEL = [
     text:'Nach Tag, Liste oder Filter auswählen und einzelne Gruppen ausschließen.',
     stichworte:'empfänger zielgruppe auswählen newsletter broadcast tag liste smart-liste filter ausschließen segment abmeldung' },
 
+  { url:'sms-automatisch/', titel:'SMS automatisch nach einer Anfrage senden', kat:'praxis', reihe:8, dauer:'4 Min.', video:true,
+    text:'Formular ausgefüllt? Der Kontakt bekommt sofort eine SMS von dir.',
+    stichworte:'sms automatisch senden formular anfrage lead telefon nummer nachricht workflow' },
+
+  { url:'whatsapp-automatisch/', titel:'WhatsApp automatisch nach einer Buchung senden', kat:'praxis', reihe:9, dauer:'4 Min.', video:true,
+    text:'Termin gebucht? Datum, Uhrzeit und Link kommen per WhatsApp.',
+    stichworte:'whatsapp automatisch senden termin buchung bestätigung kalender 24 stunden workflow' },
+
+  { url:'sms-antwort/', titel:'Automatisch auf eingehende SMS antworten', kat:'praxis', reihe:10, dauer:'5 Min.', video:true,
+    text:'Kunde schreibt ein Stichwort und bekommt sofort die passende Antwort.',
+    stichworte:'sms antwort stichwort keyword eingehend customer replied automatisch antworten buchungslink whatsapp' },
+
+  { url:'platzhalter/', titel:'Platzhalter in Nachrichten verwenden', kat:'praxis', reihe:11, dauer:'3 Min.', video:true,
+    text:'Vorname, Termin oder Link automatisch in Nachrichten einsetzen.',
+    stichworte:'platzhalter merge felder variablen vorname personalisieren anrede buchungslink zusammenführungsfelder' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

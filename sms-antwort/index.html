@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automatisch auf eingehende SMS antworten – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Ein Kunde schreibt dir ein Stichwort per SMS und bekommt sofort die passende Antwort, zum Beispiel deinen Buchungslink.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#praxis">Automationen in der Praxis</a> › Auf SMS reagieren</div>
+  <h1>Automatisch auf eingehende SMS <span>antworten</span></h1>
+  <p class="lead">„Schick TERMIN an diese Nummer.“ Wer das tut, bekommt sofort deinen Buchungslink. Hier siehst du, wie du so ein Stichwort einrichtest.</p>
+  <div class="meta"><span class="pill">⏱ ca. 5 Minuten</span><span class="pill">Bereich: Automatisierung</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="sms-antwort.mp4" controls preload="metadata" poster="bilder/01-ausloeser.jpg"></video>
+  </div>
+
+  <div class="step"><div class="num">1</div><div>
+    <h3>Auslöser wählen</h3>
+    <p>Lege eine neue Automatisierung an. Klicke auf <span class="ui">Trigger auswählen</span>, suche nach „Customer“ und klicke auf <span class="ui">Customer Replied</span>. Das heißt: Kunde hat geantwortet.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-ausloeser.jpg" alt="Auslöser Customer Replied in der Suche" loading="lazy">
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+    <span class="mark" style="left:0.9%;top:17.1%;width:23.0%;height:5.0%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Kanal und Stichwort festlegen</h3>
+    <p>Wähle bei <b>Kanal</b> „SMS“. Trage bei <b>Nachricht enthält</b> dein Stichwort ein, z.&nbsp;B. <b>TERMIN</b>. Klicke auf <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-stichwort.jpg" alt="Kanal SMS und Stichwort TERMIN" loading="lazy">
+    <span class="mark" style="left:72.3%;top:55.8%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:44.2%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Antwort schreiben</h3>
+    <p>Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">SMS senden</span> hinzu und schreibe deine Antwort.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-sms.jpg" alt="Antwort-SMS mit Buchungslink" loading="lazy">
+    <span class="mark" style="left:72.3%;top:67.4%;width:25.0%;height:13.6%"></span>
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Buchungslink einfügen</h3>
+    <p>Klicke im Text an die Stelle, an der der Link stehen soll. Klicke dann auf <span class="ui">Merge-Felder</span>, öffne <span class="ui">Kalender</span> und klicke bei deinem Kalender auf <b>Buchungslink</b>. Danach auf <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-link.jpg" alt="Buchungslink des Kalenders in den Merge-Feldern" loading="lazy">
+    <span class="mark" style="left:74.9%;top:67.2%;width:21.2%;height:6.1%"></span>
+    <span class="mark" style="left:73.8%;top:20.8%;width:23.4%;height:4.7%"></span>
+  </figure>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Verbinden und live schalten</h3>
+    <p>Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/05-live.jpg" alt="Fertiger Ablauf mit dem Menü zum Veröffentlichen" loading="lazy">
+    <span class="mark" style="left:79.3%;top:14.7%;width:19.6%;height:6.1%"></span>
+    <span class="mark" style="left:93.9%;top:1.1%;width:5.2%;height:5.4%"></span>
+    <span class="mark" style="left:61.2%;top:41.1%;width:2.5%;height:18.6%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Nimm ein kurzes, klares Stichwort, das sonst selten in Nachrichten vorkommt. Für jedes Stichwort legst du eine eigene Automatisierung an.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Geht das auch mit WhatsApp oder E-Mail?</dt>
+    <dd>Ja. Wähle bei <b>Kanal</b> einfach WhatsApp, Email oder Live chat. Mit „Any channel“ gilt es für alle Kanäle. Nimm dann auch bei der Antwort den passenden Kanal.</dd>
+    <dt>Was passiert, wenn ich kein Stichwort eintrage?</dt>
+    <dd>Dann startet der Ablauf bei jeder eingehenden Nachricht auf diesem Kanal.</dd>
+    <dt>Warum erscheint „Zuerst in ein Textfeld klicken“?</dt>
+    <dd>Diese Meldung kommt, wenn du vor dem Einfügen nicht in das Nachrichtenfeld geklickt hast. Klicke hinein und versuche es noch einmal.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../sms-automatisch/"><small>Passt dazu</small><b>SMS nach einer Anfrage</b></a>
+    <a class="weiter-k" href="../platzhalter/"><small>Nächster Schritt</small><b>Platzhalter verwenden</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>
