@@ -1,18 +1,23 @@
 /* condooOS Hilfe-Center: Kategorien + Artikel-Liste.
    Neuer Artikel = ein Eintrag in ARTIKEL (Ordnername als url). Startseite, Suche und Kategorien aktualisieren sich dann von selbst. */
+/* Bereiche der Startseite. Jede Kategorie gehört über "bereich" zu einem davon. */
+window.HILFE_BEREICHE = [
+  { id:'nutzer',      name:'Nutzer',      text:'Für alle, die täglich mit condooOS arbeiten',          icon:'users' },
+  { id:'white-label', name:'White Label', text:'Für alle, die ihr eigenes White-Label-System einrichten', icon:'layers' }
+];
 window.HILFE_KATEGORIEN = [
-  { id:'start',        name:'Erste Schritte',            text:'Einloggen, Oberfläche kennenlernen, Konto einrichten', icon:'rocket' },
-  { id:'crm',          name:'CRM & Kontakte',            text:'Kontakte anlegen, Tags, Smart-Listen, Import',          icon:'users' },
-  { id:'posteingang',  name:'Posteingang & Nachrichten', text:'E-Mails, Chats und Nachrichten an einem Ort',          icon:'inbox' },
-  { id:'pipelines',    name:'Pipelines & Deals',         text:'Verkaufschancen und Aufgaben im Blick',                icon:'columns' },
-  { id:'kalender',     name:'Kalender & Termine',        text:'Buchungsseiten, Termine, Erinnerungen',                icon:'calendar' },
-  { id:'zahlungen',    name:'Zahlungen & Rechnungen',    text:'Produkte, Gutscheine, Rechnungen, Angebote, Abos',                      icon:'wallet' },
-  { id:'marketing',    name:'Marketing',                 text:'Tracking-Links, Bewertungen, Social Media, Affiliates',                  icon:'megaphone' },
-  { id:'webseiten',    name:'Webseiten & Sitebuilder',   text:'Websites, Funnels, Kurse, Webinare und Communitys',                icon:'globe' },
-  { id:'formulare',    name:'Formulare',                 text:'Formulare, Checkout, Logik, Felder und Signaturen',           icon:'form' },
-  { id:'automation',   name:'Automatisierungen',         text:'Abläufe, die von selbst laufen',                       icon:'bolt' },
-  { id:'ki',           name:'KI-Agenten',                text:'Chat- und Sprach-Agenten einrichten',                  icon:'bot' },
-  { id:'konto',        name:'Konto & Einstellungen',     text:'Team, Rechte, Domains, Datenschutz',                   icon:'gear' }
+  { id:'start',        bereich:'nutzer', name:'Erste Schritte',            text:'Einloggen, Oberfläche kennenlernen, Konto einrichten', icon:'rocket' },
+  { id:'crm',          bereich:'nutzer', name:'CRM & Kontakte',            text:'Kontakte anlegen, Tags, Smart-Listen, Import',          icon:'users' },
+  { id:'posteingang',  bereich:'nutzer', name:'Posteingang & Nachrichten', text:'E-Mails, Chats und Nachrichten an einem Ort',          icon:'inbox' },
+  { id:'pipelines',    bereich:'nutzer', name:'Pipelines & Deals',         text:'Verkaufschancen und Aufgaben im Blick',                icon:'columns' },
+  { id:'kalender',     bereich:'nutzer', name:'Kalender & Termine',        text:'Buchungsseiten, Termine, Erinnerungen',                icon:'calendar' },
+  { id:'zahlungen',    bereich:'nutzer', name:'Zahlungen & Rechnungen',    text:'Produkte, Gutscheine, Rechnungen, Angebote, Abos',                      icon:'wallet' },
+  { id:'marketing',    bereich:'nutzer', name:'Marketing',                 text:'Tracking-Links, Bewertungen, Social Media, Affiliates',                  icon:'megaphone' },
+  { id:'webseiten',    bereich:'nutzer', name:'Webseiten & Sitebuilder',   text:'Websites, Funnels, Kurse, Webinare und Communitys',                icon:'globe' },
+  { id:'formulare',    bereich:'nutzer', name:'Formulare',                 text:'Formulare, Checkout, Logik, Felder und Signaturen',           icon:'form' },
+  { id:'automation',   bereich:'nutzer', name:'Automatisierungen',         text:'Abläufe, die von selbst laufen',                       icon:'bolt' },
+  { id:'ki',           bereich:'nutzer', name:'KI-Agenten',                text:'Chat- und Sprach-Agenten einrichten',                  icon:'bot' },
+  { id:'konto',        bereich:'nutzer', name:'Konto & Einstellungen',     text:'Team, Rechte, Domains, Datenschutz',                   icon:'gear' }
 ];
 window.HILFE_ARTIKEL = [
   { url:'kontakt-anlegen/', titel:'Einen neuen Kontakt anlegen', kat:'crm', reihe:1, dauer:'1 Min.', video:true,
