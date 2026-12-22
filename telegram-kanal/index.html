@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telegram mit condooOS verbinden – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="So verbindest du einen Telegram-Bot mit condooOS und beantwortest Telegram-Nachrichten direkt im Posteingang.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#posteingang">Posteingang</a> › Telegram verbinden</div>
+  <h1><span>Telegram</span> mit condooOS verbinden</h1>
+  <p class="lead">Deine Kunden schreiben gern über Telegram? Verbinde einen eigenen Telegram-Bot. Seine Nachrichten landen dann direkt in deinem Posteingang.</p>
+  <div class="meta"><span class="pill">⏱ ca. 5 Minuten</span><span class="pill">Bereich: Posteingang</span><span class="pill">Für Admins</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="telegram-kanal.mp4" controls preload="metadata" poster="bilder/01-kachel.jpg"></video>
+  </div>
+
+<h2>Vorher: Bot in Telegram anlegen</h2>
+  <ol>
+    <li>Öffne Telegram und suche nach <b>@BotFather</b>. Achte auf den blauen Haken.</li>
+    <li>Schreibe ihm <code>/newbot</code>.</li>
+    <li>Gib deinem Bot einen Namen, z.&nbsp;B. „Praxis Sonnenhof“.</li>
+    <li>Wähle einen Benutzernamen. Er muss auf <code>bot</code> enden, z.&nbsp;B. <code>praxis_sonnenhof_bot</code>.</li>
+    <li>BotFather schickt dir ein <b>Token</b>, also eine lange Folge aus Zahlen und Buchstaben. Kopiere es.</li>
+  </ol>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Telegram auswählen</h3>
+    <p>Öffne <span class="ui">Posteingang</span> › <span class="ui">Kanäle</span> und klicke rechts oben auf <span class="ui">Verbinden</span>. Wähle die Kachel <span class="ui">Telegram</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-kachel.jpg" alt="Kachel Telegram in der Auswahl" loading="lazy">
+    <span class="mark" style="left:79.5%;top:38.9%;width:8.7%;height:15.4%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Bot-Token einfügen</h3>
+    <p>Gib dem Kanal einen Namen und füge das Token von BotFather in das Feld <b>Bot-Token</b> ein.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-token.jpg" alt="Feld für das Bot-Token" loading="lazy">
+    <span class="mark" style="left:60.0%;top:57.4%;width:37.0%;height:6.1%"></span>
+    <span class="mark" style="left:60.0%;top:24.6%;width:37.0%;height:6.1%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Das Token ist wie ein Passwort. Wer es kennt, kann deinen Bot steuern. Gib es nicht weiter.</div>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Kanal anlegen und testen</h3>
+    <p>Klicke auf <span class="ui">Neuer Kanal</span>. Öffne dann deinen Bot in Telegram, tippe auf <span class="ui">Starten</span> und schreibe eine Nachricht. Schau danach in deinen Posteingang, ob sie angekommen ist.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-speichern.jpg" alt="Knopf Neuer Kanal" loading="lazy">
+    <span class="mark" style="left:79.4%;top:88.9%;width:18.1%;height:6.7%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Dein Bot hat einen eigenen Link: <code>t.me/</code> und dahinter der Benutzername. Setze ihn auf deine Website oder in deine E-Mail-Signatur.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Kann ich Kontakte über Telegram zuerst anschreiben?</dt>
+    <dd>Nein. Ein Telegram-Bot darf erst antworten, wenn die Person ihn gestartet oder ihm geschrieben hat.</dd>
+    <dt>Kann ich mein privates Telegram verbinden?</dt>
+    <dd>Nein, dieser Kanal arbeitet mit einem Bot. Dein privates Telegram bleibt davon getrennt.</dd>
+    <dt>Kostet der Bot etwas?</dt>
+    <dd>Bei Telegram ist das Anlegen eines Bots kostenlos.</dd>
+    <dt>Ich habe das Token verloren.</dt>
+    <dd>Schreibe BotFather <code>/mybots</code>, wähle deinen Bot und öffne „API Token“. Dort siehst du es wieder.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../gespeicherte-antworten/"><small>Nächster Schritt</small><b>Gespeicherte Antworten anlegen</b></a>
+    <a class="weiter-k" href="../kanaele-uebersicht/"><small>Passt dazu</small><b>Welche Kanäle gibt es?</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>

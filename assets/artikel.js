@@ -50,10 +50,10 @@ window.HILFE_ARTIKEL = [
     stichworte:'recording aufnahme bildschirm screen video erklärvideo loom kamera mikrofon transkript' },
 
   /* Posteingang */
-  { url:'gespeicherte-antworten/', titel:'Gespeicherte Antworten anlegen', kat:'posteingang', reihe:3, dauer:'3 Min.', video:true,
+  { url:'gespeicherte-antworten/', titel:'Gespeicherte Antworten anlegen', kat:'posteingang', reihe:10, dauer:'3 Min.', video:true,
     text:'Textbausteine für häufige Fragen anlegen und per Kürzel einfügen.',
     stichworte:'gespeicherte antworten textbausteine vorlagen snippets kürzel schnellantwort platzhalter posteingang' },
-  { url:'kanaele-verbinden/', titel:'Kanäle verbinden & Website-Chat einrichten', kat:'posteingang', reihe:2, dauer:'6 Min.', video:true,
+  { url:'kanaele-verbinden/', titel:'Website-Chat einrichten', kat:'posteingang', reihe:3, dauer:'6 Min.', video:true,
     text:'E-Mail, SMS, WhatsApp & Co. verbinden und einen Live-Chat für die Website einrichten.',
     stichworte:'kanäle verbinden live chat website chat widget einbauen code whatsapp telegram sms e-mail slack begrüßung spam schutz' },
   { url:'posteingang-ueberblick/', titel:'Der Posteingang: alle Nachrichten an einem Ort', kat:'posteingang', reihe:1, dauer:'4 Min.', video:true,
@@ -435,6 +435,34 @@ window.HILFE_ARTIKEL = [
   { url:'email-domain-verbinden/', titel:'E-Mails mit eigener Domain verschicken', kat:'start', reihe:8, dauer:'10 Min.', video:true,
     text:'Domain verbinden, DNS-Einträge setzen und Absender anlegen.',
     stichworte:'e-mail email domain verbinden dns spf dkim dmarc mx absender adresse crm-mail postfach versenden kanal spam' },
+
+  { url:'kanaele-uebersicht/', titel:'Welche Kanäle gibt es?', kat:'posteingang', reihe:2, dauer:'4 Min.', video:true,
+    text:'Alle Kanäle im Überblick: was heute geht, was du brauchst und was extra kostet.',
+    stichworte:'kanäle channels übersicht welche email sms telefon whatsapp telegram slack live chat instagram facebook messenger api kosten posteingang' },
+
+  { url:'sms-kanal/', titel:'SMS-Kanal einrichten und testen', kat:'posteingang', reihe:5, dauer:'4 Min.', video:true,
+    text:'SMS-Kanal anlegen, kostenlos testen und die erste SMS schreiben.',
+    stichworte:'sms kanal einrichten testleitung test nummer telefonnummer nachricht senden zeichen segment posteingang' },
+
+  { url:'whatsapp-kanal/', titel:'WhatsApp verbinden', kat:'posteingang', reihe:6, dauer:'3 Min.', video:true,
+    text:'Deine WhatsApp-Nummer in den Posteingang holen.',
+    stichworte:'whatsapp verbinden personal business qr code koppeln handy kanal kosten android sms' },
+
+  { url:'telegram-kanal/', titel:'Telegram verbinden', kat:'posteingang', reihe:7, dauer:'5 Min.', video:true,
+    text:'Telegram-Bot anlegen und Nachrichten im Posteingang beantworten.',
+    stichworte:'telegram bot botfather token verbinden kanal messenger' },
+
+  { url:'slack-kanal/', titel:'Slack verbinden', kat:'posteingang', reihe:8, dauer:'10 Min.', video:true,
+    text:'Eigene Slack-App mit condooOS verbinden.',
+    stichworte:'slack verbinden app bot token signing secret signaturgeheimnis integration kanal' },
+
+  { url:'team-chat/', titel:'Team-Chat für interne Nachrichten', kat:'posteingang', reihe:9, dauer:'3 Min.', video:true,
+    text:'Interne Absprachen direkt in condooOS, ohne zusätzliches Programm.',
+    stichworte:'team chat intern nachrichten kollegen mitarbeiter kanal absprache' },
+
+  { url:'kanal-bearbeiten/', titel:'Kanäle anpassen und ordnen', kat:'posteingang', reihe:4, dauer:'3 Min.', video:true,
+    text:'Name, Symbol, Farbe, Zugriff und Reihenfolge deiner Kanäle ändern.',
+    stichworte:'kanal bearbeiten umbenennen symbol farbe zugriff benutzer berechtigung reihenfolge sortieren löschen' },
 
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,

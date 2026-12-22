@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slack mit condooOS verbinden – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="So verbindest du deine eigene Slack-App mit condooOS: Bot-Token, Signaturgeheimnis und Anfrage-URL Schritt für Schritt.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#posteingang">Posteingang</a> › Slack verbinden</div>
+  <h1><span>Slack</span> mit condooOS verbinden</h1>
+  <p class="lead">Dein Team arbeitet mit Slack? Dann verbinde es mit condooOS. Du brauchst dafür eine eigene kleine Slack-App. Das klingt schwieriger, als es ist.</p>
+  <div class="meta"><span class="pill">⏱ ca. 10 Minuten</span><span class="pill">Bereich: Posteingang</span><span class="pill">Für Admins</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="slack-kanal.mp4" controls preload="metadata" poster="bilder/01-kachel.jpg"></video>
+  </div>
+
+<h2>Vorher: Slack-App anlegen</h2>
+  <ol>
+    <li>Öffne <code>api.slack.com/apps</code> und klicke auf <b>Create New App</b> › <b>From scratch</b>.</li>
+    <li>Gib der App einen Namen und wähle deinen Slack-Workspace.</li>
+    <li>Öffne <b>OAuth &amp; Permissions</b>. Füge unter <b>Bot Token Scopes</b> diese Rechte hinzu: <code>chat:write</code>, <code>im:history</code> und <code>app_mentions:read</code>.</li>
+    <li>Klicke auf <b>Install to Workspace</b>. Danach siehst du das <b>Bot-Token</b>. Es beginnt mit <code>xoxb-</code>.</li>
+    <li>Unter <b>Basic Information</b> findest du das <b>Signing Secret</b>. Das ist das Signaturgeheimnis.</li>
+  </ol>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Slack auswählen</h3>
+    <p>Öffne <span class="ui">Posteingang</span> › <span class="ui">Kanäle</span> und klicke rechts oben auf <span class="ui">Verbinden</span>. Klicke auf die Kachel <span class="ui">Slack</span>. condooOS bringt dich zu den Integrationen. Öffne dort den Reiter <span class="ui">Kommunikation</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-kachel.jpg" alt="Kachel Slack in der Auswahl" loading="lazy">
+    <span class="mark" style="left:89.5%;top:38.9%;width:8.7%;height:15.4%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Zugangsdaten eintragen</h3>
+    <p>Füge im Feld <b>Slack</b> das Bot-Token und das Signaturgeheimnis ein. Klicke auf <span class="ui">Verbinden</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-zugangsdaten.jpg" alt="Bot-Token und Signaturgeheimnis" loading="lazy">
+    <span class="mark" style="left:75.2%;top:62.9%;width:19.6%;height:16.1%"></span>
+    <span class="mark" style="left:75.2%;top:81.2%;width:6.6%;height:4.4%"></span>
+    <span class="mark" style="left:31.6%;top:22.4%;width:10.3%;height:4.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Adresse in Slack hinterlegen</h3>
+    <p>Kopiere die <b>Anfrage-URL</b>. Öffne in deiner Slack-App <b>Event Subscriptions</b>, schalte es ein und füge die Adresse bei <b>Request URL</b> ein. Ergänze unter <b>Subscribe to bot events</b> die Einträge <code>message.im</code> und <code>app_mention</code> und speichere.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-adresse.jpg" alt="Anfrage-URL zum Kopieren" loading="lazy">
+    <span class="mark" style="left:75.2%;top:91.1%;width:19.6%;height:6.4%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Bot-Token und Signaturgeheimnis sind wie Passwörter. Gib sie nicht weiter.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Welche Nachrichten kommen in condooOS an?</dt>
+    <dd>Direktnachrichten an deine Slack-App und Nachrichten, in denen sie mit @ erwähnt wird. Andere Unterhaltungen in Slack werden nicht übertragen.</dd>
+    <dt>Slack will die App neu installieren.</dt>
+    <dd>Das ist normal, wenn du Rechte geändert hast. Klicke in Slack auf <b>Reinstall to Workspace</b>.</dd>
+    <dt>Ich will nur bei neuen Anfragen benachrichtigt werden.</dt>
+    <dd>Verbinde Slack wie hier beschrieben und lege dann die Automation <a href="../slack-nachricht/">Slack-Nachricht bei neuer Anfrage</a> an.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../slack-nachricht/"><small>Nächster Schritt</small><b>Slack-Nachricht bei neuer Anfrage</b></a>
+    <a class="weiter-k" href="../team-chat/"><small>Ohne Slack</small><b>Team-Chat in condooOS nutzen</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>

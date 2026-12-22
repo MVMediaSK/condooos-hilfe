@@ -12,7 +12,7 @@ ARTIKEL.append(dict(K,
     ordner='posteingang-ueberblick', kurz='Posteingang nutzen',
     seitentitel='Der Posteingang in condooOS: alle Nachrichten an einem Ort',
     titel='Der <span>Posteingang</span>: alle Nachrichten an einem Ort',
-    beschreibung='So arbeitest du mit dem Posteingang von condooOS: E-Mail, SMS, WhatsApp, Social Media und Website-Chat in einer Liste – lesen, antworten, sortieren.',
+    beschreibung='So arbeitest du mit dem Posteingang von condooOS: E-Mail, SMS, WhatsApp, Telegram und Website-Chat in einer Liste – lesen, antworten, sortieren.',
     lead='Egal ob ein Kunde per E-Mail, WhatsApp oder über den Chat auf deiner Website schreibt – im Posteingang landet alles in einer einzigen Liste. So verpasst dein Team keine Anfrage mehr.',
     pills=['⏱ ca. 4 Minuten', 'Bereich: Posteingang', 'Für alle Nutzer'],
     inhalt=[
@@ -31,7 +31,7 @@ ARTIKEL.append(dict(K,
         ('Kann der KI-Agent im Posteingang antworten?', 'Ja. Verbinde einen KI-Agenten mit einem Kanal (z.&nbsp;B. dem Website-Chat). Er antwortet dann selbstständig und übergibt, sobald ein Teammitglied antwortet. Siehe <a href="../ki-agent-erstellen/">KI-Agent erstellen</a>.'),
         ('Was sind „Ticketing“ und die „Opt-in-Listen“ oben?', '<b>Ticketing</b> ist ein Board für Support-Fälle mit eigenen Tags und Feldern. In den <b>Opt-in-Listen</b> verwaltest du, wer welchen Nachrichten zugestimmt hat (z.&nbsp;B. Newsletter).'),
     ],
-    weiter=[('kanaele-verbinden/', 'Nächster Schritt', 'Kanäle verbinden &amp; Website-Chat einrichten')],
+    weiter=[('kanaele-uebersicht/', 'Nächster Schritt', 'Welche Kanäle gibt es?')],
 ))
 
 ARTIKEL.append(dict(K,
