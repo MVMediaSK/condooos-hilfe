@@ -276,6 +276,10 @@ window.HILFE_ARTIKEL = [
     text:'Daten aus Shop, Zapier, Make und anderen Tools empfangen und daraus Kontakte anlegen.',
     stichworte:'webhook eingehend inbound empfangen url zapier make shop schnittstelle api json payload daten übernehmen externes tool verbinden 404 secret bearer' },
 
+  { url:'kurszugang-nach-kauf/', titel:'Kurszugang nach dem Kauf automatisch freischalten', kat:'praxis', reihe:2, dauer:'5 Min.', video:true,
+    text:'Käufer bekommen sofort Zugang zu deinem Kurs – über das Produkt oder per Automatisierung mit Zugangs-Mail.',
+    stichworte:'kurs kurszugang freischalten kauf käufer zugang mitglied mitgliedschaft automatisch rechnung bezahlt passwort zugangsdaten login zugangs-mail produkt' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

@@ -8,6 +8,10 @@ WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 K = dict(kat_id='praxis', kat_name='Automationen in der Praxis')
 ARTIKEL = []
 
+def P(*b):
+    """Markierungen in Pixeln (x, y, breite, höhe) einer 1280x720-Aufnahme; wichtigste zuerst."""
+    return [[round(x/12.8,1), round(y/7.2,1), round(w/12.8,1), round(h/7.2,1)] for x, y, w, h in b]
+
 def code(t):
     return ('html', '  <pre style="background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px 20px;overflow-x:auto;font-size:14px;line-height:1.6;margin:18px 0">' + t + '</pre>')
 
@@ -52,6 +56,43 @@ ARTIKEL.append(dict(K,
     ],
     weiter=[('automatisierung-verlauf/', 'Nächster Schritt', 'Automatisierung einschalten &amp; Verlauf prüfen'),
             ('automatisierung-logik/', 'Passend dazu', 'Bedingungen, Warten &amp; Logik')],
+))
+
+# ---------------------------------------------------------------- Kurszugang nach Kauf
+ARTIKEL.append(dict(K,
+    ordner='kurszugang-nach-kauf', kurz='Kurszugang nach dem Kauf',
+    seitentitel='Kurszugang nach dem Kauf automatisch freischalten – condooOS',
+    titel='Kurszugang nach dem Kauf <span>automatisch freischalten</span>',
+    beschreibung='So bekommen Käufer in condooOS automatisch Zugang zu deinem Kurs: direkt über das Produkt oder mit einer Automatisierung samt Zugangs-Mail.',
+    lead='Jemand kauft deinen Kurs, und der Zugang ist sofort da, ohne dass du etwas tust. Dafür gibt es zwei Wege: direkt am Produkt oder mit einer Automatisierung.',
+    pills=['⏱ ca. 5 Minuten', 'Bereich: Automatisierungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '  <p><b>Welcher Weg passt zu dir?</b></p>\n  <ul>\n    <li><b>Weg 1 – am Produkt (Schritt 1):</b> der einfachste Weg. Du verkaufst den Kurs als Produkt, z.&nbsp;B. über ein Checkout-Formular. Mehr als einen Haken brauchst du nicht.</li>\n    <li><b>Weg 2 – mit Automatisierung (Schritte 2 bis 7):</b> wenn du eine eigene Zugangs-Mail schicken oder nach der Bezahlung noch mehr passieren lassen willst.</li>\n  </ul>'),
+        ('schritt', 1, 'Weg 1: Kurs am Produkt anhaken', 'Klicke links auf <span class="ui">Zahlungen</span>, dann oben auf <span class="ui">Produkte</span> und öffne dein Produkt. Im Reiter <span class="ui">Zugriff</span> klickst du bei <b>Einzelne Kurse</b> auf deinen Kurs, sodass der blaue Haken erscheint. Du kannst auch einen ganzen Mitgliederbereich oder eine Community wählen. Dann <span class="ui">Produkt aktualisieren</span>. Wer das Produkt kauft, bekommt den Zugang automatisch.'),
+        ('bild', '01-zugriff.jpg', 'Reiter Zugriff am Produkt mit angehaktem Kurs', P((768, 451, 473, 76), (1016, 640, 232, 48))),
+        ('schritt', 2, 'Weg 2: Auslöser „Rechnung bezahlt“', 'Klicke auf <span class="ui">Automatisierungen</span>, <span class="ui">Neue Automatisierung</span> und <span class="ui">Trigger auswählen</span>. Suche nach „Rechnung bezahlt“ und klicke darauf. Die Automatisierung startet, sobald eine Rechnung bezahlt ist.'),
+        ('bild', '02-ausloeser.jpg', 'Auslöser Rechnung bezahlt in der Suche', P((16, 276, 287, 42), (12, 123, 295, 36))),
+        ('schritt', 3, 'Auf die richtigen Käufer eingrenzen', 'Ohne Einschränkung startet der Ablauf bei <b>jeder</b> bezahlten Rechnung. Verkaufst du noch andere Dinge, wähle rechts bei <b>Kontakt-Tag</b> ein Tag aus, das nur deine Kurs-Kunden haben, z.&nbsp;B. „Atem-Grundkurs“. Dann <span class="ui">Speichern</span>.'),
+        ('bild', '03-tag.jpg', 'Auslöser mit der Auswahl Kontakt-Tag', P((925, 563, 320, 40))),
+        ('hinweis', 'Das Tag muss der Kontakt schon haben, <b>bevor</b> die Rechnung bezahlt ist. Vergib es also beim Erstellen der Rechnung. Ist dir das zu umständlich, nimm Weg 1: Dort hängt der Zugang fest am Produkt.'),
+        ('schritt', 4, 'Mitglied anlegen lassen', 'Wechsle links auf <span class="ui">Aktionen</span>, suche nach „Mitglied“ und klicke auf <span class="ui">Mitgliedschaftsbenutzer erstellen</span>. Wähle rechts deine <b>Mitgliedschaft</b>. E-Mail, Passwort und Name lässt du einfach <b>leer</b>: condooOS nimmt die Daten des Kontakts und erzeugt ein zufälliges Passwort.'),
+        ('bild', '04-mitglied.jpg', 'Schritt Mitgliedschaftsbenutzer erstellen mit gewählter Mitgliedschaft', P((925, 250, 320, 40), (925, 334, 320, 257))),
+        ('schritt', 5, 'Kurs auswählen', 'Scrolle rechts nach unten. Die <b>Mitgliedsrolle</b> bleibt auf „Mitglied“. Bei <b>Kurszugriff</b> wählst du <b>Nur die Kurse, die ich auswähle</b> und darunter deinen Kurs. „Alle Kurse“ öffnet auch Kurse, die du erst später hinzufügst. Dann <span class="ui">Speichern</span>.'),
+        ('bild', '05-kurs.jpg', 'Kurszugriff auf ausgewählte Kurse mit dem Atem-Grundkurs', P((925, 401, 320, 40), (925, 523, 320, 100))),
+        ('schritt', 6, 'Zugangs-Mail schreiben', 'Hänge die Aktion <span class="ui">E-Mail senden</span> an und verbinde alle Schritte mit einer Linie. Die Platzhalter findest du unter <span class="ui">Merge-Felder</span> im Bereich <b>Mitglieds-Benutzer</b>. Zwei brauchst du:<br><code>{{membership.user.password_reset_link}}</code> – Link, mit dem der Käufer sein Passwort selbst festlegt<br><code>{{membership.user.email}}</code> – seine E-Mail für die Anmeldung'),
+        ('bild', '06-mail.jpg', 'Zugangs-Mail mit Platzhaltern für Passwort-Link und E-Mail', P((925, 325, 320, 258), (925, 237, 320, 32))),
+        ('tipp', 'Schicke lieber den Link zum Festlegen des Passworts als das Passwort selbst. Das ist sicherer. Die Mail muss immer <b>nach</b> dem Schritt „Mitgliedschaftsbenutzer erstellen“ kommen, sonst bleiben die Platzhalter leer.'),
+        ('schritt', 7, 'Live schalten und testen', 'Klicke auf den Pfeil am Speichern-Knopf und dann auf <span class="ui">Save &amp; Publish Live</span>. Probiere es vor dem ersten echten Verkauf einmal mit deiner eigenen E-Mail-Adresse aus: Kommt die Mail an, und öffnet sich der Kurs? Kurs und Mitgliederbereich müssen dafür veröffentlicht sein.'),
+        ('bild', '07-live.jpg', 'Speichern-Menü mit Save und Publish Live', P((1015, 106, 251, 44), (1202, 8, 66, 39))),
+    ],
+    faq=[
+        ('Was passiert, wenn der Käufer schon Mitglied ist?', 'Er wird nicht doppelt angelegt. condooOS ergänzt den Zugang, und sein Passwort bleibt gleich.'),
+        ('Brauche ich beide Wege?', 'Nein, einer reicht. Weg 1 ist für den normalen Kursverkauf am einfachsten.'),
+        ('Die Zugangs-Mail kommt nicht an. Was kann ich tun?', 'Öffne den Verlauf der Automatisierung und schau, ob der Schritt „E-Mail senden“ übersprungen wurde. Prüfe im E-Mail-Schritt auch die <b>Opt-in-Liste</b>: Ist dort eine Liste gewählt, bekommen nur Abonnenten dieser Liste die Mail.'),
+        ('Kann ich den Zugang wieder entziehen?', 'Ja, mit der Aktion „Mitgliedschaftszugriff aktualisieren“. Zugänge, die über ein gekauftes Produkt kamen, bleiben dabei bestehen.'),
+    ],
+    weiter=[('kurs-erstellen/', 'Vorher', 'Einen Online-Kurs erstellen'),
+            ('mitgliederbereich/', 'Passend dazu', 'Einen Mitgliederbereich einrichten')],
 ))
 
 if __name__ == '__main__':
