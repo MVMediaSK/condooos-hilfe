@@ -504,6 +504,10 @@ window.HILFE_ARTIKEL = [
     text:'Cookie-Banner einschalten, Texte übersetzen, Farben wählen.',
     stichworte:'cookie banner cookies einwilligung dsgvo consent datenschutz hinweis' },
 
+  { url:'globaler-header/', titel:'Globaler Header mit Navigation', kat:'webseiten', sub:'Webseiten', reihe:6, dauer:'10 Min.', video:true,
+    text:'Einen Header mit Menü bauen, auf allen Seiten nutzen und an einer Stelle ändern.',
+    stichworte:'header kopfzeile navigation menü menüleiste navbar global sektion abschnitt logo handy hamburger footer fußzeile alle seiten' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

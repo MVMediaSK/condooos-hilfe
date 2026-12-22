@@ -56,7 +56,7 @@ UNTER = {
     },
     'webseiten': {
         'Webseiten': 'webseite-erstellen webseite-bearbeiten website-mit-ki schriften-farben website-handy popup-erstellen '
-                     'cookie-hinweis formular-einbauen bilder-austauschen menue-unterseiten seite-google seitenvorlage '
+                     'cookie-hinweis formular-einbauen bilder-austauschen menue-unterseiten globaler-header seite-google seitenvorlage '
                      'fassung-zurueckholen blog-starten',
         'Funnels': 'funnel-erstellen',
         'Webinare': 'webinar-erstellen',
