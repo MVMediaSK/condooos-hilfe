@@ -13,7 +13,7 @@ ARTIKEL = [dict(kat_id='start', kat_name='Erste Schritte',
     lead='Newsletter, Bestätigungen und Antworten sollen von deiner eigenen Adresse kommen, z.&nbsp;B. hallo@mail.deine-firma.de? Dafür verbindest du einmal deine Domain und legst einen Absender an.',
     pills=['⏱ ca. 10 Minuten + Wartezeit', 'Bereich: Einstellungen', 'Für Admins'],
     inhalt=[
-        ('html', '<p>Du brauchst dafür den Zugang zu deinem Domain-Anbieter. Das ist die Firma, bei der du deine Internetadresse gekauft hast.</p>'),
+        ('html', '<p>Du brauchst dafür den Zugang zu deinem Domain-Anbieter. Das ist die Firma, bei der du deine Internetadresse gekauft hast.</p>\n  <p>Du fragst dich, wozu das gut ist? <a href="../eigene-mail-adresse/">Warum eine eigene Mail-Adresse?</a></p>'),
         ('schritt', 1, 'Domain hinzufügen', 'Gehe zu <span class="ui">Einstellungen</span> › <span class="ui">Entwickler</span> › <span class="ui">Integrationen</span> und öffne den Reiter <span class="ui">Kommunikation</span>. Klicke bei <b>CRM-Mail</b> auf <span class="ui">Domain hinzufügen</span>.'),
         ('bild', '01-domain-hinzufuegen.jpg', 'Reiter Kommunikation mit dem Knopf Domain hinzufügen', P((290, 290, 155, 33), (246, 161, 136, 34))),
         ('schritt', 2, 'Subdomain eintragen', 'Trage eine Subdomain ein, z.&nbsp;B. <code>mail.deine-firma.de</code>, und klicke auf <span class="ui">Hinzufügen</span>. Das Einrichten kann bis zu einer Minute dauern.'),
