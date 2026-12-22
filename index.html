@@ -9,7 +9,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/hilfe.css">
 <script src="assets/hilfe.js"></script>
-<script src="assets/artikel.js?v=42"></script>
+<script src="assets/artikel.js?v=43"></script>
 <style>
 .hero.big .in{max-width:900px;padding:76px 24px 96px;text-align:center}
 .hero.big h1{font-size:56px;margin-bottom:14px}
@@ -35,6 +35,17 @@
 .cat em{display:inline-block;margin-top:10px;font-style:normal;font-size:13px;font-weight:600;color:var(--accent);background:rgba(75,162,227,.12);border-radius:999px;padding:2px 10px}
 .cat em.leer{color:var(--muted);background:var(--soft)}
 .list{display:grid;gap:12px;margin-top:18px}
+.cat b,.art b{color:var(--text)}
+#ergebnisse{scroll-margin-top:52px}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.filter:empty{display:none}
+.filter button{font:inherit;font-size:15px;font-weight:600;color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer;transition:border-color .15s}
+.filter button:hover{border-color:var(--accent)}
+.filter button small{font-weight:500;color:var(--muted);margin-left:5px;font-size:13px}
+.filter button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.filter button[aria-pressed=true] small{color:rgba(255,255,255,.8)}
+.list h3{font-size:20px;margin:26px 0 2px}
+.list h3:first-child{margin-top:12px}
 .art{display:flex;gap:18px;align-items:center;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--text);text-decoration:none;transition:border-color .15s,box-shadow .15s}
 .art:hover{border-color:rgba(42,77,209,.45);box-shadow:0 12px 30px rgba(21,34,51,.1)}
 .art .ic{flex:0 0 42px;height:42px;border-radius:10px;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--accent)}
@@ -99,6 +110,7 @@ mark{background:rgba(75,162,227,.28);color:inherit;border-radius:3px;padding:0 2
   <section class="sec hidden" id="ergebnisse">
     <button class="back oben" type="button" data-home>← Zurück zur Übersicht</button>
     <h2 id="erg-titel">Suchergebnisse</h2>
+    <div class="filter" id="erg-filter" role="group" aria-label="Unterkategorie wählen"></div>
     <div class="list" id="erg-liste"></div>
     <button class="back" type="button" data-home>← Zurück zur Übersicht</button>
   </section>
@@ -146,7 +158,10 @@ function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f
 function kat(id){for(var i=0;i<K.length;i++)if(K[i].id===id)return K[i];return {name:'',icon:'doc'};}
 function hl(t,ws){var s=esc(t);ws.forEach(function(w){if(w.length<2)return;s=s.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>');});return s;}
 function karte(a,ws){ws=ws||[];var k=kat(a.kat);
-  return '<a class="art" href="'+a.url+'"><span class="ic">'+svg(k.icon)+'</span><span><b>'+hl(a.titel,ws)+'</b><span>'+hl(a.text,ws)+'</span></span><span class="tags">'+(a.video?'<span class="tag vid">▶ Video</span>':'')+'<span class="tag">'+esc(k.name)+'</span>'+(a.dauer?'<span class="tag">'+a.dauer+'</span>':'')+'</span></a>';}
+  return '<a class="art" href="'+a.url+'"><span class="ic">'+svg(k.icon)+'</span><span><b>'+hl(a.titel,ws)+'</b><span>'+hl(a.text,ws)+'</span></span><span class="tags">'+(a.video?'<span class="tag vid">▶ Video</span>':'')+'<span class="tag">'+esc(a.sub||k.name)+'</span>'+(a.dauer?'<span class="tag">'+a.dauer+'</span>':'')+'</span></a>';}
+function kf(t){return t.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+// Unterkategorien, zu denen es schon Anleitungen gibt
+function unter(k){return (k.unter||[]).filter(function(u){return A.some(function(a){return a.kat===k.id&&a.sub===u;});});}
 var $=function(id){return document.getElementById(id);};
 // Bereiche (Nutzer / White Label) mit ihren Kategorien
 var B=window.HILFE_BEREICHE||[{id:'nutzer',name:'Nutzer',text:'',icon:'users'}],akt=B[0].id;
@@ -157,33 +172,41 @@ function bereich(id){akt=id;
   var ks=K.filter(function(k){return bid(k)===id;}),as=A.filter(function(a){return bid(kat(a.kat))===id;});
   $('bereiche').innerHTML=B.map(function(b){return '<button class="bereich" type="button" data-bereich="'+b.id+'" aria-pressed="'+(b.id===id)+'"><span class="ic">'+svg(b.icon)+'</span><span><b>'+esc(b.name)+'</b><span>'+esc(b.text)+'</span></span></button>';}).join('');
   $('kategorien').innerHTML=ks.map(function(k){var n=as.filter(function(a){return a.kat===k.id;}).length;
-    return '<button class="cat" type="button" data-kat="'+k.id+'"><span class="ic">'+svg(k.icon)+'</span><span><b>'+esc(k.name)+'</b><span>'+esc(k.text)+'</span><em class="'+(n?'':'leer')+'">'+(n?n+(n===1?' Anleitung':' Anleitungen'):'Anleitungen folgen')+'</em></span></button>';}).join('')
+    return '<button class="cat" type="button" data-kat="'+k.id+'"><span class="ic">'+svg(k.icon)+'</span><span><b>'+esc(k.name)+'</b><span>'+esc(unter(k).length>1?unter(k).join(' · '):k.text)+'</span><em class="'+(n?'':'leer')+'">'+(n?n+(n===1?' Anleitung':' Anleitungen'):'Anleitungen folgen')+'</em></span></button>';}).join('')
     ||'<div class="empty" style="grid-column:1/-1;margin:0">Hier entstehen gerade die ersten Anleitungen. Schau bald wieder vorbei!</div>';
   $('anzahl').textContent=as.length?as.length+(as.length===1?' Anleitung':' Anleitungen')+' · '+as.filter(function(a){return a.video;}).length+' mit Video':'';
   $('neu').innerHTML=as.slice(-6).reverse().map(function(a){return karte(a);}).join('');
   $('neu-titel').classList.toggle('hidden',!as.length);}
 bereich(akt);
-function zeige(titel,liste,leer){$('home').classList.add('hidden');$('ergebnisse').classList.remove('hidden');$('erg-titel').textContent=titel;
+function zeige(titel,liste,leer,filter){$('erg-filter').innerHTML=filter||'';$('home').classList.add('hidden');$('ergebnisse').classList.remove('hidden');$('erg-titel').textContent=titel;
   $('erg-liste').innerHTML=liste||'<div class="empty">'+leer+'</div>';}
 function home(){$('home').classList.remove('hidden');$('ergebnisse').classList.add('hidden');}
 function suche(q){var ws=norm(q).split(/\s+/).filter(Boolean);if(!ws.length){home();return;}
-  var r=A.map(function(a){var hay=norm(a.titel+' '+a.text+' '+a.stichworte+' '+kat(a.kat).name),t=norm(a.titel),s=0;
+  var r=A.map(function(a){var hay=norm(a.titel+' '+a.text+' '+a.stichworte+' '+kat(a.kat).name+' '+(kat(a.kat).auch||'')+' '+(a.sub||'')),t=norm(a.titel),s=0;
     ws.forEach(function(w){if(hay.indexOf(w)>-1)s+=1;if(t.indexOf(w)>-1)s+=2;});return{a:a,s:s,ok:ws.every(function(w){return hay.indexOf(w)>-1;})};})
     .filter(function(x){return x.ok;}).sort(function(x,y){return y.s-x.s;});
   zeige(r.length+(r.length===1?' Treffer':' Treffer')+' für „'+q+'“',r.map(function(x){return karte(x.a,q.split(/\s+/));}).join(''),'Dazu gibt es noch keine Anleitung. Probier ein anderes Wort, z. B. „Kontakt“ oder „E-Mail“.');}
-function zeigeKat(id){var k=kat(id);if(bid(k)!==akt)bereich(bid(k));var l=A.filter(function(a){return a.kat===id;}).sort(function(x,y){return (x.reihe||99)-(y.reihe||99);});
-  zeige(k.name,l.map(function(a){return karte(a);}).join(''),'Für dieses Thema entstehen gerade die ersten Anleitungen. Schau bald wieder vorbei!');}
+function zeigeKat(weg){var id=weg.split('/')[0],k=kat(id);if(bid(k)!==akt)bereich(bid(k));
+  var l=A.filter(function(a){return a.kat===id;}).sort(function(x,y){return (x.reihe||99)-(y.reihe||99);}),us=unter(k),
+    w=us.filter(function(u){return kf(u)===weg.split('/')[1];})[0];
+  function von(u){return l.filter(function(a){return a.sub===u;});}
+  function karten(x){return x.map(function(a){return karte(a);}).join('');}
+  function knopf(ziel,name,n,an){return '<button type="button" data-kat="'+ziel+'" aria-pressed="'+an+'">'+esc(name)+'<small>'+n+'</small></button>';}
+  zeige(k.name,us.length<2?karten(l):w?karten(von(w)):us.map(function(u){return '<h3>'+esc(u)+'</h3>'+karten(von(u));}).join('')+karten(l.filter(function(a){return us.indexOf(a.sub)<0;})),
+    'Für dieses Thema entstehen gerade die ersten Anleitungen. Schau bald wieder vorbei!',
+    us.length<2?'':knopf(id,'Alle',l.length,!w)+us.map(function(u){return knopf(id+'/'+kf(u),u,von(u).length,u===w);}).join(''));}
+function hin(){$('ergebnisse').scrollIntoView();}
 var q=$('q'),t;
 q.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){suche(q.value.trim());history.replaceState(null,'',q.value.trim()?'#suche='+encodeURIComponent(q.value.trim()):adresse());},120);});
 document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q){e.preventDefault();q.focus();}if(e.key==='Escape'){q.value='';home();history.replaceState(null,'',adresse());}});
 document.addEventListener('click',function(e){var c=e.target.closest('[data-kat]'),p=e.target.closest('[data-q]'),h=e.target.closest('[data-home]');
-  if(c){zeigeKat(c.dataset.kat);history.replaceState(null,'','#'+c.dataset.kat);window.scrollTo({top:0,behavior:'smooth'});}
+  if(c){var f=c.closest('.filter');zeigeKat(c.dataset.kat);history.replaceState(null,'','#'+c.dataset.kat);if(f){var n=$('erg-filter').querySelector('[data-kat="'+c.dataset.kat+'"]');if(n)n.focus({preventScroll:true});}else hin();}
   if(e.target.closest('[data-bereich]')){bereich(e.target.closest('[data-bereich]').dataset.bereich);history.replaceState(null,'',adresse());}
   if(p){q.value=p.dataset.q;suche(p.dataset.q);}
   if(h){q.value='';home();history.replaceState(null,'',adresse());}});
 // Direktlinks: #crm oder #suche=...
 var hsh=decodeURIComponent(location.hash.slice(1));
-if(hsh.indexOf('suche=')===0){q.value=hsh.slice(6);suche(q.value);}else if(hsh&&K.some(function(k){return k.id===hsh;}))zeigeKat(hsh);else if(istBereich(hsh))bereich(hsh);
+if(hsh.indexOf('suche=')===0){q.value=hsh.slice(6);suche(q.value);}else if(hsh&&K.some(function(k){return k.id===hsh.split('/')[0];})){zeigeKat(hsh);hin();}else if(istBereich(hsh))bereich(hsh);
 })();
 </script>
 </body>

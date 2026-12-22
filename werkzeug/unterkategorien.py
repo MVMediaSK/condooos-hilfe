@@ -1,0 +1,155 @@
+"""Unterkategorien der Hilfe – aufgebaut wie die Reiter im condooOS-Menü.
+Einzige Stelle für die Zuordnung. Neuer Artikel = Ordnername unten bei der passenden Unterkategorie eintragen, dann
+  python3 werkzeug/unterkategorien.py
+schreibt sub:'…' in assets/artikel.js und die Brotkrumen auf allen Artikelseiten neu.
+Unterkategorien ohne Artikel werden auf der Startseite nicht angezeigt und erscheinen von selbst."""
+import html, os, re, sys, unicodedata
+
+WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+JS = os.path.join(WURZEL, 'assets/artikel.js')
+
+UNTER = {
+    'posteingang': {
+        'Posteingang': 'posteingang-ueberblick team-chat',
+        'Kanäle': 'kanaele-uebersicht kanaele-verbinden kanal-bearbeiten sms-kanal whatsapp-kanal telegram-kanal slack-kanal',
+        'Gespeicherte Antworten': 'gespeicherte-antworten',
+        'Opt-in-Listen': 'double-opt-in-einrichten',
+        'Ticketing': '',
+    },
+    'crm': {
+        'Kontakte': 'kontakt-anlegen kontaktliste-anpassen kontaktprofil kontakte-importieren sammelaktionen',
+        'Kontakttypen': '',
+        'Kontaktfelder': 'kontaktfelder-anlegen',
+        'Tags': 'tags-vergeben',
+        'Smart-Listen': 'smart-listen',
+        'Schnellaktionen': '',
+    },
+    'pipelines': {
+        'Pipelines': 'pipeline-anlegen',
+        'Deals': 'deal-anlegen deals-bearbeiten',
+        'Pipeline-Felder': '',
+        'Pipeline-Typen': '',
+    },
+    'kalender': {
+        'Kalender': 'buchungskalender-erstellen kalender-einbinden kalender-gestalten buchungsregeln termin-erinnerungen',
+        'Buchungen': 'termin-eintragen buchungen-verwalten',
+        'Besprechungsräume': 'besprechungsraeume',
+    },
+    'zahlungen': {
+        'Produkte': 'produkt-anlegen',
+        'Produktarten & Felder': 'produktarten-felder',
+        'Gutscheine': 'gutscheine',
+        'Rechnungen': 'rechnung-erstellen',
+        'Angebote': 'angebot-erstellen',
+        'Transaktionen & Abos': 'zahlungen-ueberblick',
+        'Zahlungsanbieter': 'zahlungsanbieter-verbinden',
+    },
+    'marketing': {
+        'Broadcasts': 'newsletter-versenden broadcast-versenden broadcast-empfaenger',
+        'Kampagnen': 'kampagnen',
+        'Social-Planer': 'social-planer',
+        'Affiliates': 'affiliate-programm',
+        'Bewertungen': 'bewertungen-sammeln',
+        'Tracking-Links': 'tracking-links',
+        'Aufnahmen': 'bildschirm-aufnehmen',
+        'QR-Codes': '',
+    },
+    'webseiten': {
+        'Webseiten': 'webseite-erstellen webseite-bearbeiten website-mit-ki schriften-farben website-handy popup-erstellen '
+                     'cookie-hinweis formular-einbauen bilder-austauschen menue-unterseiten seite-google seitenvorlage '
+                     'fassung-zurueckholen blog-starten',
+        'Funnels': 'funnel-erstellen',
+        'Webinare': 'webinar-erstellen',
+        'Mitgliedschaften': 'mitgliederbereich',
+        'Kurse': 'kurs-erstellen',
+        'Communitys': 'community-erstellen',
+        'Tracking': 'besucher-tracking',
+        'Portal': '',
+    },
+    'formulare': {
+        'Formulare': 'formular-erstellen formular-gestalten checkout-formular formular-eintraege formulare-verwalten',
+        'Gespeicherte Formularfelder': 'formularfelder-speichern',
+        'Signaturen': 'dokumente-unterschreiben',
+    },
+    'automation': {
+        'Automatisierungen': 'automatisierung-erstellen automatisierung-verlauf automatisierung-ki automatisierung-logik '
+                             'automatisierung-testen automatisierungen-verwalten',
+        'Flow Maps': 'flow-maps',
+    },
+    'praxis': {
+        'Anfragen & neue Kontakte': 'anfrage-melden anfrage-zuweisen anfrage-wird-deal anfrage-wird-ticket ki-schreibt-an '
+                                    'freebie-verschicken kunde-oder-neu kunden-begruessen kontakte-bewerten doppelte-kontakte',
+        'Nachrichten & Nachfassen': 'email-sequenz-14-tage sms-automatisch sms-antwort nachfassen nachfassen-stoppen '
+                                    'anruf-verpasst platzhalter',
+        'Termine': 'whatsapp-automatisch termin-verpasst bewertung-bitten',
+        'Verkauf & Zahlungen': 'danke-nach-zahlung zahlungserinnerung warenkorb-erinnerung angebot-nachfassen '
+                               'angebot-wird-rechnung deal-faellig',
+        'Kurse & Kundenservice': 'kurszugang-nach-kauf kurszugang-entziehen ticket-geloest',
+        'Andere Programme': 'webhook-empfangen daten-senden google-sheets slack-nachricht',
+    },
+    'ki': {
+        'KI-Agenten': 'ki-agent-erstellen ki-agent-werkzeuge ki-agent-erreichbarkeit ki-agent-stimme',
+        'KI-Assistent': 'ki-assistent',
+        'Wissensdatenbanken': 'wissensdatenbank',
+    },
+    'konto': {
+        'Überblick': 'einstellungen-ueberblick',
+        'Domains': 'domain-verbinden',
+        'Integrationen': 'integrationen',
+        'Wallet & Abrechnung': 'karte-hinterlegen wallet-aufladen automatisch-aufladen ausgaben-ansehen',
+    },
+}
+ORT = {o: (k, s) for k, u in UNTER.items() for s, l in u.items() for o in l.split()}
+
+
+def kurzform(s):
+    s = s.lower()
+    for a, b in (('ä', 'ae'), ('ö', 'oe'), ('ü', 'ue'), ('ß', 'ss')):
+        s = s.replace(a, b)
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+
+def kategorien():
+    return dict(re.findall(r"\{ id:'([^']+)',\s*bereich:'[^']+',\s*name:'([^']+)'", open(JS, encoding='utf-8').read()))
+
+
+def krumen(ordner, kat_id, kurz):
+    """Brotkrumen: Hilfe-Center › Webseiten › Kurse › Online-Kurs erstellen"""
+    kat, sub = ORT.get(ordner, (kat_id, None))
+    e = lambda s: html.escape(s, quote=False)
+    t = f'<a href="../">Hilfe-Center</a> › <a href="../#{kat}">{e(kategorien()[kat])}</a> › '
+    if sub and sub != kategorien()[kat]:
+        t += f'<a href="../#{kat}/{kurzform(sub)}">{e(sub)}</a> › '
+    return t + kurz
+
+
+def main():
+    s = open(JS, encoding='utf-8').read()
+    ohne = []
+
+    def neu(m):
+        o = m.group(1)
+        kat, sub = ORT.get(o, (m.group(3), None))
+        if not sub and kat in UNTER:
+            ohne.append(o)
+        return f"url:'{o}/'{m.group(2)}kat:'{kat}'" + (f", sub:'{sub}'" if sub else '')
+    s = re.sub(r"url:'([^'/]+)/'(.*?)kat:'([^']+)'(?:, sub:'[^']*')?", neu, s)
+    liste = lambda k: ', '.join(f"'{x}'" for x in UNTER[k])
+    s = re.sub(r"(\{ id:'([^']+)',[^\n]*?)(?:, unter:\[[^\]]*\])? \}(,?)\n",
+               lambda m: m.group(1) + (f", unter:[{liste(m.group(2))}]" if m.group(2) in UNTER else '') + ' }' + m.group(3) + '\n', s)
+    open(JS, 'w', encoding='utf-8').write(s)
+    n = 0
+    for o, kat in re.findall(r"url:'([^'/]+)/'.*?kat:'([^']+)'", s):
+        p = os.path.join(WURZEL, o, 'index.html')
+        t = open(p, encoding='utf-8').read()
+        m = re.search(r'<div class="crumbs">(.*?)</div>', t)
+        kurz = m.group(1).split(' › ')[-1]
+        x = t.replace(m.group(0), f'<div class="crumbs">{krumen(o, kat, kurz)}</div>')
+        if x != t:
+            open(p, 'w', encoding='utf-8').write(x)
+            n += 1
+    print(n, 'Seiten angepasst; ohne Unterkategorie:', ohne or 'keine')
+
+
+if __name__ == '__main__':
+    main()

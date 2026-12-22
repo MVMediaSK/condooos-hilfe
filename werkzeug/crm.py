@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from vorlage import bauen
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-K = dict(kat_id='crm', kat_name='CRM &amp; Kontakte')
+K = dict(kat_id='crm', kat_name='Kontakte')
 LISTE = '../../kontaktliste-anpassen/bilder/01-kontaktliste.jpg'
 ARTIKEL = []
 

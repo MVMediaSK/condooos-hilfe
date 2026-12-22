@@ -2,6 +2,7 @@
 Ein Artikel = dict mit ordner, titel (HTML, <span> = Verlaufstext), seitentitel, beschreibung, lead,
 kat_id, kat_name, kurz (Brotkrumen), pills, video (Dateiname oder None), inhalt (Liste von Blöcken), faq."""
 import html, os
+from unterkategorien import krumen
 
 KOPF = '''<!DOCTYPE html>
 <html lang="de">
@@ -27,7 +28,7 @@ KOPF = '''<!DOCTYPE html>
 </div></header>
 
 <section class="hero"><div class="in">
-  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#{kat_id}">{kat_name}</a> › {kurz}</div>
+  <div class="crumbs">{krumen}</div>
   <h1>{titel}</h1>
   <p class="lead">{lead}</p>
   <div class="meta">{pills}</div>
@@ -81,7 +82,7 @@ def weiter(links):
 
 def bauen(a, wurzel):
     pills = ''.join(f'<span class="pill">{p}</span>' for p in a['pills'])
-    out = KOPF.format(pills=pills, **{k: a[k] for k in (
+    out = KOPF.format(pills=pills, krumen=krumen(a['ordner'], a['kat_id'], a['kurz']), **{k: a[k] for k in (
         'seitentitel', 'beschreibung', 'kat_id', 'kat_name', 'kurz', 'titel', 'lead')})
     # Video automatisch einbinden, sobald <ordner>/<ordner>.mp4 existiert (Videoserie Projekt 40)
     if not a.get('video') and os.path.exists(os.path.join(wurzel, a['ordner'], a['ordner'] + '.mp4')):

@@ -5,7 +5,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from vorlage import bauen
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-K = dict(kat_id='webseiten', kat_name='Webseiten &amp; Sitebuilder')
+K = dict(kat_id='webseiten', kat_name='Webseiten')
 ARTIKEL = []
 
 ARTIKEL.append(dict(K,

@@ -6,7 +6,7 @@ from vorlage import bauen
 from praxis import P
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-K = dict(kat_id='konto', kat_name='Konto &amp; Einstellungen')
+K = dict(kat_id='konto', kat_name='Einstellungen')
 ARTIKEL = []
 WEG = '<span class="ui">Einstellungen</span> › <span class="ui">Abrechnung &amp; Sicherheit</span> › <span class="ui">Wallet</span>'
 INKLUSIVE = ('tipp', '<b>Jeden Monat Guthaben von uns:</b> Je nach Plan sind im Schnitt 10 € im Monat schon dabei. Erst wenn du mehr verbrauchst, bezahlst du den Rest aus deinem eigenen Guthaben. Was du vom Monatsguthaben nicht verbrauchst, verfällt, sobald sich dein Plan verlängert. Es wird nicht in den nächsten Monat mitgenommen.')
