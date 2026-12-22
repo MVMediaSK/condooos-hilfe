@@ -1049,6 +1049,32 @@ ARTIKEL.append(dict(K,
             ('anfrage-melden/', 'Passt dazu', 'Neue Anfragen sofort melden')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='anfrage-zuweisen', kurz='Anfrage zuweisen',
+    seitentitel='Neue Anfragen automatisch einem Teammitglied zuweisen – condooOS',
+    titel='Neue Anfragen automatisch <span>dem richtigen Teammitglied zuweisen</span>',
+    beschreibung='Jede Anfrage bekommt sofort einen festen Ansprechpartner aus deinem Team.',
+    lead='„Ich dachte, du kümmerst dich darum.“ Damit dieser Satz nie mehr fällt, bekommt jede neue Anfrage von allein einen Ansprechpartner.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Automatisierung', 'Für Teams'],
+    inhalt=[
+        ('html', '<p>Voraussetzung: Deine Kollegen sind schon <a href="../team-einladen/">als Teammitglieder eingeladen</a>.</p>'),
+        ('schritt', 1, 'Auslöser: Formular gesendet', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Formular gesendet</span>. Wähle dein Formular und eine Opt-in-Liste aus und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-formular.jpg', 'Auslöser Formular gesendet', P((925, 254, 331, 40), (925, 346, 331, 100), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Teammitglied auswählen', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Kontaktinhaber aktualisieren</span> hinzu. Klicke bei <b>Inhaber auswählen</b> auf „Nicht zugewiesen“. In der Liste stehen alle aus deinem Team. Wähle die Person aus und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '02-inhaber.jpg', 'Schritt Kontaktinhaber aktualisieren', P((925, 327, 331, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Verbinden und live schalten', 'Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '03-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (580, 133, 440, 511))),
+        ('tipp', 'Du hast mehrere Formulare, zum Beispiel für Verkauf und Support? Lege für jedes Formular einen eigenen Ablauf mit der passenden Person an.'),
+    ],
+    faq=[
+        ('Bekommt die Person dann auch Bescheid?', 'Verlass dich nicht darauf. Füge am besten noch eine eigene Benachrichtigung hinzu, siehe <a href="../anfrage-melden/">Neue Anfragen sofort melden</a>.'),
+        ('Kann ich die Zuweisung später ändern?', 'Ja, jederzeit von Hand direkt beim Kontakt.'),
+        ('In der Liste steht nur eine Person. Warum?', 'Dann sind noch keine weiteren Teammitglieder da. Lade sie zuerst ein: <a href="../team-einladen/">Team einladen</a>.'),
+    ],
+    weiter=[('team-einladen/', 'Vorher', 'Team einladen'),
+            ('anfrage-melden/', 'Passt dazu', 'Neue Anfragen sofort melden')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)

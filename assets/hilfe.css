@@ -8,7 +8,7 @@
 :root[data-theme=dark]{--bg:#0b1322;--text:#e6ecf5;--muted:#9aa8bb;--line:#22304a;--soft:#142036;--card:#101b2e;--topbg:rgba(11,19,34,.82);--tippb:#68d2bf;--accent:#7fb2ff;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;font-family:var(--font);color:var(--text);background:var(--bg);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
-a{color:var(--blue)}
+a{color:var(--accent)}
 /* Kopfzeile */
 .top{position:sticky;top:0;z-index:5;background:var(--topbg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .in{max-width:1120px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:18px}

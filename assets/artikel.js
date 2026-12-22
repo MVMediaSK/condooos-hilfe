@@ -412,6 +412,10 @@ window.HILFE_ARTIKEL = [
     text:'Dein KI-Agent meldet sich von allein, auch nachts.',
     stichworte:'ki agent zuweisen anfrage antworten sofort outreach automatisch formular' },
 
+  { url:'anfrage-zuweisen/', titel:'Neue Anfragen automatisch einem Teammitglied zuweisen', kat:'praxis', reihe:36, dauer:'3 Min.', video:true,
+    text:'Jede Anfrage bekommt sofort einen festen Ansprechpartner.',
+    stichworte:'zuweisen teammitglied kontaktinhaber ansprechpartner anfrage verteilen team' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
