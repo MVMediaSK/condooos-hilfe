@@ -737,6 +737,67 @@ ARTIKEL.append(dict(K,
             ('email-sequenz-14-tage/', 'Nächster Schritt', 'E-Mail-Sequenz über 14 Tage')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='warenkorb-erinnerung', kurz='Abgebrochene Bestellung',
+    seitentitel='Abgebrochene Bestellungen automatisch nachfassen – condooOS',
+    titel='Abgebrochene Bestellungen <span>automatisch nachfassen</span>',
+    beschreibung='Jemand bricht deine Bestellung ab? condooOS schickt nach einer Stunde eine freundliche Erinnerung.',
+    lead='Viele Bestellungen scheitern nicht am Preis, sondern an der Türklingel. Eine kurze Erinnerung holt einen Teil davon zurück.',
+    pills=['⏱ ca. 6 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Du brauchst ein <a href="../checkout-formular/">Checkout-Formular</a> mit <b>mindestens zwei Seiten</b>. Name und E-Mail gehören auf die erste Seite, Produkt und Zahlung auf die zweite. condooOS speichert nämlich immer dann, wenn jemand auf die nächste Seite weiterklickt.</p>'),
+        ('schritt', 1, 'Zwischenspeichern einschalten', 'Öffne dein Formular und klicke oben auf <span class="ui">Settings</span>. Scrolle zu „Layout &amp; Erfahrung“ und schalte <span class="ui">Fortschritt auf dem Server speichern</span> ein. Speichere und veröffentliche dein Formular danach.'),
+        ('bild', '01-einstellung.jpg', 'Schalter Fortschritt auf dem Server speichern', P((95, 472, 510, 130), (591, 6, 96, 32))),
+        ('schritt', 2, 'Auslöser: abgebrochene Bestellung', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Form Partial (Abandoned Cart)</span>. Suche dein Formular aus und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '02-ausloeser.jpg', 'Auslöser Form Partial mit dem Bestellformular', P((925, 254, 331, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Eine Stunde warten', 'Füge aus <span class="ui">Logik</span> den Schritt <span class="ui">Warten</span> hinzu und stelle eine Stunde ein. So bekommt niemand eine Erinnerung, der gerade noch bestellt.'),
+        ('bild', '03-warten.jpg', 'Warten auf eine Stunde eingestellt', P((925, 346, 331, 40), (925, 430, 331, 40), (16, 276, 287, 42))),
+        ('schritt', 4, 'Freundlich erinnern', 'Füge <span class="ui">E-Mail senden</span> hinzu. Schreibe kurz und nett, und setze den Link zu deinem Bestellformular hinein.'),
+        ('bild', '04-email.jpg', 'E-Mail mit dem Link zur Bestellung', P((925, 345, 320, 238), (925, 165, 320, 40), (1095, 664, 169, 40))),
+        ('schritt', 5, 'Verbinden und live schalten', 'Verbinde die drei Kästen und gib dem Ablauf einen Namen, z.&nbsp;B. „Warenkorb-Erinnerung“. Klicke auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '05-live.jpg', 'Ablauf Warenkorb-Erinnerung mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (646, 87, 308, 603))),
+        ('schritt', 6, 'Bei Kauf die Erinnerung stoppen', 'Lege eine zweite Automatisierung an. Auslöser ist <span class="ui">Formular gesendet</span> mit demselben Formular. Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Aus Flow entfernen</span> hinzu und wähle deine „Warenkorb-Erinnerung“ aus. Verbinde beide Kästen und schalte auch diesen Ablauf live.'),
+        ('bild', '06-stoppen.jpg', 'Aus Flow entfernen mit der Warenkorb-Erinnerung', P((925, 254, 331, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('hinweis', 'Den zweiten Ablauf bitte nicht weglassen. Sonst bekommen auch Kunden eine Erinnerung, die längst bestellt haben.'),
+        ('tipp', 'Teste es selbst: Fülle die erste Seite mit deiner eigenen E-Mail-Adresse aus, klicke auf Weiter und schließe das Fenster.'),
+    ],
+    faq=[
+        ('Wo sehe ich, wer abgebrochen hat?', 'In den Einsendungen deines Formulars. Diese Einträge sind als „Teilweise“ markiert.'),
+        ('Warum startet mein Ablauf nicht?', 'Meistens hat das Formular nur eine Seite, oder der Schalter aus Schritt 1 ist aus. Prüfe auch, ob das Formular danach neu veröffentlicht wurde.'),
+        ('Darf ich diese E-Mail einfach so verschicken?', 'Eine Erinnerung an eine abgebrochene Bestellung kann rechtlich als Werbung gelten. Kläre das im Zweifel mit deinem Anwalt, am sichersten ist eine Einwilligung im Formular.'),
+    ],
+    weiter=[('checkout-formular/', 'Vorher', 'Checkout-Formular erstellen'),
+            ('danke-nach-zahlung/', 'Passt dazu', 'Nach der Zahlung automatisch danken')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='angebot-nachfassen', kurz='Angebote nachfassen',
+    seitentitel='Liegengebliebene Angebote automatisch nachfassen – condooOS',
+    titel='Liegengebliebene Angebote <span>automatisch nachfassen</span>',
+    beschreibung='Ein Deal bewegt sich seit Tagen nicht? condooOS erinnert dich und schreibt dem Kunden.',
+    lead='Angebot verschickt und dann nichts mehr gehört. Mit diesem Ablauf fällt das auf: Du bekommst einen Hinweis, und dein Kunde eine nette Nachfrage.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Du brauchst eine <a href="../pipeline-anlegen/">Pipeline</a> mit einer Spur für offene Angebote. Im Beispiel heißt sie „Angebot“.</p>'),
+        ('schritt', 1, 'Auslöser: Deal bewegt sich nicht', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Pipeline-Element blockiert</span>. Wähle deine Pipeline, trage bei <b>Mindestens inaktiv</b> 7 Tage ein und wähle die Spur „Angebot“. Klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-ausloeser.jpg', 'Pipeline Vertrieb, 7 Tage inaktiv in der Spur Angebot', P((925, 355, 331, 40), (925, 439, 331, 40), (925, 254, 331, 40), (16, 276, 287, 42))),
+        ('schritt', 2, 'Team erinnern', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Benachrichtigung senden</span> hinzu. Wähle „Den Kontaktinhaber“ und schreibe, was zu tun ist.'),
+        ('bild', '02-team.jpg', 'Benachrichtigung an den Kontaktinhaber', P((925, 310, 320, 40), (925, 442, 320, 40), (925, 574, 320, 70), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Beim Kunden nachfragen', 'Füge <span class="ui">E-Mail senden</span> hinzu. Frag einfach, ob noch etwas offen ist. Je kürzer die E-Mail, desto eher kommt eine Antwort.'),
+        ('bild', '03-email.jpg', 'Kurze E-Mail zum Nachfassen', P((925, 365, 320, 218), (925, 185, 320, 40), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und live schalten', 'Verbinde die drei Kästen von oben nach unten. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (639, 86, 322, 604))),
+        ('tipp', 'Möchtest du lieber persönlich anrufen? Dann lass die E-Mail weg und nutze nur die Benachrichtigung.'),
+    ],
+    faq=[
+        ('Geht das auch für andere Spuren?', 'Ja. Wähle eine andere Spur aus oder lass „Beliebige Spur“ stehen, dann gilt der Ablauf für die ganze Pipeline.'),
+        ('Was muss ich tun, wenn der Kunde zusagt?', 'Schiebe den Deal in die nächste Spur, zum Beispiel „Gewonnen“. Dann liegt er nicht mehr in der Spur „Angebot“.'),
+        ('Wer bekommt den Hinweis, wenn der Kontakt keinen Inhaber hat?', 'Dann wählst du bei <b>Senden an</b> besser „Bestimmte Teammitglieder“ aus.'),
+    ],
+    weiter=[('deals-bearbeiten/', 'Vorher', 'Deals bearbeiten'),
+            ('deal-faellig/', 'Passt dazu', 'An fällige Deals erinnern')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)

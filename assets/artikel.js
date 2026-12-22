@@ -368,6 +368,14 @@ window.HILFE_ARTIKEL = [
     text:'Formular ausgefüllt, PDF im Postfach, ganz ohne Handarbeit.',
     stichworte:'freebie leadmagnet lead magnet pdf download checkliste e-mail automatisch formular tracking-link' },
 
+  { url:'warenkorb-erinnerung/', titel:'Abgebrochene Bestellungen automatisch nachfassen', kat:'praxis', reihe:25, dauer:'6 Min.', video:true,
+    text:'Eine Stunde nach dem Abbruch kommt eine freundliche Erinnerung.',
+    stichworte:'warenkorb abbruch abandoned cart bestellung abgebrochen checkout erinnerung form partial kaufabbruch' },
+
+  { url:'angebot-nachfassen/', titel:'Liegengebliebene Angebote automatisch nachfassen', kat:'praxis', reihe:26, dauer:'4 Min.', video:true,
+    text:'Bewegt sich ein Deal nicht, meldet sich condooOS bei dir und beim Kunden.',
+    stichworte:'angebot nachfassen follow-up deal inaktiv stalled blockiert pipeline vertrieb erinnern' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
