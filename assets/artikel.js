@@ -408,6 +408,10 @@ window.HILFE_ARTIKEL = [
     text:'Dein Team sieht jede neue Anfrage direkt im Kanal.',
     stichworte:'slack nachricht kanal team benachrichtigung anfrage melden' },
 
+  { url:'ki-schreibt-an/', titel:'Neue Anfragen sofort von der KI beantworten lassen', kat:'praxis', reihe:35, dauer:'4 Min.', video:true,
+    text:'Dein KI-Agent meldet sich von allein, auch nachts.',
+    stichworte:'ki agent zuweisen anfrage antworten sofort outreach automatisch formular' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

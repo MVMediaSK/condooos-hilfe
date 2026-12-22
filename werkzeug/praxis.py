@@ -1020,6 +1020,35 @@ ARTIKEL.append(dict(K,
             ('anfrage-melden/', 'Passt dazu', 'Neue Anfragen sofort melden')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='ki-schreibt-an', kurz='KI schreibt Anfragen an',
+    seitentitel='KI-Agent neue Anfragen sofort anschreiben lassen – condooOS',
+    titel='Neue Anfragen sofort <span>von der KI beantworten lassen</span>',
+    beschreibung='Dein KI-Agent meldet sich bei jeder neuen Anfrage von allein und stellt die ersten Fragen.',
+    lead='Eine Anfrage kommt abends um zehn? Dein KI-Agent bedankt sich sofort und fragt schon mal das Wichtigste ab. Du übernimmst am nächsten Morgen.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Automatisierung', 'Für Fortgeschrittene'],
+    inhalt=[
+        ('html', '<p>Voraussetzung: Du hast schon einen <a href="../ki-agent-erstellen/">KI-Agenten erstellt</a> und ein E-Mail-Postfach unter <a href="../kanaele-verbinden/">Kanäle</a> verbunden.</p>'),
+        ('schritt', 1, 'Auslöser: Formular gesendet', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Formular gesendet</span>. Wähle dein Formular und eine Opt-in-Liste aus und klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-formular.jpg', 'Auslöser Formular gesendet', P((925, 254, 331, 40), (925, 346, 331, 100), (1095, 664, 169, 40))),
+        ('schritt', 2, 'KI-Agent zuweisen', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">KI-Agent zuweisen</span> hinzu. Wähle deinen Agenten, bei <b>Zielkanal</b> „E-Mail“ und bei <b>Kontaktzeitpunkt</b> „Sofort“.'),
+        ('bild', '02-agent.jpg', 'KI-Agent, Kanal und Zeitpunkt auswählen', P((925, 254, 320, 40), (925, 369, 320, 40), (925, 533, 320, 40), (16, 276, 287, 42))),
+        ('schritt', 3, 'Erste Nachricht beschreiben', 'Scrolle zu <b>Outreach-Anweisung</b>. Sag der KI in eigenen Worten, worum es in der ersten Nachricht geht. Du schreibst hier keinen fertigen Text, sondern einen Auftrag.'),
+        ('bild', '03-anweisung.jpg', 'Anweisung für die erste Nachricht der KI', P((925, 480, 320, 120), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und live schalten', 'Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (580, 133, 440, 511))),
+        ('hinweis', 'Probiere es zuerst mit deiner eigenen E-Mail-Adresse aus. So siehst du, wie die KI schreibt, bevor echte Kunden Post bekommen. Sag in der Nachricht auch offen, dass ein KI-Assistent antwortet.'),
+    ],
+    faq=[
+        ('Geht das auch über SMS oder WhatsApp?', 'Ja, beides steht bei <b>Zielkanal</b> zur Auswahl. Der Kanal muss vorher verbunden sein.'),
+        ('Kann die KI erst später schreiben?', 'Ja. Wähle bei <b>Kontaktzeitpunkt</b> „Nach Verzögerung“ oder „Zu einer bestimmten Tageszeit“.'),
+        ('Was heißt „Nur zuweisen“?', 'Die KI schreibt dann nicht von sich aus. Sie wird dem Kanal nur zugewiesen.'),
+        ('Kann ich das Gespräch an einen Menschen abgeben?', 'Ja. Dafür gibt es in den Aktionen den Schritt <b>An Menschen übergeben</b>. Er beendet die KI und legt ein Ticket für dein Team an.'),
+    ],
+    weiter=[('ki-agent-erstellen/', 'Vorher', 'KI-Agent erstellen'),
+            ('anfrage-melden/', 'Passt dazu', 'Neue Anfragen sofort melden')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)
