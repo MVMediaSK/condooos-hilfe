@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nach dem Termin automatisch um eine Bewertung bitten – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Einen Tag nach dem Termin schickt condooOS automatisch eine freundliche E-Mail mit deinem Bewertungslink.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#praxis">Automationen in der Praxis</a> › Um Bewertung bitten</div>
+  <h1>Nach dem Termin automatisch <span>um eine Bewertung bitten</span></h1>
+  <p class="lead">Zufriedene Kunden bewerten gern, sie denken nur nicht daran. Hier siehst du, wie condooOS am nächsten Tag für dich nachfragt.</p>
+  <div class="meta"><span class="pill">⏱ ca. 4 Minuten</span><span class="pill">Bereich: Automatisierung</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="bewertung-bitten.mp4" controls preload="metadata" poster="bilder/01-status.jpg"></video>
+  </div>
+
+<p>Du brauchst dafür deinen Bewertungslink. Wie du ihn anlegst, steht unter <a href="../bewertungen-sammeln/">Bewertungen sammeln</a>.</p>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Auslöser: Terminstatus geändert</h3>
+    <p>Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Terminstatus geändert</span>. Wähle deinen Kalender und setze bei <b>Buchungsstatus</b> nur den Haken bei „Attended“. Das heißt: Der Termin hat stattgefunden.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-status.jpg" alt="Kalender Erstgespräch mit dem Status Attended" loading="lazy">
+    <span class="mark" style="left:73.0%;top:69.0%;width:23.4%;height:4.2%"></span>
+    <span class="mark" style="left:72.3%;top:44.9%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Einen Tag warten</h3>
+    <p>Füge aus <span class="ui">Logik</span> den Schritt <span class="ui">Warten</span> hinzu. Trage bei <b>Dauer</b> die <b>1</b> ein und wähle „Tage“.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-warten.jpg" alt="Wartezeit von einem Tag" loading="lazy">
+    <span class="mark" style="left:72.3%;top:48.1%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:59.7%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>E-Mail mit Bewertungslink</h3>
+    <p>Füge <span class="ui">E-Mail senden</span> hinzu und wähle eine Opt-in-Liste. Schreibe zwei, drei freundliche Sätze und füge deinen eigenen Bewertungslink ein. Klicke auf <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-email.jpg" alt="E-Mail mit der Bitte um eine Bewertung" loading="lazy">
+    <span class="mark" style="left:72.3%;top:47.9%;width:25.0%;height:33.1%"></span>
+    <span class="mark" style="left:72.3%;top:22.9%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Verbinden und live schalten</h3>
+    <p>Verbinde die drei Kästen von oben nach unten. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-live.jpg" alt="Fertiger Ablauf mit dem Menü zum Veröffentlichen" loading="lazy">
+    <span class="mark" style="left:79.3%;top:14.7%;width:19.6%;height:6.1%"></span>
+    <span class="mark" style="left:93.9%;top:1.1%;width:5.2%;height:5.4%"></span>
+    <span class="mark" style="left:50.0%;top:12.1%;width:25.0%;height:83.6%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Eine Bitte um Bewertung gilt in Deutschland rechtlich meist als Werbung. Schreibe deshalb nur Kontakte an, die E-Mails von dir erlaubt haben. Frag im Zweifel deinen Rechtsberater.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Wann startet der Ablauf genau?</dt>
+    <dd>Sobald du den Termin in deinen Buchungen auf „Attended“ stellst. So geht es: <a href="../buchungen-verwalten/">Buchungen verwalten</a>.</dd>
+    <dt>Geht das auch nach einem Kauf?</dt>
+    <dd>Ja. Nimm als Auslöser <b>Rechnung bezahlt</b> und warte ein paar Tage länger, damit der Kunde das Produkt schon nutzen konnte.</dd>
+    <dt>Darf ich für eine Bewertung etwas schenken?</dt>
+    <dd>Lieber nicht. Belohnungen für Bewertungen sind auf vielen Plattformen verboten und können rechtlich Ärger machen.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../bewertungen-sammeln/"><small>Vorher</small><b>Bewertungen sammeln</b></a>
+    <a class="weiter-k" href="../termin-verpasst/"><small>Passt dazu</small><b>Verpassten Termin neu anbieten</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>

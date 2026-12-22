@@ -324,6 +324,22 @@ window.HILFE_ARTIKEL = [
     text:'Kontakt automatisch aus einem laufenden Ablauf nehmen.',
     stichworte:'stoppen beenden aus flow entfernen sequenz abbrechen antwort customer replied nachfassen' },
 
+  { url:'anfrage-wird-deal/', titel:'Aus einer Anfrage automatisch einen Deal machen', kat:'praxis', reihe:14, dauer:'4 Min.', video:true,
+    text:'Neue Anfragen landen von allein als Karte in deiner Pipeline.',
+    stichworte:'anfrage lead deal pipeline karte automatisch formular vertrieb opportunity element erstellen' },
+
+  { url:'anfrage-melden/', titel:'Team bei neuen Anfragen automatisch informieren', kat:'praxis', reihe:15, dauer:'4 Min.', video:true,
+    text:'Anfrage zuweisen und der Person sofort Bescheid geben.',
+    stichworte:'team benachrichtigen benachrichtigung zuweisen kontaktinhaber lead anfrage glocke slack mitarbeiter' },
+
+  { url:'termin-verpasst/', titel:'Verpassten Termin automatisch neu anbieten', kat:'praxis', reihe:16, dauer:'4 Min.', video:true,
+    text:'Nicht erschienen? Eine freundliche E-Mail bietet einen neuen Termin an.',
+    stichworte:'termin verpasst no show nicht erschienen neuer termin buchungslink e-mail status' },
+
+  { url:'bewertung-bitten/', titel:'Nach dem Termin automatisch um eine Bewertung bitten', kat:'praxis', reihe:17, dauer:'4 Min.', video:true,
+    text:'Am Tag danach kommt eine E-Mail mit deinem Bewertungslink.',
+    stichworte:'bewertung bitten google rezension nach termin attended automatisch e-mail' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
