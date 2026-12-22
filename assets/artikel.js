@@ -376,6 +376,14 @@ window.HILFE_ARTIKEL = [
     text:'Bewegt sich ein Deal nicht, meldet sich condooOS bei dir und beim Kunden.',
     stichworte:'angebot nachfassen follow-up deal inaktiv stalled blockiert pipeline vertrieb erinnern' },
 
+  { url:'daten-senden/', titel:'Daten automatisch an andere Programme senden', kat:'praxis', reihe:27, dauer:'5 Min.', video:true,
+    text:'Ein ausgehender Webhook gibt neue Anfragen sofort weiter.',
+    stichworte:'webhook ausgehend senden api outbound make zapier n8n json schnittstelle benutzerdefinierte api post' },
+
+  { url:'kontakte-bewerten/', titel:'Kontakte automatisch mit Punkten bewerten', kat:'praxis', reihe:28, dauer:'5 Min.', video:true,
+    text:'Wer aktiv ist, sammelt Punkte. So weißt du, wen du zuerst anrufst.',
+    stichworte:'lead scoring punkte bewertung engagement score heisse leads kontaktbewertung qualität' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

@@ -798,6 +798,63 @@ ARTIKEL.append(dict(K,
             ('deal-faellig/', 'Passt dazu', 'An fällige Deals erinnern')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='daten-senden', kurz='Daten an andere Programme senden',
+    seitentitel='Daten automatisch an andere Programme senden (Webhook) – condooOS',
+    titel='Daten automatisch <span>an andere Programme senden</span>',
+    beschreibung='Neue Anfrage in condooOS? Ein ausgehender Webhook gibt Name, E-Mail und Telefon sofort an ein anderes Programm weiter.',
+    lead='Mit einem ausgehenden Webhook schickt condooOS Daten an ein anderes Programm, zum Beispiel an Make, n8n oder deine eigene Software. Nichts muss mehr von Hand übertragen werden.',
+    pills=['⏱ ca. 5 Minuten', 'Bereich: Automatisierung', 'Für Fortgeschrittene'],
+    inhalt=[
+        ('html', '<p>Du brauchst eine <b>Webhook-Adresse</b> aus dem anderen Programm. Dort heißt sie meist „Webhook-URL“ und beginnt mit https://. Den umgekehrten Weg zeigt <a href="../webhook-empfangen/">Daten per Webhook empfangen</a>.</p>'),
+        ('schritt', 1, 'Auslöser wählen', 'Lege eine neue Automatisierung an. Im Beispiel ist <span class="ui">Formular gesendet</span> der Auslöser. Es klappt aber mit jedem anderen genauso.'),
+        ('bild', '01-formular.jpg', 'Auslöser Formular gesendet', P((925, 254, 331, 40), (925, 346, 331, 100), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Adresse eintragen', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Benutzerdefinierte API</span> hinzu. Wähle bei Methode „POST“ und füge bei <b>URL</b> deine Webhook-Adresse ein.'),
+        ('bild', '02-adresse.jpg', 'Methode POST und die Webhook-Adresse', P((925, 334, 320, 40), (925, 262, 320, 36), (16, 276, 287, 42))),
+        ('schritt', 3, 'Daten festlegen', 'Bei <b>Anforderungstext (JSON)</b> bestimmst du, was gesendet wird. Kopiere einfach diesen Text hinein und klicke auf <span class="ui">Speichern</span>:'),
+        ('html', '<pre style="background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px 20px;overflow-x:auto;font-size:14px;line-height:1.6;margin:18px 0">{\n  "name": "{{contact.first_name}}",\n  "email": "{{contact.email}}",\n  "telefon": "{{contact.phone}}"\n}</pre>'),
+        ('bild', '03-daten.jpg', 'Name, E-Mail und Telefon im Anforderungstext', P((925, 466, 320, 124), (1095, 664, 169, 40))),
+        ('schritt', 4, 'Verbinden und live schalten', 'Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '04-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (580, 138, 440, 500))),
+        ('hinweis', 'Hier gehen Kundendaten an ein anderes Programm. Sende nur, was du wirklich brauchst, und prüfe, ob du mit dem Anbieter einen Vertrag zur Auftragsverarbeitung (AVV) hast.'),
+    ],
+    faq=[
+        ('Das andere Programm verlangt einen Schlüssel. Wohin damit?', 'Klicke neben <b>Header</b> auf das Plus. Dort trägst du Namen und Wert ein, so wie es in der Anleitung des anderen Programms steht.'),
+        ('Beim anderen Programm kommt nichts an. Was tun?', 'Prüfe zuerst, ob dein Ablauf live ist und die Adresse stimmt. Im <a href="../automatisierung-verlauf/">Verlauf</a> siehst du, ob der Schritt gelaufen ist.'),
+        ('Was bedeutet Antwortzuordnung?', 'Schickt das andere Programm etwas zurück, kannst du es dort in Kontaktfelder schreiben lassen. Für den Anfang lässt du das leer.'),
+    ],
+    weiter=[('webhook-empfangen/', 'Passt dazu', 'Daten per Webhook empfangen'),
+            ('platzhalter/', 'Mehr dazu', 'Platzhalter in Nachrichten')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='kontakte-bewerten', kurz='Kontakte bewerten',
+    seitentitel='Kontakte automatisch mit Punkten bewerten (Lead-Scoring) – condooOS',
+    titel='Kontakte automatisch <span>mit Punkten bewerten</span>',
+    beschreibung='Wer aktiv ist, sammelt Punkte. So siehst du auf einen Blick, bei wem sich ein Anruf lohnt.',
+    lead='Bei vielen Kontakten stellt sich jeden Morgen die gleiche Frage: Wen rufe ich zuerst an? Punkte geben dir die Antwort.',
+    pills=['⏱ ca. 5 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Die Idee ist einfach: Für jede wichtige Handlung gibt es Punkte. Zum Beispiel 10 für eine Anfrage und 20 für einen gebuchten Termin. Je mehr Punkte, desto größer das Interesse.</p>'),
+        ('schritt', 1, 'Auslöser wählen', 'Lege eine neue Automatisierung an und wähle, wofür es Punkte gibt. Im Beispiel ist das <span class="ui">Formular gesendet</span>.'),
+        ('bild', '01-formular.jpg', 'Auslöser Formular gesendet', P((925, 254, 331, 40), (925, 346, 331, 100), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Punkte vergeben', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Kontaktbewertung aktualisieren</span> hinzu. Wähle „Engagement-Score“ und „Erhöhen (+)“ und trage bei <b>Betrag</b> die Punkte ein, z.&nbsp;B. 10.'),
+        ('bild', '02-punkte.jpg', 'Engagement-Score um 10 erhöhen', P((925, 438, 331, 40), (925, 354, 331, 40), (925, 270, 331, 40), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Verbinden und live schalten', 'Verbinde beide Kästen. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>. Für weitere Handlungen legst du je einen eigenen kleinen Ablauf an.'),
+        ('bild', '03-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (580, 138, 440, 500))),
+        ('schritt', 4, 'Die besten Kontakte anzeigen', 'Öffne <span class="ui">Kontakte</span> und klicke auf <span class="ui">Filter</span>. Wähle das Feld „Engagement-Wert“, den Operator „Greater Than or Equal“ (größer oder gleich) und z.&nbsp;B. 30. Gib dem Filter einen Namen und klicke auf <span class="ui">Als Filter speichern</span>. Ab jetzt hast du deine wichtigsten Kontakte als eigenen Reiter.'),
+        ('bild', '04-filter.jpg', 'Filter Engagement-Wert ab 30 Punkten', P((620, 268, 608, 188), (620, 567, 620, 40))),
+        ('tipp', 'Halte es am Anfang einfach. Zwei oder drei Handlungen mit Punkten reichen völlig, um die richtigen Leute zu erkennen.'),
+    ],
+    faq=[
+        ('Was ist der Unterschied zwischen Engagement- und Qualitäts-Score?', 'Das sind zwei getrennte Punktekonten. Üblich ist: Engagement zeigt, wie aktiv jemand ist. Qualität zeigt, wie gut jemand zu deinem Angebot passt.'),
+        ('Kann ich auch Punkte abziehen?', 'Ja, wähle bei Aktion „Verringern (-)“. Zum Beispiel, wenn jemand nicht zum Termin erscheint.'),
+        ('Zählen auch Anfragen von früher?', 'Nein. Punkte gibt es erst ab dem Moment, in dem dein Ablauf live ist.'),
+    ],
+    weiter=[('smart-listen/', 'Passt dazu', 'Smart-Listen nutzen'),
+            ('anfrage-melden/', 'Mehr dazu', 'Neue Anfragen sofort melden')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daten automatisch an andere Programme senden (Webhook) – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Neue Anfrage in condooOS? Ein ausgehender Webhook gibt Name, E-Mail und Telefon sofort an ein anderes Programm weiter.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#praxis">Automationen in der Praxis</a> › Daten an andere Programme senden</div>
+  <h1>Daten automatisch <span>an andere Programme senden</span></h1>
+  <p class="lead">Mit einem ausgehenden Webhook schickt condooOS Daten an ein anderes Programm, zum Beispiel an Make, n8n oder deine eigene Software. Nichts muss mehr von Hand übertragen werden.</p>
+  <div class="meta"><span class="pill">⏱ ca. 5 Minuten</span><span class="pill">Bereich: Automatisierung</span><span class="pill">Für Fortgeschrittene</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="daten-senden.mp4" controls preload="metadata" poster="bilder/01-formular.jpg"></video>
+  </div>
+
+<p>Du brauchst eine <b>Webhook-Adresse</b> aus dem anderen Programm. Dort heißt sie meist „Webhook-URL“ und beginnt mit https://. Den umgekehrten Weg zeigt <a href="../webhook-empfangen/">Daten per Webhook empfangen</a>.</p>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Auslöser wählen</h3>
+    <p>Lege eine neue Automatisierung an. Im Beispiel ist <span class="ui">Formular gesendet</span> der Auslöser. Es klappt aber mit jedem anderen genauso.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-formular.jpg" alt="Auslöser Formular gesendet" loading="lazy">
+    <span class="mark" style="left:72.3%;top:35.3%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:48.1%;width:25.9%;height:13.9%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Adresse eintragen</h3>
+    <p>Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">Benutzerdefinierte API</span> hinzu. Wähle bei Methode „POST“ und füge bei <b>URL</b> deine Webhook-Adresse ein.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-adresse.jpg" alt="Methode POST und die Webhook-Adresse" loading="lazy">
+    <span class="mark" style="left:72.3%;top:46.4%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:36.4%;width:25.0%;height:5.0%"></span>
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Daten festlegen</h3>
+    <p>Bei <b>Anforderungstext (JSON)</b> bestimmst du, was gesendet wird. Kopiere einfach diesen Text hinein und klicke auf <span class="ui">Speichern</span>:</p>
+  </div></div>
+<pre style="background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px 20px;overflow-x:auto;font-size:14px;line-height:1.6;margin:18px 0">{
+  "name": "{{contact.first_name}}",
+  "email": "{{contact.email}}",
+  "telefon": "{{contact.phone}}"
+}</pre>
+  <figure>
+    <img src="bilder/03-daten.jpg" alt="Name, E-Mail und Telefon im Anforderungstext" loading="lazy">
+    <span class="mark" style="left:72.3%;top:64.7%;width:25.0%;height:17.2%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Verbinden und live schalten</h3>
+    <p>Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-live.jpg" alt="Fertiger Ablauf mit dem Menü zum Veröffentlichen" loading="lazy">
+    <span class="mark" style="left:79.3%;top:14.7%;width:19.6%;height:6.1%"></span>
+    <span class="mark" style="left:93.9%;top:1.1%;width:5.2%;height:5.4%"></span>
+    <span class="mark" style="left:45.3%;top:19.2%;width:34.4%;height:69.4%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Hier gehen Kundendaten an ein anderes Programm. Sende nur, was du wirklich brauchst, und prüfe, ob du mit dem Anbieter einen Vertrag zur Auftragsverarbeitung (AVV) hast.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Das andere Programm verlangt einen Schlüssel. Wohin damit?</dt>
+    <dd>Klicke neben <b>Header</b> auf das Plus. Dort trägst du Namen und Wert ein, so wie es in der Anleitung des anderen Programms steht.</dd>
+    <dt>Beim anderen Programm kommt nichts an. Was tun?</dt>
+    <dd>Prüfe zuerst, ob dein Ablauf live ist und die Adresse stimmt. Im <a href="../automatisierung-verlauf/">Verlauf</a> siehst du, ob der Schritt gelaufen ist.</dd>
+    <dt>Was bedeutet Antwortzuordnung?</dt>
+    <dd>Schickt das andere Programm etwas zurück, kannst du es dort in Kontaktfelder schreiben lassen. Für den Anfang lässt du das leer.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../webhook-empfangen/"><small>Passt dazu</small><b>Daten per Webhook empfangen</b></a>
+    <a class="weiter-k" href="../platzhalter/"><small>Mehr dazu</small><b>Platzhalter in Nachrichten</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>
