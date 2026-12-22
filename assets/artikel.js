@@ -273,5 +273,11 @@ window.HILFE_ARTIKEL = [
     stichworte:'white label whitelabel logo hochladen firmenname unternehmensname favicon branding marke app symbol dunkler modus heller modus mediathek' },
   { url:'white-label-domains/', titel:'White-Label-Domains verbinden', kat:'wl-marke', reihe:2, dauer:'15 Min.', video:true,
     text:'Dein System unter deiner eigenen Adresse: Frontend, Backend, Medien und Statusseite.',
-    stichworte:'white label domain subdomain cname dns frontend backend api cdn medien statusseite ssl eigene adresse testen trennen' }
+    stichworte:'white label domain subdomain cname dns frontend backend api cdn medien statusseite ssl eigene adresse testen trennen' },
+  { url:'white-label-design/', titel:'Farben und Design anpassen', kat:'wl-marke', reihe:3, dauer:'15 Min.', video:true,
+    text:'Markenfarbe, Seitenleiste, Knöpfe, heller und dunkler Modus – und auf Wunsch eigenes CSS.',
+    stichworte:'white label design theme farben styling markenfarbe akzentfarbe seitenleiste sidebar verlauf gradient knopf button dunkel hell css javascript unterkonten übertragen' },
+  { url:'white-label-anmeldeseite/', titel:'Anmeldeseite gestalten', kat:'wl-marke', reihe:4, dauer:'10 Min.', video:true,
+    text:'Layout, Logo, Farben, Hintergrundbild und Begrüßung für deine Login-Seite.',
+    stichworte:'white label anmeldeseite login loginseite anmelden hintergrundbild logo layout begrüßung datenschutz nutzungsbedingungen' }
 ];
