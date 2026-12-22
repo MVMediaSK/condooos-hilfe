@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kunden automatisch informieren, wenn ihr Ticket gelöst ist – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Du setzt ein Ticket auf Gelöst, condooOS schreibt dem Kunden.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#praxis">Automationen in der Praxis</a> › Ticket gelöst</div>
+  <h1>Kunden automatisch informieren, <span>wenn ihr Ticket gelöst ist</span></h1>
+  <p class="lead">Nichts ist ärgerlicher, als auf eine Antwort zu warten, obwohl längst alles erledigt ist. Mit diesem Ablauf weiß dein Kunde sofort Bescheid.</p>
+  <div class="meta"><span class="pill">⏱ ca. 3 Minuten</span><span class="pill">Bereich: Automatisierung</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="ticket-geloest.mp4" controls preload="metadata" poster="bilder/01-ausloeser.jpg"></video>
+  </div>
+
+<p>Wie aus einer Anfrage überhaupt ein Ticket wird, zeigt <a href="../anfrage-wird-ticket/">Aus einer Anfrage ein Ticket machen</a>.</p>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Auslöser: Ticket ist gelöst</h3>
+    <p>Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Ticket-Status geändert</span>. Wähle dein Ticket-Board und darunter den Status „GELÖST“. Klicke auf <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-ausloeser.jpg" alt="Ticket-Status geändert auf Gelöst" loading="lazy">
+    <span class="mark" style="left:72.3%;top:46.9%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:35.3%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Kunden schreiben</h3>
+    <p>Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">E-Mail senden</span> hinzu. Sag kurz, dass alles erledigt ist, und biete an, sich noch einmal zu melden.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-email.jpg" alt="E-Mail Dein Anliegen ist erledigt" loading="lazy">
+    <span class="mark" style="left:72.3%;top:47.9%;width:25.0%;height:33.1%"></span>
+    <span class="mark" style="left:72.3%;top:22.9%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Verbinden und live schalten</h3>
+    <p>Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-live.jpg" alt="Fertiger Ablauf mit dem Menü zum Veröffentlichen" loading="lazy">
+    <span class="mark" style="left:79.3%;top:14.7%;width:19.6%;height:6.1%"></span>
+    <span class="mark" style="left:93.9%;top:1.1%;width:5.2%;height:5.4%"></span>
+    <span class="mark" style="left:45.3%;top:18.5%;width:34.4%;height:70.8%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Ein guter Moment für eine Bewertung: Hänge <b>Warten</b> (1 Tag) und eine zweite E-Mail mit deinem Bewertungslink an.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Was ist der Unterschied zwischen Gelöst und Geschlossen?</dt>
+    <dd>Das legst du für dein Team fest. Bewährt hat sich: Gelöst heißt, die Lösung ist beim Kunden. Geschlossen heißt, es kommt nichts mehr nach.</dd>
+    <dt>Kann ich den Kunden auch bei anderen Änderungen informieren?</dt>
+    <dd>Ja. Wähle im Auslöser einen anderen Status, oder nimm den Auslöser <b>Ticket-Phase geändert</b>.</dd>
+    <dt>Wo landet die Antwort des Kunden?</dt>
+    <dd>In deinem Posteingang, wenn dein E-Mail-Kanal dort verbunden ist.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../anfrage-wird-ticket/"><small>Vorher</small><b>Aus einer Anfrage ein Ticket machen</b></a>
+    <a class="weiter-k" href="../bewertung-bitten/"><small>Passt dazu</small><b>Automatisch um eine Bewertung bitten</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+</div></footer>
+</body>
+</html>

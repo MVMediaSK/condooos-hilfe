@@ -392,6 +392,10 @@ window.HILFE_ARTIKEL = [
     text:'Angebot angenommen, Rechnung erstellt und verschickt.',
     stichworte:'angebot akzeptiert angenommen rechnung umwandeln automatisch erstellen quote invoice' },
 
+  { url:'ticket-geloest/', titel:'Kunden automatisch informieren, wenn ihr Ticket gelöst ist', kat:'praxis', reihe:31, dauer:'3 Min.', video:true,
+    text:'Du setzt das Ticket auf Gelöst, condooOS schreibt dem Kunden.',
+    stichworte:'ticket gelöst support status geändert kunde informieren helpdesk geschlossen' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',

@@ -911,6 +911,32 @@ ARTIKEL.append(dict(K,
             ('zahlungserinnerung/', 'Nächster Schritt', 'An offene Rechnungen erinnern')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='ticket-geloest', kurz='Ticket gelöst',
+    seitentitel='Kunden automatisch informieren, wenn ihr Ticket gelöst ist – condooOS',
+    titel='Kunden automatisch informieren, <span>wenn ihr Ticket gelöst ist</span>',
+    beschreibung='Du setzt ein Ticket auf Gelöst, condooOS schreibt dem Kunden.',
+    lead='Nichts ist ärgerlicher, als auf eine Antwort zu warten, obwohl längst alles erledigt ist. Mit diesem Ablauf weiß dein Kunde sofort Bescheid.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Automatisierung', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '<p>Wie aus einer Anfrage überhaupt ein Ticket wird, zeigt <a href="../anfrage-wird-ticket/">Aus einer Anfrage ein Ticket machen</a>.</p>'),
+        ('schritt', 1, 'Auslöser: Ticket ist gelöst', 'Lege eine neue Automatisierung an und wähle als Auslöser <span class="ui">Ticket-Status geändert</span>. Wähle dein Ticket-Board und darunter den Status „GELÖST“. Klicke auf <span class="ui">Speichern</span>.'),
+        ('bild', '01-ausloeser.jpg', 'Ticket-Status geändert auf Gelöst', P((925, 338, 331, 40), (925, 254, 331, 40), (16, 276, 287, 42), (1095, 664, 169, 40))),
+        ('schritt', 2, 'Kunden schreiben', 'Füge aus <span class="ui">Aktionen</span> den Schritt <span class="ui">E-Mail senden</span> hinzu. Sag kurz, dass alles erledigt ist, und biete an, sich noch einmal zu melden.'),
+        ('bild', '02-email.jpg', 'E-Mail Dein Anliegen ist erledigt', P((925, 345, 320, 238), (925, 165, 320, 40), (1095, 664, 169, 40))),
+        ('schritt', 3, 'Verbinden und live schalten', 'Verbinde beide Kästen mit einer Linie. Klicke dann auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Save &amp; Publish Live</span>.'),
+        ('bild', '03-live.jpg', 'Fertiger Ablauf mit dem Menü zum Veröffentlichen', P((1015, 106, 251, 44), (1202, 8, 66, 39), (580, 133, 440, 510))),
+        ('tipp', 'Ein guter Moment für eine Bewertung: Hänge <b>Warten</b> (1 Tag) und eine zweite E-Mail mit deinem Bewertungslink an.'),
+    ],
+    faq=[
+        ('Was ist der Unterschied zwischen Gelöst und Geschlossen?', 'Das legst du für dein Team fest. Bewährt hat sich: Gelöst heißt, die Lösung ist beim Kunden. Geschlossen heißt, es kommt nichts mehr nach.'),
+        ('Kann ich den Kunden auch bei anderen Änderungen informieren?', 'Ja. Wähle im Auslöser einen anderen Status, oder nimm den Auslöser <b>Ticket-Phase geändert</b>.'),
+        ('Wo landet die Antwort des Kunden?', 'In deinem Posteingang, wenn dein E-Mail-Kanal dort verbunden ist.'),
+    ],
+    weiter=[('anfrage-wird-ticket/', 'Vorher', 'Aus einer Anfrage ein Ticket machen'),
+            ('bewertung-bitten/', 'Passt dazu', 'Automatisch um eine Bewertung bitten')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)
