@@ -22,15 +22,20 @@ CHECK = [
     ('profil-einrichten/', 'Dein Profil einrichten', 'Name, Foto, Telefonnummer und Sprache.', '3 Min.'),
     ('konto-absichern/', 'Dein Konto absichern', 'Sicheres Passwort, Backup-E-Mail und Zwei-Faktor-Schutz.', '5 Min.'),
     ('firmendaten-hinterlegen/', 'Firmendaten hinterlegen', 'Firmenname, Adresse, USt-ID, Währung und Zeitzone.', '5 Min.'),
+    ('karte-hinterlegen/', 'Karte hinterlegen', 'Damit E-Mails, SMS und KI ohne Unterbrechung laufen.', '2 Min.', 'karte'),
+    ('wallet-aufladen/', 'Guthaben prüfen & aufladen', 'Je nach Plan sind im Schnitt 10 € pro Monat schon dabei. Aufladen musst du nur, wenn du mehr verbrauchst.', '2 Min.', 'wallet'),
     (None, 'E-Mail-Adresse verbinden', 'Damit E-Mails mit deiner eigenen Domain verschickt werden. <i>Anleitung folgt in Kürze.</i>', '10 Min.'),
     ('arbeitszeiten-kalender/', 'Arbeitszeiten & Kalender verbinden', 'Wann du buchbar bist – und Google oder Microsoft verbinden.', '5 Min.'),
     ('team-einladen/', 'Team einladen & Rollen festlegen', 'Kolleginnen und Kollegen dazuholen und Rechte vergeben.', '5 Min.'),
     ('kontakt-anlegen/', 'Deinen ersten Kontakt anlegen', 'Der erste Schritt im CRM.', '1 Min.'),
 ]
 li = ''
-for i, (u, t, txt, d) in enumerate(CHECK, 1):
+alt = 0   # Speicher-Kennung der alten Punkte bleibt gleich, damit gesetzte Haken nicht verrutschen
+for i, (u, t, txt, d, *key) in enumerate(CHECK, 1):
+    if not key: alt += 1
+    k = key[0] if key else alt
     titel = f'<a href="../{u}">{t}</a>' if u else t
-    li += (f'    <li><label class="chk"><input type="checkbox" data-k="{i}"><span class="box"></span></label>'
+    li += (f'    <li><label class="chk"><input type="checkbox" data-k="{k}"><span class="box"></span></label>'
            f'<div><b>{i}. {titel}</b><small>{txt}</small></div><span class="dauer">{d}</span></li>\n')
 CHECK_HTML = f'''  <div class="fortschritt"><div class="balken"><i></i></div><span>0 von {len(CHECK)} erledigt</span></div>
   <ol class="checkliste">
@@ -59,16 +64,16 @@ ARTIKEL.append(dict(K,
     titel='Deine ersten <span>30 Minuten</span> mit condooOS',
     beschreibung='Die Start-Checkliste für neue condooOS-Nutzer: Profil, Sicherheit, Firmendaten, Kalender und Team in der richtigen Reihenfolge einrichten.',
     lead='Neu bei condooOS? Arbeite diese Liste einmal von oben nach unten durch. Danach ist dein Konto startklar – und alles, was später kommt, geht schneller.',
-    pills=['⏱ ca. 30 Minuten', '8 Schritte', 'Für neue Nutzer'],
+    pills=['⏱ ca. 30 Minuten', '10 Schritte', 'Für neue Nutzer'],
     inhalt=[
         ('html', CHECK_HTML),
         ('tipp', 'Hake erledigte Punkte einfach ab. Dein Fortschritt wird in diesem Browser gespeichert – du kannst also jederzeit eine Pause machen und später weitermachen.'),
         ('h2', 'Warum diese Reihenfolge?'),
-        ('html', '  <p>Zuerst kümmerst du dich um <b>dich selbst</b> (Profil und Sicherheit), dann um <b>deine Firma</b> (Firmendaten, E-Mail) und zum Schluss um <b>andere Menschen</b> (Kalender für Kunden, Team). So stimmen Name, Zeitzone und Absender schon, bevor die erste E-Mail rausgeht oder der erste Termin gebucht wird.</p>'),
+        ('html', '  <p>Zuerst kümmerst du dich um <b>dich selbst</b> (Profil und Sicherheit), dann um <b>deine Firma</b> (Firmendaten, Guthaben, E-Mail) und zum Schluss um <b>andere Menschen</b> (Kalender für Kunden, Team). So stimmen Name, Zeitzone und Absender schon, bevor die erste E-Mail rausgeht oder der erste Termin gebucht wird.</p>'),
     ],
     faq=[
         ('Muss ich alles auf einmal machen?', 'Nein. Die Liste merkt sich, was du schon abgehakt hast. Am wichtigsten sind die Punkte 2 bis 4.'),
-        ('Ich bin im Team eines anderen Kontos – brauche ich das alles?', 'Nur die Punkte 1 bis 3 und 6. Firmendaten und Team pflegt normalerweise der Administrator eures Kontos.'),
+        ('Ich bin im Team eines anderen Kontos – brauche ich das alles?', 'Nur die Punkte 1 bis 3 und 8. Firmendaten, Karte und Team pflegt normalerweise der Administrator eures Kontos.'),
     ],
     weiter=[('condooos-kennenlernen/', 'Schritt 1', 'condooOS kennenlernen')],
 ))

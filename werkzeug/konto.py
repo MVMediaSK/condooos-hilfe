@@ -25,7 +25,7 @@ ARTIKEL.append(dict(K,
             '<b>Mein Konto:</b> Firmendaten, Währung, Zeitzone, Sprache – und Domains.<br>'
             '<b>Daten &amp; Inhalte:</b> Kontofelder, Kontakt-Einstellungen, Contact Matching (Dubletten), Schnellaktionen, Schnellstart-Vorlagen, Blueprints.<br>'
             '<b>Telefonsystem:</b> eigene Nummern, Nummer kaufen, Anrufverlauf.<br>'
-            '<b>Abrechnung &amp; Sicherheit:</b> Abrechnung, Wallet, Sicherheit, Audit-Protokolle.<br>'
+            '<b>Abrechnung &amp; Sicherheit:</b> Abrechnung, Wallet (<a href="../karte-hinterlegen/">Karte hinterlegen</a>, <a href="../wallet-aufladen/">aufladen</a>, <a href="../ausgaben-ansehen/">Ausgaben ansehen</a>), Sicherheit, Audit-Protokolle.<br>'
             '<b>Updates:</b> Neuigkeiten aus der Entwicklung und Wunschliste.'),
         ('tipp', 'Viele Änderungen speicherst du auf der jeweiligen Seite mit einem Knopf oben rechts (z.&nbsp;B. <span class="ui">Alle Änderungen speichern</span>). Verlässt du die Seite vorher, gehen sie verloren.'),
     ],

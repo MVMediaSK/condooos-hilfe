@@ -416,6 +416,22 @@ window.HILFE_ARTIKEL = [
     text:'Jede Anfrage bekommt sofort einen festen Ansprechpartner.',
     stichworte:'zuweisen teammitglied kontaktinhaber ansprechpartner anfrage verteilen team' },
 
+  { url:'karte-hinterlegen/', titel:'Deine Karte hinterlegen', kat:'konto', reihe:4, dauer:'2 Min.', video:true,
+    text:'Zahlungsmethode speichern, damit alles ohne Unterbrechung läuft.',
+    stichworte:'karte kreditkarte zahlungsmethode hinterlegen wallet bezahlen guthaben stripe' },
+
+  { url:'wallet-aufladen/', titel:'Dein Wallet aufladen', kat:'konto', reihe:5, dauer:'2 Min.', video:true,
+    text:'Einmalig Guthaben einzahlen, per Karte, Bank oder Klarna.',
+    stichworte:'wallet aufladen guthaben einzahlen einzahlung credits klarna bank geld' },
+
+  { url:'automatisch-aufladen/', titel:'Wallet automatisch aufladen', kat:'konto', reihe:6, dauer:'2 Min.', video:true,
+    text:'Damit E-Mails, SMS und KI nie stehen bleiben.',
+    stichworte:'wallet automatisch aufladen auto reload mindestguthaben aufladebetrag guthaben leer' },
+
+  { url:'ausgaben-ansehen/', titel:'Ausgaben und Preise ansehen', kat:'konto', reihe:7, dauer:'2 Min.', video:true,
+    text:'Sehen, wofür dein Guthaben verbraucht wird und was es kostet.',
+    stichworte:'ausgaben kosten verbrauch preise nutzungstarife gebühren wallet guthaben sms e-mail ki 10 euro' },
+
   /* White Label */
   { url:'white-label-logos/', titel:'Firmenname, Logos und Favicon einrichten', kat:'wl-marke', reihe:1, dauer:'5 Min.', video:true,
     text:'Dein Name und deine Logos in der ganzen Plattform – für hellen und dunklen Modus.',
