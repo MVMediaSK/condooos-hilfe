@@ -64,38 +64,7 @@ ARTIKEL.append(dict(K,
     weiter=[('integrationen/', 'Voraussetzung', 'Integrationen: andere Dienste anbinden'), ('tracking-links/', 'Passend dazu', 'Tracking-Links: sehen, was wirkt')],
 ))
 
-# ---------------------------------------------------------------- affiliates
-ARTIKEL.append(dict(K,
-    ordner='affiliate-programm', kurz='Affiliate-Programm',
-    seitentitel='Ein Affiliate- und Empfehlungsprogramm in condooOS einrichten',
-    titel='Dein eigenes <span>Affiliate-Programm</span>',
-    beschreibung='So richtest du in condooOS ein Partner- und Empfehlungsprogramm ein: Provision festlegen, Partner-Portal einstellen und Partner hinzufügen.',
-    lead='Lass zufriedene Kunden und Partner für dich werben. Jeder Partner bekommt eigene Links. condooOS zählt Klicks und Verkäufe und berechnet die Provision. Über ein eigenes Partner-Portal sehen deine Partner ihre Zahlen selbst.',
-    pills=['⏱ ca. 6 Minuten', 'Bereich: Marketing', 'Für alle Nutzer'],
-    inhalt=[
-        ('schritt', 1, 'Affiliate-Center öffnen', 'Klicke links auf <span class="ui">Marketing</span> und oben auf <span class="ui">Affiliates</span>. Oben siehst du Partner, Konversionen, ausstehende und ausgezahlte Beträge. Darunter liegen die Reiter <b>Partner</b>, <b>Programme</b>, <b>Provisionen</b>, <b>Auszahlungen</b>, <b>Assets</b> und <b>URLs</b>.'),
-        ('bild', '01-center.jpg', 'Affiliate-Center mit Kennzahlen und Reitern', [[87.4, 9.4, 10.6, 4.6], [17.9, 37.4, 80.2, 4.4]]),
-        ('schritt', 2, 'Programm erstellen', 'Klicke auf <span class="ui">Programm erstellen</span> und gib einen <b>Programmnamen</b> ein. Schalte <b>Wiederkehrende Provisionen</b> ein, wenn Partner auch bei jeder Abo-Verlängerung verdienen sollen. Unter <b>Standard-Provision</b> wählst du <b>Prozentsatz</b> oder <b>Festbetrag</b> und trägst den Wert ein.'),
-        ('bild', '02-programm.jpg', 'Neues Affiliate-Programm mit Name, wiederkehrender Provision und 20 Prozent', [[67.6, 20.6, 30.2, 4.6], [67.6, 26.8, 30.2, 7.6], [67.6, 47.8, 30.2, 4.6]]),
-        ('schritt', 3, 'Sonderregeln für einzelne Produkte', 'Soll ein Produkt eine andere Provision bekommen, klicke unter <b>Produkt- und Tarif-Überschreibungen</b> auf <span class="ui">Regel hinzufügen</span>. Für alle anderen Produkte gilt der Standardsatz. Speichere mit <span class="ui">Programm speichern</span>.'),
-        ('bild', '03-programme.jpg', 'Fertiges Programm als Karte mit Standardrate 20 Prozent', [[17.9, 44.4, 25.8, 31.0]]),
-        ('schritt', 4, 'Partner-Portal einstellen', 'Klicke auf <span class="ui">Portaleinstellungen</span>. Ganz oben steht der Link zu deinem <b>Partner-Portal</b>. Dort melden sich deine Partner an und sehen ihre Links, Klicks und Provisionen. Darunter gibst du dem Portal einen Namen und ein Logo. Mit einer eigenen Domain wie <code>partner.deinedomain.de</code> wirkt es noch professioneller. In den Reitern <b>Design</b> und <b>Tracking</b> passt du Aussehen und Link-Adresse an.'),
-        ('bild', '04-portal.jpg', 'Portaleinstellungen mit dem Link zum veröffentlichten Partner-Portal', [[67.6, 19.6, 30.0, 24.2]]),
-        ('schritt', 5, 'Regeln für Anmeldung und Provision', 'Im Reiter <b>Programm</b> legst du fest, wie lange ein Klick zählt (<b>Cookie-Dauer</b>, Vorgabe 30 Tage). Du stellst auch ein, ob sich jeder selbst anmelden darf und ob neue Partner sofort freigeschaltet werden. Die <b>Haltefrist</b> hält Provisionen eine Weile zurück, damit Erstattungen noch möglich sind. Im Reiter <b>Auszahlungen</b> stellst du Methode, Mindestbetrag und Währung ein.'),
-        ('bild', '05-regeln.jpg', 'Programmregeln: Selbstregistrierung, automatische Freischaltung und Haltefrist', [[69.0, 41.2, 27.6, 33.2]]),
-        ('hinweis', 'Schalte <b>Neue Partner automatisch freischalten</b> aus, wenn du jede Bewerbung selbst prüfen willst. Offene Bewerbungen findest du dann unter <span class="ui">Review queue</span>.'),
-        ('schritt', 6, 'Partner von Hand hinzufügen', 'Klicke auf <span class="ui">Partner hinzufügen</span>. Wähle einen bestehenden Kontakt mit <span class="ui">Kontakt auswählen</span> oder trage Vorname, Nachname und E-Mail neu ein. Lässt du das Passwort leer, erzeugt condooOS eins. Mit <span class="ui">Partner erstellen</span> legst du das Konto an. Die Anmeldedaten gibst du dann an den Partner weiter.'),
-        ('bild', '06-partner.jpg', 'Partner hinzufügen mit Name und E-Mail', [[37.6, 49.6, 24.6, 23.8]]),
-        ('schritt', 7, 'Links für einen Partner anlegen', 'Klicke im Reiter <b>Partner</b> auf den Namen eines Partners. Im Reiter <b>Links</b> gibst du einen Namen (z.&nbsp;B. „Preisseite“) und die <b>Ziel-URL</b> ein und klickst auf <span class="ui">Link erstellen</span>. Mit <span class="ui">Link kopieren</span> gibst du den Link weiter. Oben in der Detailseite gibst du den Partner frei oder sperrst ihn.'),
-        ('tipp', 'Im Reiter <b>Assets</b> legst du fertige Werbemittel ab, zum Beispiel Banner und Texte. So können deine Partner sofort loslegen.'),
-    ],
-    faq=[
-        ('Wann bekommt ein Partner seine Provision?', 'Nach der Haltefrist wird die Provision auszahlbar, entweder automatisch oder nach deiner Freigabe. Der Partner fordert die Auszahlung im Portal an. Du genehmigst sie im Reiter <b>Auszahlungen</b>.'),
-        ('Zahlt condooOS das Geld automatisch aus?', 'Nein. condooOS rechnet die Provisionen aus und zeigt die Auszahlungswünsche an. Überweisen musst du selbst.'),
-        ('Kann ich mehrere Programme haben?', 'Ja, zum Beispiel eins für Kunden-Empfehlungen und eins für Vertriebspartner mit höherer Provision.'),
-    ],
-    weiter=[('tracking-links/', 'Passend dazu', 'Tracking-Links: sehen, was wirkt'), ('domain-verbinden/', 'Für das Portal', 'Eigene Domain verbinden')],
-))
+# affiliate-programm liegt jetzt in marketing3.py
 
 # ---------------------------------------------------------------- kampagnen
 ARTIKEL.append(dict(K,

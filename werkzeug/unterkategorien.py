@@ -49,14 +49,14 @@ UNTER = {
         'Zahlungsanbieter': 'zahlungsanbieter-verbinden',
     },
     'marketing': {
-        'Broadcasts': 'newsletter-versenden broadcast-versenden broadcast-empfaenger',
+        'Broadcasts': 'newsletter-versenden broadcast-versenden broadcast-empfaenger nachrichten-vorlagen nachricht-planen',
         'Kampagnen': 'kampagnen',
         'Social-Planer': 'social-planer',
-        'Affiliates': 'affiliate-programm',
+        'Affiliates': 'affiliate-programm affiliate-links affiliate-auszahlungen',
         'Bewertungen': 'bewertungen-sammeln',
         'Tracking-Links': 'tracking-links',
         'Aufnahmen': 'bildschirm-aufnehmen',
-        'QR-Codes': '',
+        'QR-Codes': 'qr-code-erstellen',
     },
     'webseiten': {
         'Webseiten': 'webseite-erstellen webseite-bearbeiten website-mit-ki schriften-farben website-handy popup-erstellen '
