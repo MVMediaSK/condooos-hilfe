@@ -51,6 +51,7 @@ figure img{display:block;width:100%;height:auto}
 .tipp{background:linear-gradient(110deg,rgba(104,210,191,.14),rgba(75,162,227,.10));border:1px solid rgba(85,181,166,.35);padding:14px 18px;border-radius:12px;margin:26px 0}
 .tipp b{color:var(--tippb)}
 .ui{font-family:inherit;font-weight:600;background:var(--soft);border:1px solid var(--line);border-radius:6px;padding:1px 7px;font-size:.94em;white-space:nowrap}
+@media(max-width:640px){.ui{white-space:normal;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}}
 .faq dt{font-weight:600;margin-top:20px;font-size:18px}
 .faq dd{margin:4px 0 0;color:var(--muted)}
 footer{border-top:1px solid var(--line);background:var(--soft)}
