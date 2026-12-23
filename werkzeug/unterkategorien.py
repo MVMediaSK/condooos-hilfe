@@ -67,7 +67,7 @@ UNTER = {
                    'split-test funnel-bedingung funnel-simulator funnel-veroeffentlichen',
         'Webinare': 'webinar-erstellen webinar-live-raum webinar-anmeldeseite webinar-angebot webinar-teilnehmer webinar-automatisch',
         'Mitgliedschaften': 'mitgliederbereich',
-        'Kurse': 'kurs-erstellen kurs-lektion-gestalten kurs-fortschritt',
+        'Kurse': 'kurs-erstellen kurs-lektion-gestalten kurs-quiz kurs-freigabe kurs-zertifikat kurs-fortschritt',
         'Communitys': 'community-erstellen community-premium community-rollen',
         'Tracking': 'besucher-tracking',
         'Portal': 'kundenportal',
