@@ -103,15 +103,35 @@ UNTER = {
     },
     'konto': {
         'Überblick': 'einstellungen-ueberblick',
-        'Benutzer & Zugriff': 'rollen-rechte',
-        'Domains': 'domain-verbinden',
-        'Integrationen': 'integrationen umzug-highlevel',
-        'Entwickler & KI': 'api-schluessel ki-programme-verbinden',
-        'Daten & Inhalte': 'kontofelder schnellaktionen-kontakt blueprints',
-        'Sicherheit': 'zwei-faktor-pflicht audit-protokolle',
-        'Wallet & Abrechnung': 'kosten-erklaert abo-rechnungen karte-hinterlegen wallet-aufladen automatisch-aufladen ausgaben-ansehen',
+        'Benutzer & Zugriff': 'mitarbeiter-verwalten rollen-rechte',
+        'Entwickler': 'integrationen postfach-verbinden google-analytics api-schluessel ki-programme-verbinden umzug-highlevel',
+        'Mein Konto': 'domain-verbinden',
+        'Daten & Inhalte': 'kontofelder kontakt-punkte kontaktabgleich schnellaktionen-kontakt blueprints',
+        'Telefonsystem': 'telefonmenue anrufverlauf telefon-schnellaktionen',
+        'Abrechnung & Sicherheit': 'kosten-erklaert abo-rechnungen karte-hinterlegen wallet-aufladen automatisch-aufladen ausgaben-ansehen zwei-faktor-pflicht audit-protokolle',
+        'Updates': 'wunschliste',
     },
 }
+# Anleitungen, die zusätzlich in einer zweiten Kategorie erscheinen (Zahl = Platz in der Reihenfolge).
+# In Suche und Gesamtzahl zählt jede Anleitung trotzdem nur einmal.
+AUCH_IN = {
+    'konto': {
+        'Benutzer & Zugriff': 'team-einladen:1.2',
+        'Entwickler': 'zahlungsanbieter-verbinden:3.21 google-sheets:3.22 slack-kanal:3.23 webhook-empfangen:3.42',
+        'Mein Konto': 'firmendaten-hinterlegen:1.9 email-domain-verbinden:2.1',
+        'Daten & Inhalte': 'kontakte-bewerten:3.453 doppelte-kontakte:3.455 schnellaktionen-pipeline:3.465',
+        'Telefonsystem': 'telefonnummer-kaufen:3.6 nummer-mitnehmen:3.61 web-telefon:3.62 power-dialer:3.63 anruf-verpasst:3.68',
+        'Abrechnung & Sicherheit': 'konto-absichern:8',
+    },
+    'posteingang': {'Telefon': 'telefonmenue:64 anrufverlauf:65 telefon-schnellaktionen:66'},
+    'crm': {'Kontakte': 'kontaktabgleich:80 kontakt-punkte:81', 'Schnellaktionen': 'schnellaktionen-kontakt:90'},
+}
+ZWEIT = {}
+for _k, _u in AUCH_IN.items():
+    for _s, _l in _u.items():
+        for _x in _l.split():
+            _o, _r = _x.split(':')
+            ZWEIT.setdefault(_o, []).append(f"{_k}:['{_s}', {_r}]")
 ORT = {o: (k, s) for k, u in UNTER.items() for s, l in u.items() for o in l.split()}
 
 
@@ -145,8 +165,9 @@ def main():
         kat, sub = ORT.get(o, (m.group(3), None))
         if not sub and kat in UNTER:
             ohne.append(o)
-        return f"url:'{o}/'{m.group(2)}kat:'{kat}'" + (f", sub:'{sub}'" if sub else '')
-    s = re.sub(r"url:'([^'/]+)/'(.*?)kat:'([^']+)'(?:, sub:'[^']*')?", neu, s)
+        return (f"url:'{o}/'{m.group(2)}kat:'{kat}'" + (f", sub:'{sub}'" if sub else '')
+                + (f", auchin:{{{', '.join(ZWEIT[o])}}}" if o in ZWEIT else ''))
+    s = re.sub(r"url:'([^'/]+)/'(.*?)kat:'([^']+)'(?:, sub:'[^']*')?(?:, auchin:\{[^}]*\})?", neu, s)
     liste = lambda k: ', '.join(f"'{x}'" for x in UNTER[k])
     s = re.sub(r"(\{ id:'([^']+)',[^\n]*?)(?:, unter:\[[^\]]*\])? \}(,?)\n",
                lambda m: m.group(1) + (f", unter:[{liste(m.group(2))}]" if m.group(2) in UNTER else '') + ' }' + m.group(3) + '\n', s)

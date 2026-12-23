@@ -56,27 +56,25 @@ ARTIKEL.append(dict(kat_id='posteingang', kat_name='Posteingang', ordner='telefo
     pills=['⏱ ca. 6 Minuten', 'Bereich: Posteingang', 'Für alle Nutzer'],
     inhalt=[
         ('hinweis', '<b>Eine Nummer kostet jeden Monat Geld, Gespräche kosten pro Minute.</b> Bezahlt wird aus deinem Wallet. Die Preise stehen in der <a href="../kosten-erklaert/">Preisliste</a>. Lade dein <a href="../wallet-aufladen/">Wallet</a> vorher auf.'),
-        ('schritt', 1, 'Das Telefonsystem öffnen', f'Klicke links ganz unten auf {ui("Einstellungen")} und oben auf {ui("Telefonsystem")}. Hier stehen später alle deine Nummern. Klicke auf {ui("Nummer portieren")}, denn dort geht es auch zu den neuen Nummern.'),
-        ('bild', '01-telefonsystem.jpg', 'Telefonsystem in den Einstellungen mit dem Knopf Nummer portieren', P((953, 96, 162, 40), (814, 15, 120, 32))),
-        ('schritt', 2, 'Neue Nummer wählen', f'Klicke auf {ui("Neue Nummer kaufen")}. Hast du schon eine Nummer, die deine Kunden kennen? Dann bleib auf dieser Seite und lies <a href="../nummer-mitnehmen/">Deine Telefonnummer mitnehmen</a>.'),
-        ('bild', '02-neue-nummer.jpg', 'Knopf Neue Nummer kaufen auf der Seite zum Portieren', P((312, 233, 181, 40),)),
-        ('schritt', 3, 'Nach deiner Vorwahl suchen', f'Wähle bei {ui("Land")} „Germany“. Bei {ui("Vorwahl")} trägst du deine Vorwahl <b>ohne die 0</b> ein, für Leipzig also 341. Das Häkchen bei „Stimme“ bleibt an, denn du möchtest ja telefonieren. Klicke dann auf {ui("Search Numbers")}.'),
+        ('schritt', 1, 'Nummer kaufen öffnen', f'Klicke links ganz unten auf {ui("Einstellungen")}. Fahre oben mit der Maus auf {ui("Telefonsystem")}, ohne zu klicken. Ein kleines Menü klappt auf. Dort wählst du {ui("Nummer kaufen")}. Hast du schon eine Nummer, die deine Kunden kennen? Dann lies zuerst <a href="../nummer-mitnehmen/">Deine Telefonnummer mitnehmen</a>.'),
+        ('bild', '01-telefonsystem.jpg', 'Aufgeklapptes Menü Telefonsystem mit dem Punkt Nummer kaufen', P((822, 114, 239, 35), (814, 15, 121, 32))),
+        ('schritt', 2, 'Nach deiner Vorwahl suchen', f'Wähle bei {ui("Land")} „Germany“. Bei {ui("Vorwahl")} trägst du deine Vorwahl <b>ohne die 0</b> ein, für Leipzig also 341. Das Häkchen bei „Stimme“ bleibt an, denn du möchtest ja telefonieren. Klicke dann auf {ui("Search Numbers")}.'),
         ('bild', '03-suche.jpg', 'Suche nach deutschen Nummern mit der Vorwahl 341', P((770, 286, 214, 40), (312, 286, 225, 40), (686, 477, 153, 48))),
-        ('schritt', 4, 'Nummer aussuchen', f'Auf jeder Karte siehst du die Nummer, den Ort und den Preis. Darunter steht, was sie kann: „VOICE“ heißt telefonieren. Gefällt dir eine, klickst du auf {ui("Nummer kaufen")}. condooOS zeigt dir noch einmal, was sofort abgebucht wird. Meistens sind das zwei Monate im Voraus. Erst wenn du bestätigst, ist sie gekauft.'),
+        ('schritt', 3, 'Nummer aussuchen', f'Auf jeder Karte siehst du die Nummer, den Ort und den Preis. Darunter steht, was sie kann: „VOICE“ heißt telefonieren. Gefällt dir eine, klickst du auf {ui("Nummer kaufen")}. condooOS zeigt dir noch einmal, was sofort abgebucht wird. Meistens sind das zwei Monate im Voraus. Erst wenn du bestätigst, ist sie gekauft.'),
         ('bild', '04-ergebnisse.jpg', 'Gefundene Nummern aus Leipzig, Beispielnummern', P((312, 377, 257, 40), (288, 133, 306, 309))),
         ('hinweis', '<b>Deutsche Ortsnummern können telefonieren, aber keine SMS.</b> In unserem Test gab es keine einzige deutsche Ortsnummer mit SMS. Möchtest du schreiben, nimm <a href="../whatsapp-kanal/">WhatsApp</a> oder verbinde ein Android-Handy mit eigener SIM-Karte. Das ist ein eigener Kanal mit monatlicher Gebühr.'),
         ('html', """  <h2>Nach dem Kauf: Angaben machen</h2>
   <p>In vielen Ländern muss der Anbieter wissen, wem die Nummer gehört. Steht bei deiner Nummer „Verifizierung ausstehend“, klickst du daneben auf <span class="ui">Abschließen</span>. Halte dafür deine Firmendaten und einen Nachweis deiner Adresse bereit. Erst nach der Prüfung ist die Nummer aktiv, das kann etwas dauern.</p>"""),
-        ('schritt', 5, 'Nummer als Kanal verbinden', f'Damit Anrufe in deinem Posteingang erscheinen, gehst du zu {ui("Posteingang")} › {ui("Kanäle")}. Klicke auf {ui("Verbinden")} und wähle die Kachel {ui("Telefon")}.'),
+        ('schritt', 4, 'Nummer als Kanal verbinden', f'Damit Anrufe in deinem Posteingang erscheinen, gehst du zu {ui("Posteingang")} › {ui("Kanäle")}. Klicke auf {ui("Verbinden")} und wähle die Kachel {ui("Telefon")}.'),
         ('bild', '05-kachel.jpg', 'Kachel Telefon in der Auswahl der Kanäle', P((1018, 153, 111, 112),)),
-        ('schritt', 6, 'Kanal einrichten', f'Der Anbieter bleibt „CRM-Telefon“. Wähle daneben deine neue Nummer aus. Darunter legst du fest, wer den Kanal sehen darf. Dann klickst du auf {ui("Neuer Kanal")}. Im Beispiel ist noch keine Nummer vorhanden, deshalb bleibt das Feld leer.'),
+        ('schritt', 5, 'Kanal einrichten', f'Der Anbieter bleibt „CRM-Telefon“. Wähle daneben deine neue Nummer aus. Darunter legst du fest, wer den Kanal sehen darf. Dann klickst du auf {ui("Neuer Kanal")}. Im Beispiel ist noch keine Nummer vorhanden, deshalb bleibt das Feld leer.'),
         ('bild', '06-kanal.jpg', 'Neuer Telefon-Kanal mit Anbieter und Telefonnummer', P((1012, 413, 229, 45), (768, 413, 229, 45), (1016, 640, 232, 48))),
         ('html', """  <h2>Wer geht ran?</h2>
-  <p>Klicke im Telefonsystem auf deine Nummer. Dort siehst du, was bei einem Anruf passiert:</p>
+  <p>Öffne im Telefonsystem <span class="ui">Meine Nummern</span> und klicke auf deine Nummer. Dort siehst du, was bei einem Anruf passiert:</p>
   <ul>
     <li><b>Browser-Webtelefon:</b> Es klingelt bei allen, denen die Nummer zugewiesen ist. Das ist die Grundeinstellung. Wie du annimmst, zeigt dir <a href="../web-telefon/">Im Browser telefonieren</a>.</li>
     <li><b>KI-Agent:</b> Dein <a href="../ki-agent-stimme/">KI-Agent mit Stimme</a> nimmt den Anruf an.</li>
-    <li><b>Automatisierung:</b> Ein Ablauf mit dem Auslöser für eingehende Anrufe übernimmt, zum Beispiel mit einem Tastenmenü („Drücke 1 für Termine“). Er hat Vorrang vor dem KI-Agenten.</li>
+    <li><b>Automatisierung:</b> Ein Ablauf mit dem Auslöser für eingehende Anrufe übernimmt, zum Beispiel mit einem <a href="../telefonmenue/">Tastenmenü</a> („Drücken Sie die 1“). Er hat Vorrang vor dem KI-Agenten.</li>
   </ul>
   <h2>Anrufe aufnehmen</h2>
   <p>An der gleichen Stelle schaltest du die <span class="ui">Anrufaufzeichnung</span> ein oder aus. <b>In Deutschland musst du vorher fragen,</b> und dein Gegenüber muss zustimmen. Heimliche Aufnahmen sind strafbar.</p>"""),

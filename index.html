@@ -9,7 +9,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/hilfe.css">
 <script src="assets/hilfe.js"></script>
-<script src="assets/artikel.js?v=84"></script>
+<script src="assets/artikel.js?v=85"></script>
 <style>
 .hero.big .in{max-width:900px;padding:76px 24px 96px;text-align:center}
 .hero.big h1{font-size:56px;margin-bottom:14px}
@@ -190,7 +190,9 @@ function karte(a,ws){ws=ws||[];var k=kat(a.kat);
 function farbe(k){return k.farbe||'#2a4dd1';}
 function kf(t){return t.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 // Unterkategorien, zu denen es schon Anleitungen gibt
-function unter(k){return (k.unter||[]).filter(function(u){return A.some(function(a){return a.kat===k.id&&a.sub===u;});});}
+function subIn(a,id){return a.kat===id?a.sub||'':a.auchin&&a.auchin[id]?a.auchin[id][0]:null;}
+function platz(a,id){return a.kat===id?a.reihe||99:a.auchin[id][1];}
+function unter(k){return (k.unter||[]).filter(function(u){return A.some(function(a){return subIn(a,k.id)===u;});});}
 var $=function(id){return document.getElementById(id);};
 // Bereiche (Nutzer / White Label) mit ihren Kategorien
 var B=window.HILFE_BEREICHE||[{id:'nutzer',name:'Nutzer',text:'',icon:'users'}],akt=B[0].id;
@@ -200,7 +202,7 @@ function adresse(){return location.pathname+(akt===B[0].id?'':'#'+akt);}
 function bereich(id){akt=id;
   var ks=K.filter(function(k){return bid(k)===id;}),as=A.filter(function(a){return bid(kat(a.kat))===id;});
   $('bereiche').innerHTML=B.map(function(b){return '<button class="bereich" type="button" data-bereich="'+b.id+'" aria-pressed="'+(b.id===id)+'"><span class="ic">'+svg(b.icon)+'</span><span><b>'+esc(b.name)+'</b><span>'+esc(b.text)+'</span></span></button>';}).join('');
-  $('kategorien').innerHTML=ks.map(function(k){var n=as.filter(function(a){return a.kat===k.id;}).length;
+  $('kategorien').innerHTML=ks.map(function(k){var n=as.filter(function(a){return subIn(a,k.id)!==null;}).length;
     return '<button class="cat" type="button" data-kat="'+k.id+'" style="--f:'+farbe(k)+'"><span class="foto"><img src="assets/kat/'+k.id+'.webp?v=2" alt="" width="760" height="428" loading="lazy"></span><span class="txt"><span class="ic">'+svg(k.icon)+'</span><b>'+esc(k.name)+'</b><span class="was">'+esc(unter(k).length>1?unter(k).join(' · '):k.text)+'</span><em class="'+(n?'':'leer')+'">'+(n?n+(n===1?' Anleitung':' Anleitungen'):'Anleitungen folgen')+'</em></span></button>';}).join('')
     ||'<div class="empty" style="grid-column:1/-1;margin:0">Hier entstehen gerade die ersten Anleitungen. Schau bald wieder vorbei!</div>';
   $('kategorien').classList.toggle('vier',ks.length===4);
@@ -219,12 +221,12 @@ function suche(q){var ws=norm(q).split(/\s+/).filter(Boolean);if(!ws.length){hom
     .filter(function(x){return x.ok;}).sort(function(x,y){return y.s-x.s;});
   zeige(r.length+(r.length===1?' Treffer':' Treffer')+' für „'+q+'“',r.map(function(x){return karte(x.a,q.split(/\s+/));}).join(''),'Dazu gibt es noch keine Anleitung. Probier ein anderes Wort, z. B. „Kontakt“ oder „E-Mail“.');}
 function zeigeKat(weg){var id=weg.split('/')[0],k=kat(id);if(bid(k)!==akt)bereich(bid(k));
-  var l=A.filter(function(a){return a.kat===id;}).sort(function(x,y){return (x.reihe||99)-(y.reihe||99);}),us=unter(k),
+  var l=A.filter(function(a){return subIn(a,id)!==null;}).sort(function(x,y){return platz(x,id)-platz(y,id);}),us=unter(k),
     w=us.filter(function(u){return kf(u)===weg.split('/')[1];})[0];
-  function von(u){return l.filter(function(a){return a.sub===u;});}
+  function von(u){return l.filter(function(a){return subIn(a,id)===u;});}
   function karten(x){return x.map(function(a){return karte(a);}).join('');}
   function knopf(ziel,name,n,an){return '<button type="button" data-kat="'+ziel+'" aria-pressed="'+an+'">'+esc(name)+'<small>'+n+'</small></button>';}
-  zeige(k.name,us.length<2?karten(l):w?karten(von(w)):us.map(function(u){return '<h3>'+esc(u)+'</h3>'+karten(von(u));}).join('')+karten(l.filter(function(a){return us.indexOf(a.sub)<0;})),
+  zeige(k.name,us.length<2?karten(l):w?karten(von(w)):us.map(function(u){return '<h3>'+esc(u)+'</h3>'+karten(von(u));}).join('')+karten(l.filter(function(a){return us.indexOf(subIn(a,id))<0;})),
     'Für dieses Thema entstehen gerade die ersten Anleitungen. Schau bald wieder vorbei!',
     us.length<2?'':knopf(id,'Alle',l.length,!w)+us.map(function(u){return knopf(id+'/'+kf(u),u,von(u).length,u===w);}).join(''));
   $('erg-titel').classList.add('hidden');$('banner').style.setProperty('--f',farbe(k));$('banner').classList.remove('hidden');

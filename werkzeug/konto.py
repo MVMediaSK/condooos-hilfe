@@ -13,7 +13,7 @@ ARTIKEL.append(dict(K,
     ordner='einstellungen-ueberblick', kurz='Einstellungen im Überblick',
     seitentitel='Die Einstellungen von condooOS im Überblick',
     titel='Die <span>Einstellungen</span> im Überblick',
-    beschreibung='Wo finde ich was? Alle Bereiche der condooOS-Einstellungen auf einen Blick – von Team und Domains bis Telefon und Abrechnung.',
+    beschreibung='Wo finde ich was? Jeder Menüpunkt der condooOS-Einstellungen mit der passenden Anleitung, von Team und Domains bis Telefon und Abrechnung.',
     lead='In den Einstellungen steuerst du alles, was dein ganzes Konto betrifft. Die vielen Menüpunkte sind in Gruppen sortiert – hier siehst du, was sich wo versteckt.',
     pills=['⏱ ca. 3 Minuten', 'Bereich: Einstellungen', 'Für Admins'],
     inhalt=[
@@ -21,13 +21,56 @@ ARTIKEL.append(dict(K,
         ('bild', '01-einstellungen.jpg', 'Menüpunkt Einstellungen unten im Menü', [[0.9, 83.4, 13.4, 4.2]]),
         ('schritt', 2, 'Die Gruppen oben', 'Oben siehst du eine Leiste mit Gruppen. Fährst du mit der Maus über eine Gruppe, klappt ein Menü mit den einzelnen Seiten auf. Ein Klick auf die Gruppe selbst öffnet ihre erste Seite.'),
         ('bild', '02-menue.jpg', 'Aufgeklapptes Menü der Gruppe Daten und Inhalte', [[43.0, 7.2, 16.2, 32.4], [21.6, 1.6, 59.4, 4.0]]),
-        ('schritt', 3, 'Was steckt wo?', '<b>Benutzer &amp; Zugriff:</b> <a href="../team-einladen/">Team</a>, Abteilungen, <a href="../rollen-rechte/">Rollen</a>.<br>'
-            '<b>Entwickler:</b> <a href="../integrationen/">Integrationen</a> (z.&nbsp;B. Gmail, Google-Bewertungen, Facebook), <a href="../api-schluessel/">API-Schlüssel</a> und <a href="../ki-programme-verbinden/">KI-Programme</a>.<br>'
-            '<b>Mein Konto:</b> Firmendaten, Währung, Zeitzone, Sprache – und Domains.<br>'
-            '<b>Daten &amp; Inhalte:</b> <a href="../kontofelder/">Kontofelder</a>, Kontakt-Einstellungen, Contact Matching (<a href="../doppelte-kontakte/">Dubletten</a>), <a href="../schnellaktionen-kontakt/">Schnellaktionen</a>, Schnellstart-Vorlagen, <a href="../blueprints/">Blueprints</a>.<br>'
-            '<b>Telefonsystem:</b> eigene Nummern, Nummer kaufen, Anrufverlauf.<br>'
-            '<b>Abrechnung &amp; Sicherheit:</b> Abrechnung, Wallet (<a href="../karte-hinterlegen/">Karte hinterlegen</a>, <a href="../wallet-aufladen/">aufladen</a>, <a href="../ausgaben-ansehen/">Ausgaben ansehen</a>), <a href="../zwei-faktor-pflicht/">Sicherheit</a>, <a href="../audit-protokolle/">Audit-Protokolle</a>.<br>'
-            '<b>Updates:</b> Neuigkeiten aus der Entwicklung und Wunschliste.'),
+        ('schritt', 3, 'Was steckt wo?', 'Unter <b>Mein Konto</b> findest du deine Firmendaten und Domains, unter <b>Entwickler</b> die Integrationen und API-Schlüssel. Abrechnung und Wallet haben eine eigene Gruppe. Darunter steht jeder Menüpunkt in der gleichen Reihenfolge wie in condooOS. Klicke auf einen Link, und du bist bei der passenden Anleitung.'),
+        ('html', """  <h2>Alle Menüpunkte mit ihrer Anleitung</h2>
+  <h3>Benutzer &amp; Zugriff</h3>
+  <ul>
+    <li><b>Team:</b> Zugänge anlegen und verwalten. → <a href="../team-einladen/">Team einladen</a> · <a href="../mitarbeiter-verwalten/">Teammitglieder verwalten</a></li>
+    <li><b>Abteilungen:</b> Team in Gruppen aufteilen und steuern, wer welche Kontakte sieht.</li>
+    <li><b>Rollen:</b> festlegen, wer was sehen und tun darf. → <a href="../rollen-rechte/">Rollen und Rechte</a></li>
+  </ul>
+  <h3>Entwickler</h3>
+  <ul>
+    <li><b>Integrationen:</b> andere Dienste verbinden. → <a href="../integrationen/">Überblick</a> · <a href="../postfach-verbinden/">E-Mail-Postfach</a> · <a href="../google-analytics/">Google Analytics &amp; Facebook</a> · <a href="../google-sheets/">Google Sheets</a> · <a href="../slack-kanal/">Slack</a> · <a href="../zahlungsanbieter-verbinden/">Zahlungsanbieter</a> · <a href="../umzug-highlevel/">Umzug von HighLevel</a></li>
+    <li><b>API-Schlüssel:</b> andere Programme und KI-Programme anbinden. → <a href="../api-schluessel/">API-Schlüssel</a> · <a href="../ki-programme-verbinden/">KI-Programme (MCP)</a> · <a href="../webhook-empfangen/">Webhooks</a></li>
+  </ul>
+  <h3>Mein Konto</h3>
+  <ul>
+    <li><b>Kontoeinstellungen:</b> Firmendaten, Währung, Zeitzone, Sprache. → <a href="../firmendaten-hinterlegen/">Firmendaten hinterlegen</a></li>
+    <li><b>Domains:</b> eigene Internetadresse für Website, Funnel und Portal. → <a href="../domain-verbinden/">Domain verbinden</a> · <a href="../email-domain-verbinden/">E-Mail-Domain verbinden</a></li>
+  </ul>
+  <h3>Daten &amp; Inhalte</h3>
+  <ul>
+    <li><b>Kontofelder:</b> Angaben einmal ändern, überall aktuell. → <a href="../kontofelder/">Kontofelder</a></li>
+    <li><b>Kontakte:</b> Punkte für Qualität und Interesse. → <a href="../kontakt-punkte/">Qualitäts- und Engagement-Wert</a> · <a href="../kontakte-bewerten/">Punkte automatisch vergeben</a></li>
+    <li><b>Contact Matching:</b> doppelte Kontakte vermeiden. → <a href="../kontaktabgleich/">Kontaktabgleich einstellen</a> · <a href="../doppelte-kontakte/">Eigene Regel per Automatisierung</a></li>
+    <li><b>Schnellaktionen (Pipelines):</b> eigene Knöpfe auf der Karte. → <a href="../schnellaktionen-pipeline/">Schnellaktionen auf der Karte</a></li>
+    <li><b>Schnellstart:</b> Schritt-für-Schritt-Listen zur Einführung neuer Nutzer. Je nach Tarif ist dieser Bereich gesperrt.</li>
+    <li><b>Blueprints:</b> ein ganzes Konto als Vorlage kopieren. → <a href="../blueprints/">Blueprints</a></li>
+    <li><b>Schnellaktionen (Kontakte):</b> eigene Knöpfe im Kontaktprofil. → <a href="../schnellaktionen-kontakt/">Schnellaktionen beim Kontakt</a></li>
+  </ul>
+  <h3>Telefonsystem</h3>
+  <ul>
+    <li><b>Meine Nummern:</b> deine Nummern und wer rangeht. → <a href="../nummer-mitnehmen/">Alte Nummer mitnehmen</a> · <a href="../web-telefon/">Im Browser telefonieren</a> · <a href="../telefonmenue/">Telefonmenü bauen</a></li>
+    <li><b>Nummer kaufen:</b> eine neue Nummer aussuchen. → <a href="../telefonnummer-kaufen/">Telefonnummer holen</a></li>
+    <li><b>Anrufverlauf:</b> alle Anrufe, Aufnahmen und Transkripte. → <a href="../anrufverlauf/">Anrufverlauf</a></li>
+    <li><b>Schnellaktionen:</b> eigene Knöpfe im Web-Telefon. → <a href="../telefon-schnellaktionen/">Schnellaktionen im Web-Telefon</a></li>
+  </ul>
+  <h3>Abrechnung &amp; Sicherheit</h3>
+  <ul>
+    <li><b>Abrechnung:</b> dein Tarif und deine Rechnungen. → <a href="../abo-rechnungen/">Abo und Rechnungen</a></li>
+    <li><b>Wallet:</b> dein Guthaben für E-Mails, Telefon und KI. → <a href="../kosten-erklaert/">Kosten erklärt</a> · <a href="../karte-hinterlegen/">Karte hinterlegen</a> · <a href="../wallet-aufladen/">Aufladen</a> · <a href="../automatisch-aufladen/">Automatisch aufladen</a> · <a href="../ausgaben-ansehen/">Ausgaben ansehen</a></li>
+    <li><b>Sicherheit:</b> Zwei-Faktor-Anmeldung für das ganze Team. → <a href="../zwei-faktor-pflicht/">Zwei-Faktor-Pflicht</a> · <a href="../konto-absichern/">Dein eigenes Konto absichern</a></li>
+    <li><b>Audit-Protokolle:</b> sehen, wer was geändert hat. → <a href="../audit-protokolle/">Audit-Protokolle</a></li>
+  </ul>
+  <h3>condoo Hosting</h3>
+  <ul>
+    <li><b>Domain registrieren, E-Mail Postfächer, E-Mail Server:</b> führt dich zu condooHost, falls du noch eine Domain oder ein Postfach brauchst.</li>
+  </ul>
+  <h3>Updates</h3>
+  <ul>
+    <li><b>Updates und Wishlist:</b> Neuigkeiten lesen und eigene Ideen vorschlagen. → <a href="../wunschliste/">Neuigkeiten und Wunschliste</a></li>
+  </ul>"""),
         ('tipp', 'Viele Änderungen speicherst du auf der jeweiligen Seite mit einem Knopf oben rechts (z.&nbsp;B. <span class="ui">Alle Änderungen speichern</span>). Verlässt du die Seite vorher, gehen sie verloren.'),
     ],
     faq=[

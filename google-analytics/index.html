@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Analytics und Facebook Conversions API mit condooOS verbinden – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Messungs-ID eintragen, Seite neu veröffentlichen, fertig: So verbindest du Google Analytics und die Facebook Conversions API mit condooOS.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#konto">Einstellungen</a> › <a href="../#konto/entwickler">Entwickler</a> › Google Analytics & Facebook-Tracking</div>
+  <h1><span>Google Analytics</span> und Facebook-Tracking verbinden</h1>
+  <p class="lead">Woher kommen deine Besucher, und welche Werbung bringt Kunden? Für einfache Zahlen genügt das eingebaute Tracking. Arbeitest du mit Google Analytics oder Facebook-Werbung, verbindest du beides hier.</p>
+  <div class="meta"><span class="pill">⏱ ca. 6 Minuten</span><span class="pill">Bereich: Einstellungen</span><span class="pill">Für Admins</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="google-analytics.mp4" controls preload="metadata" poster="bilder/01-tracking.jpg"></video>
+  </div>
+
+  <div class="tipp hinweis"><b>Wichtig:</b> <b>Du brauchst das nur, wenn du diese Dienste schon nutzt.</b> Besucher, Klicks und Scrolltiefe zeigt dir condooOS auch ohne Google: <a href="../besucher-tracking/">Besucher und Klicks auswerten</a>.</div>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Tracking öffnen</h3>
+    <p>Öffne die <span class="ui">Einstellungen</span> und klicke oben auf <span class="ui">Entwickler</span>. Auf der Seite Integrationen wählst du den Reiter <span class="ui">Tracking</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-tracking.jpg" alt="Integrationen mit dem Reiter Tracking" loading="lazy">
+    <span class="mark" style="left:72.4%;top:22.5%;width:7.1%;height:4.4%"></span>
+    <span class="mark" style="left:38.2%;top:2.1%;width:7.3%;height:4.4%"></span>
+  </figure>
+  <h2>So findest du deine Messungs-ID</h2>
+  <ol>
+    <li>Melde dich auf <b>analytics.google.com</b> an.</li>
+    <li>Klicke unten links auf das Zahnrad für die <b>Verwaltung</b>.</li>
+    <li>Öffne <b>Datenstreams</b> und klicke auf deine Website.</li>
+    <li>Oben rechts steht die <b>Mess-ID</b>. Sie beginnt mit <b>G-</b>. Kopiere sie.</li>
+  </ol>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Google Analytics verbinden</h3>
+    <p>Füge deine Messungs-ID ein. Sie beginnt mit G und einem Bindestrich. Klicke dann auf <span class="ui">Verbinden</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-id.jpg" alt="Messungs-ID für Google Analytics eintragen, Beispielwert" loading="lazy">
+    <span class="mark" style="left:50.1%;top:61.0%;width:12.0%;height:5.6%"></span>
+    <span class="mark" style="left:62.7%;top:61.0%;width:7.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Seiten neu veröffentlichen</h3>
+    <p>Das ist der Schritt, den viele vergessen: Öffne deine Website und klicke auf <span class="ui">Veröffentlichen</span> › <span class="ui">Website veröffentlichen</span>. Erst danach wird gezählt. Das gilt auch für jeden Funnel.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-veroeffentlichen.jpg" alt="Website im Editor neu veröffentlichen" loading="lazy">
+    <span class="mark" style="left:88.3%;top:5.6%;width:11.2%;height:3.9%"></span>
+    <span class="mark" style="left:89.5%;top:0.8%;width:9.9%;height:3.6%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> <b>Google Analytics braucht die Zustimmung deiner Besucher.</b> Schalte deshalb den <a href="../cookie-hinweis/">Cookie-Hinweis</a> ein. Auf Seiten mit diesem Hinweis lädt condooOS Google Analytics erst, wenn jemand zugestimmt hat. Nimm Google Analytics auch in deine Datenschutzerklärung auf.</div>
+  <h2>Prüfen, ob es klappt</h2>
+  <p>Öffne deine Website in einem zweiten Fenster und stimme dem Cookie-Hinweis zu. In Google Analytics klickst du auf <b>Berichte</b> und dann auf <b>Echtzeit</b>. Nach kurzer Zeit solltest du dich dort selbst sehen.</p>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Facebook-Werbung verbinden</h3>
+    <p>Schaltest du Werbung auf Facebook oder Instagram, klickst du bei „Facebook Conversions API“ auf <span class="ui">CONNECT</span>. Trage die Pixel-ID und den Zugriffstoken ein. Beides bekommst du im Events Manager von Meta. Dann <span class="ui">Integration speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-facebook.jpg" alt="Facebook Conversions API mit Pixel-ID und Zugriffstoken" loading="lazy">
+    <span class="mark" style="left:60.0%;top:28.2%;width:37.8%;height:5.6%"></span>
+    <span class="mark" style="left:60.0%;top:42.2%;width:37.8%;height:5.6%"></span>
+    <span class="mark" style="left:79.4%;top:88.9%;width:18.1%;height:6.7%"></span>
+  </figure>
+  <h2>Was macht die Conversions API?</h2>
+  <p>Damit meldest du Facebook, dass aus einer Anzeige wirklich ein Kunde geworden ist. Facebook zeigt deine Werbung dann eher Menschen, die ähnlich sind. Gemeldet wird aus einer <a href="../automatisierung-erstellen/">Automatisierung</a>: Füge den Schritt „Facebook Conversions API“ zum Beispiel nach einer Zahlung ein.</p>
+  <p>Auch dafür brauchst du die Zustimmung deiner Kunden, denn es werden Daten an Meta übertragen.</p>
+  <div class="tipp hinweis"><b>Wichtig:</b> Der Zugriffstoken ist wie ein Passwort. Schicke ihn niemandem per E-Mail oder Chat.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Google Analytics zeigt null Besucher.</dt>
+    <dd>Prüfe drei Dinge: Hast du die Seite neu veröffentlicht? Hast du dem Cookie-Hinweis zugestimmt? Hast du einen Werbeblocker im Browser? Der blockiert Google Analytics oft.</dd>
+    <dt>Warum zeigen condooOS und Google verschiedene Zahlen?</dt>
+    <dd>Beide zählen unterschiedlich. Google sieht zum Beispiel nur Besucher, die zugestimmt haben.</dd>
+    <dt>Wofür ist der Testereignis-Code?</dt>
+    <dd>Damit probierst du die Verbindung im Events Manager aus, ohne echte Ereignisse aufzuzeichnen. Du kannst ihn leer lassen.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../besucher-tracking/"><small>Ohne Google</small><b>Besucher und Klicks auswerten</b></a>
+    <a class="weiter-k" href="../cookie-hinweis/"><small>Wichtig dazu</small><b>Cookie-Hinweis einschalten</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+  <small class="recht">Irrtümer und Änderungen vorbehalten. Maßgeblich sind die tagesaktuellen Preise auf <a href="https://condoo.io/gebuehren/">condoo.io/gebuehren</a>.</small>
+</div></footer>
+</body>
+</html>
