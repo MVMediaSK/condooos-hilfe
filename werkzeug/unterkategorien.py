@@ -12,6 +12,7 @@ UNTER = {
     'posteingang': {
         'Posteingang': 'posteingang-ueberblick unterhaltungen-ordnen antworten-mit-ki team-chat',
         'Kanäle': 'kanaele-uebersicht kanaele-verbinden kanal-bearbeiten email-signatur email-kommt-nicht-an sms-kanal whatsapp-kanal telegram-kanal slack-kanal',
+        'Telefon': 'telefonnummer-kaufen nummer-mitnehmen web-telefon power-dialer',
         'Gespeicherte Antworten': 'gespeicherte-antworten',
         'Opt-in-Listen': 'opt-in-listen double-opt-in-einrichten',
         'Ticketing': 'ticket-ueberblick ticket-board ticket-anlegen tickets-bearbeiten ticket-tags-felder tickets-filtern support-formular tickets-kundenportal',

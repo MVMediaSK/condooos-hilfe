@@ -26,7 +26,7 @@ ARTIKEL.append(dict(K,
         ('html', '''<ul>
     <li><b>Email:</b> Newsletter, Bestätigungen und Antworten. Du brauchst eine eigene Domain oder ein Gmail-Konto. <a href="../email-domain-verbinden/">Zur Anleitung</a></li>
     <li><b>SMS:</b> kurze Nachrichten aufs Handy. Du brauchst eine Telefonnummer in condooOS. Zum Üben gibt es eine kostenlose Testleitung. <a href="../sms-kanal/">Zur Anleitung</a></li>
-    <li><b>Telefon:</b> Anrufe über condooOS. Auch dafür brauchst du eine Telefonnummer.</li>
+    <li><b>Telefon:</b> Anrufe über condooOS. Auch dafür brauchst du eine Telefonnummer. <a href="../telefonnummer-kaufen/">Zur Anleitung</a></li>
     <li><b>Team Chat:</b> interne Nachrichten nur für dein Team. Du brauchst nichts weiter. <a href="../team-chat/">Zur Anleitung</a></li>
     <li><b>WhatsApp Personal:</b> deine WhatsApp-Nummer im Posteingang. Du brauchst dein Handy und zahlst monatlich extra. <a href="../whatsapp-kanal/">Zur Anleitung</a></li>
     <li><b>Android SMS:</b> SMS über dein eigenes Android-Handy. Auch das kostet monatlich extra.</li>
@@ -73,7 +73,7 @@ ARTIKEL.append(dict(K,
         ('bild', '06-unterhaltung.jpg', 'SMS-Unterhaltung im Posteingang', P((584, 162, 436, 100), (81, 278, 39, 40))),
     ],
     faq=[
-        ('Bei Telefonnummer steht keine eigene Nummer.', 'Dann hat dein Konto noch keine. Eine Nummer bekommst du unter <b>Einstellungen</b> › <b>Telefonsystem</b>.'),
+        ('Bei Telefonnummer steht keine eigene Nummer.', 'Dann hat dein Konto noch keine. Wie du eine bekommst, zeigt dir <a href="../telefonnummer-kaufen/">Eine Telefonnummer holen</a>. Wichtig: Deutsche Ortsnummern können in condooOS telefonieren, aber keine SMS verschicken. Wähle bei der Suche „SMS“ an und prüfe, welches Land passende Nummern hat, oder schreibe per <a href="../whatsapp-kanal/">WhatsApp</a>.'),
         ('Was kostet eine SMS?', 'Das hängt vom Land und von der Länge ab. Bezahlt wird aus deinem Wallet. Deine Preise findest du unter <a href="../ausgaben-ansehen/">Ausgaben ansehen</a>.'),
         ('Warum zählt meine SMS als zwei?', 'Lange Texte werden in mehrere Teile zerlegt. Mit Emojis passen weniger Zeichen in einen Teil. Der Zähler zeigt dir die Zahl der Teile.'),
         ('Darf ich jedem eine SMS schicken?', 'Für Werbung brauchst du vorher die Zustimmung des Empfängers.'),
