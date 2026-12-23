@@ -96,6 +96,7 @@ UNTER = {
     },
     'ki': {
         'KI-Agenten': 'ki-agent-erstellen ki-agent-werkzeuge ki-agent-erreichbarkeit ki-agent-stimme',
+        'KI-Agent im Einsatz': 'ki-agent-anweisungen ki-agent-kundenfragen ki-agent-termine ki-agent-interessenten ki-agent-uebergabe ki-agent-verbessern',
         'KI-Assistent': 'ki-assistent',
         'Wissensdatenbanken': 'wissensdatenbank',
     },
