@@ -3,6 +3,7 @@ Neu bauen: python3 werkzeug/erste_schritte.py   (aus dem Ordner condooOS-Hilfe)"
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from vorlage import bauen
+from praxis import P
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 K = dict(kat_id='start', kat_name='Erste Schritte')
@@ -28,6 +29,7 @@ CHECK = [
     ('arbeitszeiten-kalender/', 'Arbeitszeiten & Kalender verbinden', 'Wann du buchbar bist – und Google oder Microsoft verbinden.', '5 Min.'),
     ('team-einladen/', 'Team einladen & Rollen festlegen', 'Kolleginnen und Kollegen dazuholen und Rechte vergeben.', '5 Min.'),
     ('kontakt-anlegen/', 'Deinen ersten Kontakt anlegen', 'Der erste Schritt im CRM.', '1 Min.'),
+    ('app-installieren/', 'Die App installieren', 'condooOS auf Computer, Handy und Tablet, mit Push-Benachrichtigungen.', '5 Min.', 'app'),
 ]
 li = ''
 alt = 0   # Speicher-Kennung der alten Punkte bleibt gleich, damit gesetzte Haken nicht verrutschen
@@ -64,7 +66,7 @@ ARTIKEL.append(dict(K,
     titel='Deine ersten <span>30 Minuten</span> mit condooOS',
     beschreibung='Die Start-Checkliste für neue condooOS-Nutzer: Profil, Sicherheit, Firmendaten, Kalender und Team in der richtigen Reihenfolge einrichten.',
     lead='Neu bei condooOS? Arbeite diese Liste einmal von oben nach unten durch. Danach ist dein Konto startklar – und alles, was später kommt, geht schneller.',
-    pills=['⏱ ca. 30 Minuten', '10 Schritte', 'Für neue Nutzer'],
+    pills=['⏱ ca. 30 Minuten', '11 Schritte', 'Für neue Nutzer'],
     inhalt=[
         ('html', CHECK_HTML),
         ('tipp', 'Hake erledigte Punkte einfach ab. Dein Fortschritt wird in diesem Browser gespeichert – du kannst also jederzeit eine Pause machen und später weitermachen.'),
@@ -73,7 +75,7 @@ ARTIKEL.append(dict(K,
     ],
     faq=[
         ('Muss ich alles auf einmal machen?', 'Nein. Die Liste merkt sich, was du schon abgehakt hast. Am wichtigsten sind die Punkte 2 bis 4.'),
-        ('Ich bin im Team eines anderen Kontos – brauche ich das alles?', 'Nur die Punkte 1 bis 3 und 8. Firmendaten, Karte und Team pflegt normalerweise der Administrator eures Kontos.'),
+        ('Ich bin im Team eines anderen Kontos – brauche ich das alles?', 'Nur die Punkte 1 bis 3, 8 und 11. Firmendaten, Karte und Team pflegt normalerweise der Administrator eures Kontos.'),
     ],
     weiter=[('condooos-kennenlernen/', 'Schritt 1', 'condooOS kennenlernen')],
 ))
@@ -258,6 +260,55 @@ ARTIKEL.append(dict(K,
         ('Kann ich eine Systemrolle löschen?', 'Nein. Systemrollen bleiben immer bestehen. Eigene Rollen kannst du löschen – das ist endgültig und lässt sich nicht rückgängig machen.'),
     ],
     weiter=[('kontakt-anlegen/', 'Und jetzt loslegen', 'Deinen ersten Kontakt anlegen'), ('erste-schritte/', 'Übersicht', 'Zur Start-Checkliste')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='app-installieren', kurz='App installieren',
+    seitentitel='condooOS als App installieren: Computer, iPhone, iPad, Android',
+    titel='Die condooOS-<span>App installieren</span>',
+    beschreibung='So installierst du condooOS als App auf Windows, Mac, iPhone, iPad und Android und schaltest die Push-Benachrichtigungen ein.',
+    lead='Mit der App öffnest du condooOS mit einem Klick, ohne Browser und in voller Größe. Und du bekommst neue Nachrichten direkt auf dein Gerät.',
+    pills=['⏱ ca. 5 Minuten', 'Computer, Handy & Tablet', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '''  <p>Du brauchst dafür <b>keinen App Store</b>. Die App kommt direkt aus deinem Browser und ist in wenigen Sekunden fertig. Installiere sie auf jedem Gerät, auf dem du condooOS nutzt.</p>
+  <h2>Computer und Laptop</h2>'''),
+        ('schritt', 1, 'App herunterladen öffnen', 'Öffne condooOS in <b>Chrome</b> oder <b>Edge</b> und melde dich an. Gehe zum <span class="ui">Dashboard</span> und klicke oben auf <span class="ui">App herunterladen</span>. Auf dem Handy tippst du dafür oben auf <span class="ui">Dashboard</span>, dann klappt das Menü auf.'),
+        ('bild', '01-menue.jpg', 'Dashboard mit dem Menüpunkt App herunterladen', P((655, 15, 146, 32))),
+        ('schritt', 2, 'App jetzt installieren', 'Klicke auf <span class="ui">App jetzt installieren</span>. Dein Browser fragt noch einmal nach. Bestätige dort mit <span class="ui">Installieren</span>. Fertig: condooOS öffnet sich in einem eigenen Fenster.'),
+        ('bild', '02-installieren.jpg', 'Knopf App jetzt installieren', P((452, 450, 431, 56))),
+        ('schritt', 3, 'Kein blauer Knopf?', 'Steht dort stattdessen „Use the install steps below“, installierst du die App über das Menü deines Browsers. Scrolle nach unten, dort findest du eine Kurzanleitung. Die genauen Wege:<br>'
+            '<b>Chrome:</b> Klicke rechts in der Adresszeile auf <span class="ui">Installieren</span>. Oder über die drei Punkte oben rechts: <span class="ui">Streamen, speichern und teilen</span> › <span class="ui">Seite als App installieren</span>.<br>'
+            '<b>Edge:</b> Drei Punkte oben rechts › <span class="ui">Weitere Tools</span> › <span class="ui">Apps</span> › <span class="ui">Diese Website als App installieren</span>.<br>'
+            '<b>Safari auf dem Mac:</b> Oben im Menü <span class="ui">Ablage</span> › <span class="ui">Zum Dock hinzufügen</span>. Das geht ab macOS Sonoma 14.'),
+        ('bild', '03-computer.jpg', 'Kurzanleitung für Chrome, Edge und Safari', P((260, 247, 396, 365), (680, 247, 396, 365))),
+        ('html', '  <h2>iPhone und iPad</h2>'),
+        ('schritt', 4, 'In Safari auf „Teilen“ tippen', 'Öffne condooOS auf deinem iPhone oder iPad in <b>Safari</b>. Tippe auf <span class="ui">Teilen</span>, das ist das Quadrat mit dem Pfeil nach oben. Siehst du es nicht, tippe zuerst auf den Menü-Knopf neben der Adresszeile. Auf dem iPad sitzt das Symbol oben.'),
+        ('bild', '04-iphone-teilen.jpg', 'Gezeichnetes iPhone mit dem Teilen-Symbol in Safari', P((904, 634, 38, 34))),
+        ('schritt', 5, 'Zum Home-Bildschirm', 'Wische in der Liste nach unten und tippe auf <span class="ui">Zum Home-Bildschirm</span>. Manchmal musst du vorher auf <span class="ui">Mehr anzeigen</span> tippen.'),
+        ('bild', '05-iphone-home.jpg', 'Gezeichnete Teilen-Liste mit Zum Home-Bildschirm', P((785, 607, 276, 48))),
+        ('schritt', 6, 'Hinzufügen', 'Lass <b>Als Web-App öffnen</b> eingeschaltet. Trage als Namen „condooOS“ ein und tippe oben rechts auf <span class="ui">Hinzufügen</span>. Das Symbol liegt jetzt auf deinem Home-Bildschirm.'),
+        ('bild', '06-iphone-hinzufuegen.jpg', 'Gezeichnetes Fenster mit dem Knopf Hinzufügen', P((966, 113, 101, 32))),
+        ('html', '  <h2>Android-Handy und -Tablet</h2>\n  <p>Auch hier gibt es unter <b>App herunterladen</b> oft den blauen Knopf aus Schritt 2. Falls nicht, geht es so:</p>'),
+        ('schritt', 7, 'Menü in Chrome öffnen', 'Öffne condooOS in <b>Chrome</b> und tippe oben rechts auf die <b>drei Punkte</b>.'),
+        ('bild', '07-android-menue.jpg', 'Gezeichnetes Android-Handy mit den drei Punkten in Chrome', P((1033, 79, 34, 40))),
+        ('schritt', 8, 'App installieren', 'Tippe auf <span class="ui">App installieren</span> und bestätige mit <span class="ui">Installieren</span>. Je nach Gerät heißt der Punkt auch „Zum Startbildschirm hinzufügen“ oder „Installieren und Verknüpfung erstellen“.'),
+        ('bild', '08-android-installieren.jpg', 'Gezeichnetes Chrome-Menü mit App installieren', P((841, 315, 226, 46))),
+        ('html', '  <h2>Push-Benachrichtigungen einschalten</h2>\n  <p>Damit dein Gerät sich meldet, wenn etwas passiert. Mach das <b>auf jedem Gerät einmal</b>, und zwar in der App, die du gerade installiert hast.</p>'),
+        ('schritt', 9, 'Profil öffnen', 'Klicke unten links auf deinen Namen und dann auf <span class="ui">Profil</span>. Auf dem Handy öffnest du dafür zuerst das Menü mit dem Symbol ganz oben links.'),
+        ('bild', '09-profil.jpg', 'Benutzermenü mit dem Punkt Profil', P((57, 570, 214, 32))),
+        ('schritt', 10, 'Push einschalten', 'Schalte bei <b>Push-Benachrichtigungen auf diesem Gerät</b> den Schalter ein. Dein Gerät fragt, ob condooOS dir Mitteilungen senden darf. Tippe auf <span class="ui">Erlauben</span>. Darunter wählst du, worüber du informiert wirst, und klickst oben auf <span class="ui">Änderungen speichern</span>.'),
+        ('bild', '10-push.jpg', 'Schalter für Push-Benachrichtigungen im Profil', P((1181, 286, 32, 18), (1075, 425, 138, 48))),
+        ('hinweis', 'Auf <b>iPhone und iPad</b> gibt es Push nur, wenn condooOS auf dem Home-Bildschirm liegt und du es von dort öffnest. Dein Gerät braucht dafür mindestens iOS 16.4.'),
+    ],
+    faq=[
+        ('Ich finde die App nach dem Installieren nicht.', 'Am Computer findest du sie im Startmenü oder im Ordner Programme, auf dem Handy auf dem Startbildschirm. Suche auch nach „CRM“: Manchmal übernimmt das Gerät diesen Namen statt „condooOS“.'),
+        ('Die App lässt sich nicht installieren.', 'Prüfe, ob du ein privates Fenster (Inkognito) benutzt. Dort geht es nicht. Nimm am Computer Chrome, Edge oder Safari.'),
+        ('Muss ich mich in der App neu anmelden?', 'Das kann beim ersten Öffnen passieren. Danach bleibst du normalerweise angemeldet.'),
+        ('Muss ich die App aktualisieren?', 'Nein. Die App zeigt immer die aktuelle Fassung von condooOS.'),
+        ('Es steht dort „Benachrichtigungen sind für diese Website blockiert“.', 'Dann hast du sie früher einmal abgelehnt. Erlaube Mitteilungen für condooOS in den Einstellungen deines Browsers oder Geräts und schalte den Schalter danach noch einmal ein.'),
+        ('Wie lösche ich die App wieder?', 'Wie jede andere App auf dem Handy: Symbol gedrückt halten und entfernen. Am Computer in Chrome: App öffnen, drei Punkte oben rechts, dann „deinstallieren“. Deine Daten in condooOS bleiben erhalten.'),
+    ],
+    weiter=[('profil-einrichten/', 'Passt dazu', 'Dein Profil einrichten'), ('posteingang-ueberblick/', 'Danach', 'Der Posteingang')],
 ))
 
 if __name__ == '__main__':

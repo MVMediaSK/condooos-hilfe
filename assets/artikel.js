@@ -448,6 +448,10 @@ window.HILFE_ARTIKEL = [
     text:'Sehen, wofür dein Guthaben verbraucht wird und was es kostet.',
     stichworte:'ausgaben kosten verbrauch preise nutzungstarife gebühren wallet guthaben sms e-mail ki 10 euro' },
 
+  { url:'app-installieren/', titel:'Die App installieren: Computer, iPhone & Android', kat:'start', reihe:3.5, dauer:'5 Min.', video:true, neu:'2026-12-23T09:58Z',
+    text:'condooOS als App auf Computer, Handy und Tablet, mit Push-Benachrichtigungen.',
+    stichworte:'app installieren herunterladen download handy smartphone iphone ipad ios android tablet desktop laptop computer windows mac chrome edge safari startbildschirm home-bildschirm dock pwa push benachrichtigungen mitteilungen' },
+
   { url:'eigene-mail-adresse/', titel:'Warum eine eigene Mail-Adresse?', kat:'start', reihe:7.5, dauer:'5 Min.', video:true, neu:'2026-12-22T21:44Z',
     text:'Warum mail.deine-firma.de in deiner Adresse steht und was dir das bringt.',
     stichworte:'verlauf leads kanal wechseln überblick warum mail subdomain sendedomain eigene adresse absender outlook thunderbird postfach mx mail1 spam ruf zustellbarkeit visitenkarte e-mail email' },
