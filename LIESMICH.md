@@ -23,3 +23,10 @@ Lokal ansehen: im Ordner `python3 -m http.server 8772`, dann http://127.0.0.1:87
 - `abdecken.py` – private Daten in Screenshots übermalen: `python3 werkzeug/abdecken.py bild.jpg x0 y0 x1 y1 "Ersatztext"`.
 - Markierungen: `[links, oben, breite, höhe]` in Prozent des 1280×720-Screenshots.
 - In `assets/artikel.js` steuert `reihe` die Reihenfolge innerhalb einer Kategorie; die letzten 6 Einträge erscheinen unter „Neue Anleitungen“.
+
+## Preise: täglicher automatischer Abgleich
+- `werkzeug/kosten.py` baut `kosten-erklaert/` aus den Preisen auf https://condoo.io/gebuehren/ (Liste, Rechenbeispiele, Grundgebühr, Guthaben; „im Schnitt 10 €“ in den Wallet-Anleitungen zieht mit). Texte nur dort ändern, nie in der index.html.
+- `.github/workflows/preise.yml` läuft zweimal täglich bei GitHub (ohne Mac) und lädt nur bei Änderungen hoch. Alle 14 Tage frischt es das Stand-Datum auf (sonst schaltet GitHub Zeitpläne nach 60 Tagen ohne Aktivität ab).
+- Weicht ein Preis vom Video ab, erscheint unter dem Video automatisch ein Hinweis; Bilder mit alten Preisen verschwinden.
+- Aufbau der Gebührenseite geändert → Lauf schlägt fehl, Hilfe-Center bleibt unverändert.
+- Weil GitHub selbst hochlädt: vor eigenem Push immer `git pull --rebase` (live.sh macht das).

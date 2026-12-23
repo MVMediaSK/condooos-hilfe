@@ -1,0 +1,33 @@
+# Gleicht die Preisliste im Hilfe-Center jeden Tag mit https://condoo.io/gebuehren/ ab.
+# Zwei Läufe am Tag, falls GitHub einen auslässt. Schlägt etwas fehl, bleibt die Seite unverändert und GitHub meldet es per E-Mail.
+name: Preise täglich abgleichen
+on:
+  schedule:
+    - cron: '17 4 * * *'
+    - cron: '17 12 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: preise
+jobs:
+  abgleich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !*.mp4
+            !*.jpg
+      - name: Preise von der Webseite holen und Seite neu bauen
+        run: python3 werkzeug/kosten.py
+      - name: Änderungen hochladen
+        run: |
+          git add -A -- '*.html' '*.py'
+          if git diff --cached --quiet; then echo "Nichts zu tun"; exit 0; fi
+          git config user.name "Preisabgleich"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Preise automatisch mit condoo.io/gebuehren abgeglichen"
+          for i in 1 2 3; do git push && exit 0; git pull --rebase; done; exit 1

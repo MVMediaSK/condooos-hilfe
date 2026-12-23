@@ -56,6 +56,7 @@ figure img{display:block;width:100%;height:auto}
 footer{border-top:1px solid var(--line);background:var(--soft)}
 footer .in{max-width:860px;margin:0 auto;padding:28px 24px;color:var(--muted);font-size:15px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 footer img{height:30px}
+footer .recht{flex-basis:100%;font-size:12px;opacity:.85}footer .recht a{color:inherit}
 @media (max-width:640px){.hero h1{font-size:34px}.top .label{display:none}.top img{height:34px}}
 /* Hinweis-Kasten (wichtig) */
 .tipp.hinweis{background:linear-gradient(110deg,rgba(245,166,35,.13),rgba(245,166,35,.05));border-color:rgba(214,140,20,.38)}
