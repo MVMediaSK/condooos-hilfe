@@ -11,7 +11,7 @@ JS = os.path.join(WURZEL, 'assets/artikel.js')
 UNTER = {
     'posteingang': {
         'Posteingang': 'posteingang-ueberblick unterhaltungen-ordnen antworten-mit-ki team-chat',
-        'Kanäle': 'kanaele-uebersicht kanaele-verbinden kanal-bearbeiten email-signatur sms-kanal whatsapp-kanal telegram-kanal slack-kanal',
+        'Kanäle': 'kanaele-uebersicht kanaele-verbinden kanal-bearbeiten email-signatur email-kommt-nicht-an sms-kanal whatsapp-kanal telegram-kanal slack-kanal',
         'Gespeicherte Antworten': 'gespeicherte-antworten',
         'Opt-in-Listen': 'opt-in-listen double-opt-in-einrichten',
         'Ticketing': 'ticket-ueberblick ticket-board ticket-anlegen tickets-bearbeiten ticket-tags-felder tickets-filtern support-formular tickets-kundenportal',

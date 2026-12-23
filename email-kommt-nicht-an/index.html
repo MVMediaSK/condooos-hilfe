@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E-Mail kommt nicht an: Ursache finden – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Dein Kunde sagt, er hat keine E-Mail bekommen? Mit diesen sechs Prüfungen findest du in condooOS schnell heraus, woran es liegt.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#posteingang">Posteingang</a> › <a href="../#posteingang/kanaele">Kanäle</a> › E-Mail kommt nicht an</div>
+  <h1>E-Mail kommt nicht an? <span>So findest du den Grund</span></h1>
+  <p class="lead">„Ich habe keine E-Mail bekommen.“ Den Satz hört jeder irgendwann. Meist steckt etwas Kleines dahinter: ein Tippfehler, eine gesperrte Adresse oder der Spam-Ordner. Geh die Punkte der Reihe nach durch, dann hast du den Grund in wenigen Minuten.</p>
+  <div class="meta"><span class="pill">⏱ ca. 6 Minuten</span><span class="pill">Bereich: Posteingang</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="email-kommt-nicht-an.mp4" controls preload="metadata" poster="bilder/01-gesendet.jpg"></video>
+  </div>
+
+  <div class="step"><div class="num">1</div><div>
+    <h3>Wurde die E-Mail überhaupt verschickt?</h3>
+    <p>Öffne den Kontakt. Unter <span class="ui">Aktivität</span> steht alles, was passiert ist. Findest du dort <b>Nachricht gesendet</b> mit der richtigen Uhrzeit, hat condooOS die E-Mail abgeschickt. Steht dort nichts, wurde sie nie verschickt. Dann lies bei Schritt 3 weiter.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-gesendet.jpg" alt="Aktivität am Kontakt mit dem Eintrag Nachricht gesendet" loading="lazy">
+    <span class="mark" style="left:40.4%;top:26.2%;width:42.1%;height:22.9%"></span>
+    <span class="mark" style="left:38.9%;top:10.3%;width:7.1%;height:3.9%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Stimmt die Adresse?</h3>
+    <p>Klappe links <span class="ui">E-Mails</span> auf und lies die Adresse Buchstabe für Buchstabe. Typische Fehler: „gmial“ statt „gmail“, „.con“ statt „.com“ oder ein vergessener Punkt. Frag im Zweifel kurz telefonisch nach.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-adresse.jpg" alt="Aufgeklappte E-Mail-Adresse am Kontakt" loading="lazy">
+    <span class="mark" style="left:21.2%;top:59.4%;width:13.4%;height:15.0%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Ist die Adresse gesperrt?</h3>
+    <p>Klappe links <span class="ui">Anmelde-Status</span> auf. Siehst du dort ein <b>rotes Feld</b> mit „Suppressed“? Dann verschickt condooOS an diese Adresse nichts mehr. Der Grund steht gleich dahinter.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-gesperrt.jpg" alt="Rotes Feld Suppressed: hard_bounce am Kontakt" loading="lazy">
+    <span class="mark" style="left:22.2%;top:58.5%;width:11.5%;height:10.3%"></span>
+    <span class="mark" style="left:21.2%;top:51.0%;width:13.4%;height:5.0%"></span>
+  </figure>
+  <p><b>Was heißt „hard_bounce“?</b> Eine frühere E-Mail kam als unzustellbar zurück, meistens weil es die Adresse nicht gibt. condooOS sperrt sie dann von selbst. Das ist gut so: Wer immer wieder an falsche Adressen schreibt, landet auch bei allen anderen schneller im Spam.</p>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Sperre aufheben</h3>
+    <p>Klicke im roten Feld auf <span class="ui">Zurücksetzen</span>. Oben erscheint kurz „Suppression cleared“ und das rote Feld ist weg. Mach das aber nur, wenn du die Adresse geprüft und berichtigt hast. Sonst kommt die nächste E-Mail wieder zurück.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-aufgehoben.jpg" alt="Meldung Suppression cleared, das rote Feld ist verschwunden" loading="lazy">
+    <span class="mark" style="left:70.4%;top:3.5%;width:27.7%;height:7.2%"></span>
+    <span class="mark" style="left:21.2%;top:51.0%;width:13.4%;height:5.0%"></span>
+  </figure>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Ist deine Domain in Ordnung?</h3>
+    <p>Kommt bei <b>niemandem</b> etwas an? Dann liegt es an deinem Versand. Öffne <span class="ui">Einstellungen</span>, dann <span class="ui">Entwickler</span> und <span class="ui">Kommunikation</span>. Neben deiner Domain muss ein <b>grüner Haken</b> stehen. Fehlt er, klicke auf die Domain und dann auf <span class="ui">DNS-Prüfung aktualisieren</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/05-domain.jpg" alt="Integrationen mit grünem Haken neben der Domain" loading="lazy">
+    <span class="mark" style="left:23.3%;top:52.8%;width:13.8%;height:4.7%"></span>
+    <span class="mark" style="left:31.6%;top:22.4%;width:10.4%;height:4.7%"></span>
+  </figure>
+  <div class="step"><div class="num">6</div><div>
+    <h3>Ist noch Guthaben da?</h3>
+    <p>E-Mails kosten einen kleinen Betrag aus deinem Wallet. Ist es leer, geht nichts mehr hinaus. Deinen Stand siehst du in den Einstellungen unter <b>Abrechnung &amp; Sicherheit</b>. So lädst du es auf: <a href="../wallet-aufladen/">Dein Wallet aufladen</a>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/06-guthaben.jpg" alt="Guthaben im Wallet" loading="lazy">
+    <span class="mark" style="left:7.7%;top:35.1%;width:43.5%;height:43.9%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> <b>Alles in Ordnung und trotzdem nichts da?</b> Dann liegt die E-Mail fast immer im Spam. Bitte deinen Kunden, dort nachzusehen und auf „Kein Spam“ zu klicken. Bei Gmail lohnt auch ein Blick in den Reiter „Werbung“.</div>
+  <div class="tipp"><b>Tipp:</b> Schick dir selbst eine Test-E-Mail an eine private Adresse. Kommt sie an, funktioniert dein Versand, und du suchst nur noch beim einzelnen Kontakt. Erfinde zum Testen keine Adressen: Sie kommen zurück und schaden deinem Ruf als Absender.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Im Posteingang passiert beim Senden nichts. Warum?</dt>
+    <dd>Bleibt dein Text nach dem Klick auf Senden einfach stehen, ist die Adresse wahrscheinlich gesperrt. Schau beim Kontakt unter <b>Anmelde-Status</b> nach, siehe Schritt 3.</dd>
+    <dt>Nur mein Newsletter kommt nicht an, normale E-Mails schon. Woran liegt das?</dt>
+    <dd>Dann steht der Kontakt vermutlich nicht auf der Liste oder hat sich abgemeldet. Auch das siehst du im <b>Anmelde-Status</b>. Melde niemanden ohne Zustimmung wieder an. Mehr dazu: <a href="../opt-in-listen/">Opt-in-Listen anlegen und verwalten</a>.</dd>
+    <dt>Die E-Mail sollte aus einer Automatisierung kommen. Was prüfe ich?</dt>
+    <dd>Ob die Automatisierung eingeschaltet ist und wirklich gestartet wurde. Schritt für Schritt: <a href="../automatisierung-laeuft-nicht/">Automatisierung läuft nicht</a>.</dd>
+    <dt>Meine E-Mails landen oft im Spam. Was hilft?</dt>
+    <dd>Eine eigene Adresse, ein langsamer Start und E-Mails, auf die Menschen antworten. Warum das so ist, liest du hier: <a href="../eigene-mail-adresse/">Warum eine eigene Mail-Adresse?</a></dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../automatisierung-laeuft-nicht/"><small>Passt dazu</small><b>Automatisierung läuft nicht</b></a>
+    <a class="weiter-k" href="../email-domain-verbinden/"><small>Auch hilfreich</small><b>E-Mails mit eigener Domain verschicken</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+  <small class="recht">Irrtümer und Änderungen vorbehalten. Maßgeblich sind die tagesaktuellen Preise auf <a href="https://condoo.io/gebuehren/">condoo.io/gebuehren</a>.</small>
+</div></footer>
+</body>
+</html>
