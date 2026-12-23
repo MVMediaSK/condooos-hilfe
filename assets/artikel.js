@@ -416,6 +416,10 @@ window.HILFE_ARTIKEL = [
     text:'Jede Anfrage bekommt sofort einen festen Ansprechpartner.',
     stichworte:'zuweisen teammitglied kontaktinhaber ansprechpartner anfrage verteilen team' },
 
+  { url:'kosten-erklaert/', titel:'Warum zahle ich für E-Mails extra? Kosten & Preisliste', kat:'konto', sub:'Wallet & Abrechnung', reihe:3.5, dauer:'5 Min.', video:true,
+    text:'Grundgebühr und Verbrauch einfach erklärt, mit allen Preisen auf einen Blick.',
+    stichworte:'kosten preise preisliste preis gebühren gebühr grundgebühr verbrauch extra bezahlen zahlen warum teuer rechnung monatlich guthaben wallet e-mail sms telefon ki whatsapp speicher nutzungskosten tarif plan complete 97 10 euro dollar auto' },
+
   { url:'karte-hinterlegen/', titel:'Deine Karte hinterlegen', kat:'konto', sub:'Wallet & Abrechnung', reihe:4, dauer:'2 Min.', video:true,
     text:'Zahlungsmethode speichern, damit alles ohne Unterbrechung läuft.',
     stichworte:'karte kreditkarte zahlungsmethode hinterlegen wallet bezahlen guthaben stripe' },

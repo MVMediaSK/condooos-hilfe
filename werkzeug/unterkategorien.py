@@ -96,7 +96,7 @@ UNTER = {
         'Überblick': 'einstellungen-ueberblick',
         'Domains': 'domain-verbinden',
         'Integrationen': 'integrationen',
-        'Wallet & Abrechnung': 'karte-hinterlegen wallet-aufladen automatisch-aufladen ausgaben-ansehen',
+        'Wallet & Abrechnung': 'kosten-erklaert karte-hinterlegen wallet-aufladen automatisch-aufladen ausgaben-ansehen',
     },
 }
 ORT = {o: (k, s) for k, u in UNTER.items() for s, l in u.items() for o in l.split()}
