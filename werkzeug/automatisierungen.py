@@ -64,7 +64,7 @@ ARTIKEL.append(dict(K,
         ('Meine Automatisierung ist live, aber es passiert nichts.', 'Prüfe, ob der Auslöser wirklich eingetreten ist (z.&nbsp;B. das richtige Formular ausgefüllt wurde) und ob im Baukasten oben der grüne Haken steht. Ein rotes Abzeichen zeigt dort, welcher Schritt noch fehlerhaft ist.'),
         ('Wie behalte ich bei vielen Automatisierungen den Überblick?', 'Lege mit <span class="ui">Neuer Ordner</span> Ordner an und verschiebe Automatisierungen hinein: Häkchen setzen und <b>Verschieben</b> wählen.'),
     ],
-    weiter=[('automatisierung-erstellen/', 'Grundlagen', 'Deine erste Automatisierung')],
+    weiter=[('automatisierung-laeuft-nicht/', 'Falls es hakt', 'Automatisierung läuft nicht: Fehler finden'), ('automatisierung-erstellen/', 'Grundlagen', 'Deine erste Automatisierung')],
 ))
 
 if __name__ == '__main__':

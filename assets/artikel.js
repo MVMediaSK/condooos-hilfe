@@ -17,7 +17,7 @@ window.HILFE_KATEGORIEN = [
   { id:'webseiten', bereich:'nutzer', farbe:'#c07c0c', name:'Sites', text:'Websites, Funnels, Kurse, Webinare und Communitys', icon:'globe', auch:'webseiten websites sitebuilder', unter:['Webseiten', 'Funnels', 'Webinare', 'Mitgliedschaften', 'Kurse', 'Communitys', 'Tracking', 'Portal'] },
   { id:'formulare', bereich:'nutzer', farbe:'#3a5fb0', name:'Formulare', text:'Formulare, Checkout, Logik, Felder und Signaturen', icon:'form', auch:'', unter:['Formulare', 'Gespeicherte Formularfelder', 'Signaturen'] },
   { id:'automation', bereich:'nutzer', farbe:'#8a6420', name:'Automatisierungen', text:'Abläufe, die von selbst laufen', icon:'bolt', auch:'', unter:['Automatisierungen', 'Flow Maps'] },
-  { id:'praxis', bereich:'nutzer', farbe:'#4d7a35', name:'Automationen in der Praxis', text:'Fertige Abläufe Schritt für Schritt nachbauen', icon:'bolt', auch:'', unter:['Anfragen & neue Kontakte', 'Nachrichten & Nachfassen', 'Termine', 'Verkauf & Zahlungen', 'Kurse & Kundenservice', 'Andere Programme'] },
+  { id:'praxis', bereich:'nutzer', farbe:'#4d7a35', name:'Automationen in der Praxis', text:'Fertige Abläufe Schritt für Schritt nachbauen', icon:'bolt', auch:'', unter:['Anfragen & neue Kontakte', 'Nachrichten & Nachfassen', 'Termine', 'Verkauf & Zahlungen', 'Kurse & Kundenservice', 'Team & Aufgaben', 'Andere Programme'] },
   { id:'ki', bereich:'nutzer', farbe:'#3f4fc4', name:'KI-Agenten', text:'Chat- und Sprach-Agenten einrichten', icon:'bot', auch:'', unter:['KI-Agenten', 'KI-Assistent', 'Wissensdatenbanken'] },
   { id:'konto', bereich:'nutzer', farbe:'#5b6b86', name:'Einstellungen', text:'Domains, Integrationen, Wallet und Abrechnung', icon:'gear', auch:'konto', unter:['Überblick', 'Domains', 'Integrationen', 'Wallet & Abrechnung'] },
   { id:'wl-marke',     bereich:'white-label', farbe:'#c2305c', name:'Marke & Design',        text:'Firmenname, Logos, Farben und Anmeldeseite',            icon:'palette' },
@@ -126,6 +126,10 @@ window.HILFE_ARTIKEL = [
   { url:'automatisierung-testen/', titel:'Testen, Versionen & Statistik', kat:'automation', sub:'Automatisierungen', reihe:5, dauer:'4 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Testlauf ohne echte Folgen, frühere Versionen zurückholen und Schrittstatistik.',
     stichworte:'automatisierung testen testlauf sandbox probe version versionsverlauf wiederherstellen restore statistik live ansicht prüfer fehler rückgängig' },
+  { url:'automatisierung-laeuft-nicht/', titel:'Automatisierung läuft nicht: Fehler finden', kat:'automation', sub:'Automatisierungen', reihe:5.5, dauer:'5 Min.', video:true, neu:'2026-12-23T14:03Z',
+    text:'Sechs Prüfungen, mit denen du die häufigsten Ursachen findest.',
+    stichworte:'automatisierung läuft nicht funktioniert nicht fehler problem startet nicht keine e-mail kommt nicht an hilfe fehlersuche workflow geht nicht' },
+
   { url:'automatisierungen-verwalten/', titel:'Automatisierungen verwalten', kat:'automation', sub:'Automatisierungen', reihe:6, dauer:'3 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Ordner anlegen, Rechte vergeben, verschieben, duplizieren und Kachelansicht.',
     stichworte:'automatisierungen ordner verschieben duplizieren kopieren berechtigungen rechte kacheln liste suche übersicht sortieren' },
@@ -295,6 +299,10 @@ window.HILFE_ARTIKEL = [
   { url:'sammelaktionen/', titel:'Mehrere Kontakte auf einmal bearbeiten', kat:'crm', sub:'Kontakte', reihe:8, dauer:'3 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Mit den Massenaktionen Tags vergeben, Abläufe starten oder Kontakte löschen.',
     stichworte:'massenaktion sammelaktion mehrere kontakte alle auswählen markieren bulk tags vergeben löschen flow automation dialer liste' },
+  { url:'visitenkarte-scannen/', titel:'Visitenkarte scannen', kat:'crm', sub:'Kontakte', reihe:1.5, dauer:'2 Min.', video:true, neu:'2026-12-23T14:03Z',
+    text:'Foto machen, und der Kontakt ist angelegt.',
+    stichworte:'visitenkarte scannen foto kamera karte einscannen messe kontakt auslesen ocr qr code businesscard' },
+
   { url:'kontakte-importieren/', titel:'Kontakte importieren', kat:'crm', sub:'Kontakte', reihe:7, dauer:'5 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Viele Kontakte auf einmal aus einer CSV-Datei (z. B. aus Excel) übernehmen.',
     stichworte:'import importieren csv excel datei hochladen liste übernehmen umzug highlevel ghl export dubletten duplikate zuordnen' },
@@ -457,6 +465,10 @@ window.HILFE_ARTIKEL = [
     text:'Anfrage zuweisen und der Person sofort Bescheid geben.',
     stichworte:'team benachrichtigen benachrichtigung zuweisen kontaktinhaber lead anfrage glocke slack mitarbeiter' },
 
+  { url:'termin-abgesagt/', titel:'Nach einer Absage automatisch neuen Termin anbieten', kat:'praxis', sub:'Termine', reihe:15.5, dauer:'5 Min.', video:true, neu:'2026-12-23T14:03Z',
+    text:'Sagt jemand ab, kommt sofort der Link zu einem neuen Termin.',
+    stichworte:'termin abgesagt absage storniert cancelled stornieren neuer termin buchungslink kalender' },
+
   { url:'termin-verpasst/', titel:'Verpassten Termin automatisch neu anbieten', kat:'praxis', sub:'Termine', reihe:16, dauer:'4 Min.', video:true, neu:'2026-12-22T18:05Z',
     text:'Nicht erschienen? Eine freundliche E-Mail bietet einen neuen Termin an.',
     stichworte:'termin verpasst no show nicht erschienen neuer termin buchungslink e-mail status' },
@@ -516,6 +528,10 @@ window.HILFE_ARTIKEL = [
   { url:'angebot-wird-rechnung/', titel:'Aus einem angenommenen Angebot automatisch eine Rechnung machen', kat:'praxis', sub:'Verkauf & Zahlungen', reihe:30, dauer:'4 Min.', video:true, neu:'2026-12-22T18:31Z',
     text:'Angebot angenommen, Rechnung erstellt und verschickt.',
     stichworte:'angebot akzeptiert angenommen rechnung umwandeln automatisch erstellen quote invoice' },
+
+  { url:'wiederkehrende-aufgaben/', titel:'Wiederkehrende Aufgaben automatisch anlegen', kat:'praxis', sub:'Team & Aufgaben', reihe:30.5, dauer:'5 Min.', video:true, neu:'2026-12-23T14:03Z',
+    text:'Zum Beispiel jeden Montag um 9 Uhr eine Checkliste fürs Team.',
+    stichworte:'wiederkehrend regelmäßig aufgabe zeitplan schedule jeden montag wöchentlich monatlich täglich erinnerung team checkliste ticket' },
 
   { url:'ticket-geloest/', titel:'Kunden automatisch informieren, wenn ihr Ticket gelöst ist', kat:'praxis', sub:'Kurse & Kundenservice', reihe:31, dauer:'3 Min.', video:true, neu:'2026-12-22T18:35Z',
     text:'Du setzt das Ticket auf Gelöst, condooOS schreibt dem Kunden.',

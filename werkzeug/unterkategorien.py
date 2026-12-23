@@ -17,7 +17,7 @@ UNTER = {
         'Ticketing': 'ticket-ueberblick ticket-board ticket-anlegen tickets-bearbeiten ticket-tags-felder tickets-filtern support-formular tickets-kundenportal',
     },
     'crm': {
-        'Kontakte': 'kontakt-anlegen kontaktliste-anpassen kontaktprofil kontakte-importieren sammelaktionen',
+        'Kontakte': 'kontakt-anlegen visitenkarte-scannen kontaktliste-anpassen kontaktprofil kontakte-importieren sammelaktionen',
         'Kontakttypen': '',
         'Kontaktfelder': 'kontaktfelder-anlegen',
         'Tags': 'tags-vergeben',
@@ -79,7 +79,7 @@ UNTER = {
     },
     'automation': {
         'Automatisierungen': 'automatisierung-erstellen automatisierung-verlauf automatisierung-ki ki-workflow automatisierung-logik '
-                             'automatisierung-testen automatisierungen-verwalten',
+                             'automatisierung-testen automatisierung-laeuft-nicht automatisierungen-verwalten',
         'Flow Maps': 'flow-maps',
     },
     'praxis': {
@@ -87,10 +87,11 @@ UNTER = {
                                     'freebie-verschicken kunde-oder-neu kunden-begruessen kontakte-bewerten doppelte-kontakte',
         'Nachrichten & Nachfassen': 'email-sequenz-14-tage sms-automatisch sms-antwort nachfassen nachfassen-stoppen '
                                     'anruf-verpasst platzhalter',
-        'Termine': 'whatsapp-automatisch termin-verpasst bewertung-bitten',
+        'Termine': 'whatsapp-automatisch termin-abgesagt termin-verpasst bewertung-bitten',
         'Verkauf & Zahlungen': 'danke-nach-zahlung zahlungserinnerung warenkorb-erinnerung angebot-nachfassen '
                                'angebot-wird-rechnung deal-faellig',
         'Kurse & Kundenservice': 'kurszugang-nach-kauf kurszugang-entziehen ticket-geloest',
+        'Team & Aufgaben': 'wiederkehrende-aufgaben',
         'Andere Programme': 'webhook-empfangen daten-senden google-sheets slack-nachricht',
     },
     'ki': {
