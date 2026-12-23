@@ -25,10 +25,12 @@ UNTER = {
         'Schnellaktionen': '',
     },
     'pipelines': {
-        'Pipelines': 'pipeline-anlegen',
+        'Pipelines': 'pipeline-anlegen pipeline-einstellungen pipeline-ansichten pipelines-importieren routen-planen',
         'Deals': 'deal-anlegen deals-bearbeiten',
-        'Pipeline-Felder': '',
-        'Pipeline-Typen': '',
+        'Pipeline-Felder': 'pipeline-felder',
+        'Pipeline-Typen': 'pipeline-typen',
+        'Tags': 'pipeline-tags',
+        'Schnellaktionen': 'schnellaktionen-pipeline',
     },
     'kalender': {
         'Kalender': 'buchungskalender-erstellen kalender-einbinden kalender-gestalten buchungsregeln termin-erinnerungen',

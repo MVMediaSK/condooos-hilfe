@@ -36,6 +36,7 @@ ARTIKEL.append(dict(K,
     faq=[
         ('Wozu Tickets, wenn ich einen Posteingang habe?', 'Im Posteingang liegen Nachrichten. Ein Ticket ist eine <b>Aufgabe</b> mit Status, Priorität und zuständiger Person. Es bleibt sichtbar, bis es erledigt ist.'),
         ('Ticket oder Deal, was nehme ich?', 'Ein <b>Deal</b> passt, wenn jemand vielleicht kaufen möchte. Ein <b>Ticket</b> passt, wenn ein Kunde Hilfe braucht.'),
+        ('Kann ich aus einem Deal ein Ticket machen?', 'Ja, mit einem Klick auf der Karte. Dafür legst du dir einen eigenen Knopf an, siehe <a href="../schnellaktionen-pipeline/">Schnellaktionen auf der Karte</a>.'),
         ('Wird aus jeder E-Mail automatisch ein Ticket?', 'Nein. E-Mails landen im Posteingang. Ein Ticket entsteht nur über die Wege auf dieser Seite.'),
     ],
     weiter=[('ticket-board/', 'Als Erstes', 'Dein Ticket-Board einrichten'), ('ticket-anlegen/', 'Danach', 'Ein Ticket von Hand anlegen')],
