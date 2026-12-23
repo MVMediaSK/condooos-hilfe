@@ -7,6 +7,7 @@ window.HILFE_BEREICHE = [
 ];
 window.HILFE_KATEGORIEN = [
   { id:'start', bereich:'nutzer', name:'Erste Schritte', text:'Einloggen, Oberfläche kennenlernen, Konto einrichten', icon:'rocket', auch:'' },
+  { id:'dashboard', bereich:'nutzer', name:'Dashboard', text:'Zahlen auf einen Blick, mit KI und Vorlagen', icon:'grid', auch:'startseite statistik auswertung' },
   { id:'posteingang', bereich:'nutzer', name:'Posteingang', text:'Nachrichten, Kanäle und Zustimmungen an einem Ort', icon:'inbox', auch:'nachrichten', unter:['Posteingang', 'Kanäle', 'Gespeicherte Antworten', 'Opt-in-Listen', 'Ticketing'] },
   { id:'crm', bereich:'nutzer', name:'Kontakte', text:'Kontakte anlegen, ordnen und importieren', icon:'users', auch:'crm', unter:['Kontakte', 'Kontakttypen', 'Kontaktfelder', 'Tags', 'Smart-Listen', 'Schnellaktionen'] },
   { id:'pipelines', bereich:'nutzer', name:'Pipelines', text:'Verkaufschancen und Aufgaben im Blick', icon:'columns', auch:'deals', unter:['Pipelines', 'Deals', 'Pipeline-Felder', 'Pipeline-Typen'] },
@@ -451,6 +452,26 @@ window.HILFE_ARTIKEL = [
   { url:'app-installieren/', titel:'Die App installieren: Computer, iPhone & Android', kat:'start', reihe:3.5, dauer:'5 Min.', video:true, neu:'2026-12-23T09:58Z',
     text:'condooOS als App auf Computer, Handy und Tablet, mit Push-Benachrichtigungen.',
     stichworte:'app installieren herunterladen download handy smartphone iphone ipad ios android tablet desktop laptop computer windows mac chrome edge safari startbildschirm home-bildschirm dock pwa push benachrichtigungen mitteilungen' },
+
+  { url:'dashboard-ueberblick/', titel:'Das Dashboard verstehen', kat:'dashboard', reihe:1, dauer:'4 Min.', video:true, neu:'2026-12-23T10:18Z',
+    text:'Dashboards wechseln, Standard festlegen, Zeitraum und Filter setzen.',
+    stichworte:'dashboard standard festlegen stern startseite zeitraum filter csv export datensätze kennzahlen statistik auswertung' },
+
+  { url:'dashboard-mit-ki/', titel:'Dashboard mit KI erstellen', kat:'dashboard', reihe:2, dauer:'3 Min.', video:true, neu:'2026-12-23T10:18Z',
+    text:'Wunsch in einem Satz beschreiben, die KI baut das fertige Dashboard.',
+    stichworte:'dashboard ki künstliche intelligenz generieren erstellen neu builder automatisch' },
+
+  { url:'dashboard-vorlagen/', titel:'Dashboard aus einer Vorlage erstellen', kat:'dashboard', reihe:3, dauer:'4 Min.', video:true, neu:'2026-12-23T10:18Z',
+    text:'Fertige Dashboards für Vertrieb, Termine und mehr, plus eigene Vorlagen.',
+    stichworte:'dashboard vorlage template vertrieb sales termine support formulare als vorlage speichern umbenennen' },
+
+  { url:'dashboard-bearbeiten/', titel:'Kacheln hinzufügen und anpassen', kat:'dashboard', reihe:4, dauer:'5 Min.', video:true, neu:'2026-12-23T10:18Z',
+    text:'Eigene Zahlen und Diagramme einbauen, verschieben und gestalten.',
+    stichworte:'dashboard bearbeiten widget kachel element hinzufügen diagramm kennzahl verschieben größe löschen aufräumen' },
+
+  { url:'dashboard-bericht/', titel:'Dashboard automatisch per E-Mail schicken', kat:'dashboard', reihe:5, dauer:'2 Min.', video:true, neu:'2026-12-23T10:18Z',
+    text:'Die wichtigsten Zahlen täglich, wöchentlich oder monatlich ins Postfach.',
+    stichworte:'dashboard bericht report zeitplan e-mail automatisch wöchentlich monatlich versenden team' },
 
   { url:'eigene-mail-adresse/', titel:'Warum eine eigene Mail-Adresse?', kat:'start', reihe:7.5, dauer:'5 Min.', video:true, neu:'2026-12-22T21:44Z',
     text:'Warum mail.deine-firma.de in deiner Adresse steht und was dir das bringt.',
