@@ -65,7 +65,7 @@ UNTER = {
                      'fassung-zurueckholen blog-starten webseiten-ordnen',
         'Funnels': 'funnel-erstellen funnel-mit-ki funnel-seiten-bearbeiten funnel-seite-mit-ki funnel-bestellseite '
                    'split-test funnel-bedingung funnel-simulator funnel-veroeffentlichen',
-        'Webinare': 'webinar-erstellen webinar-anmeldeseite webinar-angebot webinar-automatisch',
+        'Webinare': 'webinar-erstellen webinar-live-raum webinar-anmeldeseite webinar-angebot webinar-automatisch',
         'Mitgliedschaften': 'mitgliederbereich',
         'Kurse': 'kurs-erstellen kurs-lektion-gestalten kurs-fortschritt',
         'Communitys': 'community-erstellen community-premium community-rollen',
