@@ -283,6 +283,36 @@ ARTIKEL.append(dict(K,
     weiter=[('community-premium/', 'Passt dazu', 'Bezahlte Community'), ('community-erstellen/', 'Grundlagen', 'Eine Community aufbauen')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='webseiten-ordnen', kurz='Webseiten in Ordnern sortieren',
+    seitentitel='Webseiten und Funnels in Ordnern sortieren – condooOS',
+    titel='Webseiten <span>in Ordnern sortieren</span>',
+    beschreibung='So bringst du in condooOS Ordnung in deine Webseiten, Funnels und Kurse: Ordner anlegen, Rechte festlegen und Einträge verschieben.',
+    lead='Mit der Zeit sammelt sich einiges an: Webseiten, Testseiten, Projekte für Kunden. Mit Ordnern findest du alles schnell wieder. Und du legst fest, wer welchen Ordner überhaupt sieht.',
+    pills=pills(3, 'Webseiten'),
+    inhalt=[
+        ('schritt', 1, 'Neuen Ordner anlegen', f'Klicke links auf {ui("Webseiten")}. Oben rechts klickst du auf {ui("Neuer Ordner")}. Bei Funnels, Webinaren und Kursen gibt es denselben Knopf, dort geht alles genauso.'),
+        ('bild', '01-liste.jpg', 'Webseiten-Liste mit dem Knopf Neuer Ordner', P((951, 80, 134, 40))),
+        ('schritt', 2, 'Namen vergeben', 'Gib dem Ordner einen klaren Namen, zum Beispiel „Kundenprojekte“ oder „Archiv“.'),
+        ('bild', '02-name.jpg', 'Name des neuen Ordners eingeben', P((764, 167, 492, 40))),
+        ('schritt', 3, 'Rechte festlegen', f'Darunter steht, welche Rolle den Ordner sehen und bearbeiten darf. <b>Am Anfang ist nichts angehakt.</b> Lässt du es so, kommen deine Kollegen nicht hinein. Soll das ganze Team Zugriff haben, klicke auf {ui("Alle auswählen")}. Dann klickst du auf {ui("Ordner erstellen")}.'),
+        ('bild', '03-rechte.jpg', 'Rechte der Rollen für den Ordner', P((1014, 648, 234, 40), (1178, 223, 78, 17), (764, 248, 492, 99))),
+        ('schritt', 4, 'Webseiten auswählen', f'Dein Ordner steht jetzt in der Liste. Setze links einen <b>Haken</b> bei allen Webseiten, die hineinsollen. Darüber erscheint eine Leiste. Klicke dort auf {ui("Verschieben")}.'),
+        ('bild', '04-auswahl.jpg', 'Zwei Webseiten ausgewählt und Knopf Verschieben', P((708, 239, 117, 28), (302, 385, 20, 20), (302, 483, 20, 20))),
+        ('schritt', 5, 'Ziel wählen', f'Wähle bei <b>Zielordner</b> deinen Ordner aus und klicke auf {ui("Verschieben")}.'),
+        ('bild', '05-ziel.jpg', 'Zielordner Kundenprojekte auswählen', P((723, 426, 105, 40), (453, 354, 375, 40))),
+        ('schritt', 6, 'Ordner öffnen', f'Klicke auf den Ordner, dann siehst du seinen Inhalt. Über {ui("Stammverzeichnis")} oben kommst du zurück zur ganzen Liste. An deinen Webseiten selbst ändert sich nichts, auch die Adresse bleibt gleich.'),
+        ('bild', '06-ordner.jpg', 'Geöffneter Ordner mit zwei Webseiten', P((296, 321, 945, 98), (291, 144, 320, 32))),
+        ('tipp', 'Ein Ordner „Archiv“ ist besser als Löschen. Alte Seiten stören dort nicht, und du kannst sie später wieder hervorholen.'),
+    ],
+    faq=[
+        ('Ist meine Webseite beim Verschieben kurz offline?', 'Nein. Der Ordner dient nur deiner Übersicht. Besucher merken davon nichts.'),
+        ('Wie hole ich eine Webseite wieder aus dem Ordner?', 'Öffne den Ordner, hake die Webseite an und klicke auf <b>Verschieben</b>. Als Ziel wählst du „Root (kein Ordner)“.'),
+        ('Mein Kollege sieht den Ordner nicht.', 'Dann fehlt seiner Rolle das Recht dafür. Bearbeite den Ordner und hake die Rolle an.'),
+    ],
+    weiter=[('webseite-bearbeiten/', 'Passt dazu', 'Seiten, Einstellungen &amp; Veröffentlichen'), ('seitenvorlage/', 'Zeit sparen', 'Seite als Vorlage speichern')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)

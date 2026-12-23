@@ -150,7 +150,7 @@ ARTIKEL.append(dict(K,
         ('Gilt eine Vorlage für alle Kanäle?', 'Nein, sie gehört zu dem Kanal, den du beim Speichern auswählst. Für SMS oder WhatsApp legst du eigene an.'),
         ('Was sind die Vorlagen unter „System“?', 'Das sind fertige Texte für automatische E-Mails, zum Beispiel zum Zurücksetzen des Passworts. Für Newsletter brauchst du sie nicht.'),
     ],
-    weiter=[('newsletter-versenden/', 'Danach', 'Einen Newsletter versenden'), ('nachricht-planen/', 'Passt dazu', 'Eine einzelne Nachricht planen')],
+    weiter=[('newsletter-versenden/', 'Danach', 'Einen Newsletter versenden'), ('email-design-mit-ki/', 'Passt dazu', 'E-Mail-Vorlage mit KI gestalten')],
 ))
 
 ARTIKEL.append(dict(K,

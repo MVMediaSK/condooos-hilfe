@@ -212,7 +212,7 @@ ARTIKEL.append(dict(K,
     ],
     faq=[
         ('Welche Fotos darf ich verwenden?', 'Eigene Fotos oder Bilder, für die du eine Lizenz hast. Bilder aus der Google-Suche sind tabu.'),
-        ('Ich habe kein passendes Foto.', 'In der Mediathek gibt es den Knopf <b>Create with AI</b>. Damit lässt du dir ein Bild von der KI erstellen.'),
+        ('Ich habe kein passendes Foto.', 'In der Mediathek gibt es den Knopf <b>Create with AI</b>. Schritt für Schritt steht das unter <a href="../bilder-mit-ki/">Bilder mit KI erstellen</a>.'),
         ('Wo finde ich alle meine Bilder?', f'Klicke im Hauptmenü auf {ui("Medien")}. Dort kannst du auch Ordner anlegen.'),
     ],
     weiter=[('website-handy/', 'Nächster Schritt', 'Website auf dem Handy prüfen'), ('seite-google/', 'Passt dazu', 'Seite für Google einrichten')],

@@ -49,7 +49,7 @@ UNTER = {
         'Zahlungsanbieter': 'zahlungsanbieter-verbinden',
     },
     'marketing': {
-        'Broadcasts': 'newsletter-versenden broadcast-versenden broadcast-empfaenger nachrichten-vorlagen nachricht-planen',
+        'Broadcasts': 'newsletter-versenden newsletter-mit-ki email-design-mit-ki broadcast-versenden broadcast-empfaenger nachrichten-vorlagen nachricht-planen',
         'Kampagnen': 'kampagnen',
         'Social-Planer': 'social-planer',
         'Affiliates': 'affiliate-programm affiliate-links affiliate-auszahlungen',
@@ -57,11 +57,12 @@ UNTER = {
         'Tracking-Links': 'tracking-links',
         'Aufnahmen': 'bildschirm-aufnehmen',
         'QR-Codes': 'qr-code-erstellen',
+        'Medien': 'bilder-mit-ki',
     },
     'webseiten': {
         'Webseiten': 'webseite-erstellen webseite-bearbeiten website-mit-ki schriften-farben website-handy popup-erstellen '
                      'cookie-hinweis formular-einbauen bilder-austauschen menue-unterseiten globaler-header globale-fusszeile seite-google seitenvorlage '
-                     'fassung-zurueckholen blog-starten',
+                     'fassung-zurueckholen blog-starten webseiten-ordnen',
         'Funnels': 'funnel-erstellen funnel-mit-ki funnel-seiten-bearbeiten funnel-seite-mit-ki funnel-bestellseite '
                    'split-test funnel-bedingung funnel-simulator funnel-veroeffentlichen',
         'Webinare': 'webinar-erstellen webinar-anmeldeseite webinar-angebot webinar-automatisch',
