@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bedingung im Funnel: Besucher gezielt auf Seiten leiten – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Bedingungen im condooOS-Funnel einfach erklärt: Regeln anlegen, Besucher nach Herkunft, Gerät oder Tag auf die passende Seite schicken.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#webseiten">Sites</a> › <a href="../#webseiten/funnels">Funnels</a> › Bedingung im Funnel</div>
+  <h1>Besucher <span>gezielt leiten</span> mit Bedingungen</h1>
+  <p class="lead">Wer von Instagram kommt, soll eine andere Seite sehen als jemand aus deinem Newsletter? Dafür gibt es die Bedingung. Sie ist wie ein Wegweiser: Sie prüft etwas und schickt den Besucher auf den passenden Weg.</p>
+  <div class="meta"><span class="pill">⏱ ca. 8 Minuten</span><span class="pill">Bereich: Webseiten › Funnels</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="funnel-bedingung.mp4" controls preload="metadata" poster="bilder/01-neu.jpg"></video>
+  </div>
+
+  <h2>So denkt eine Bedingung</h2>
+  <p>Sie funktioniert wie ein Satz mit „Wenn“ und „sonst“:</p>
+  <p><b>Wenn</b> der Besucher von Instagram kommt, <b>dann</b> zeig ihm die Instagram-Seite. <b>Sonst</b> zeig ihm die normale Seite.</p>
+  <p>Genau das bauen wir jetzt.</p>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Bedingung hinzufügen</h3>
+    <p>Klicke links auf <span class="ui">Webseiten</span> und oben auf <span class="ui">Funnels</span>. Öffne beim Funnel den Ablauf mit dem <b>Verzweigungs-Symbol</b>. Klicke links auf <span class="ui">Bedingung</span>. Rechts öffnen sich die Einstellungen mit einem ersten Zweig.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-neu.jpg" alt="Komponente Bedingung und ihre Einstellungen" loading="lazy">
+    <span class="mark" style="left:1.2%;top:47.6%;width:19.3%;height:8.1%"></span>
+    <span class="mark" style="left:72.3%;top:42.9%;width:25.0%;height:41.4%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Namen geben</h3>
+    <p>Benenne oben die Bedingung, am besten als Frage: „Woher kommt der Besucher?“ Darunter bekommt der <b>Zweig</b> einen Namen. Ein Zweig ist ein möglicher Weg, hier „Von Instagram“.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-zweig.jpg" alt="Zweig mit dem Namen Von Instagram" loading="lazy">
+    <span class="mark" style="left:73.6%;top:48.3%;width:14.6%;height:4.4%"></span>
+    <span class="mark" style="left:72.5%;top:11.0%;width:19.5%;height:3.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Regel festlegen</h3>
+    <p>Eine Regel hat vier Teile: <b>Was</b> wird geprüft (URL-Parameter), <b>welcher</b> genau (utm_source), <b>wie</b> wird verglichen (eq heißt „ist gleich“) und <b>womit</b> (instagram). Zusammen heißt das: Steht im Link utm_source=instagram, passt die Regel.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-regel.jpg" alt="Regel mit URL-Parameter utm_source gleich instagram" loading="lazy">
+    <span class="mark" style="left:74.6%;top:57.9%;width:18.8%;height:5.6%"></span>
+    <span class="mark" style="left:74.6%;top:64.6%;width:9.8%;height:3.9%"></span>
+    <span class="mark" style="left:85.1%;top:64.6%;width:9.8%;height:5.6%"></span>
+    <span class="mark" style="left:74.6%;top:71.2%;width:9.8%;height:3.9%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Weitere Zweige</h3>
+    <p>Mit <span class="ui">Zweig hinzufügen</span> ergänzt du mehr Wege, zum Beispiel für Facebook. condooOS geht sie von oben nach unten durch. Der <b>erste</b> Zweig, der passt, gewinnt. Passt keiner, geht es über <b>Andernfalls</b> weiter. Klicke auf <span class="ui">Speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-weitere.jpg" alt="Zweig hinzufügen und Erklärung zur Reihenfolge" loading="lazy">
+    <span class="mark" style="left:72.3%;top:63.9%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:71.7%;width:25.0%;height:15.0%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.3%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Mit den Seiten verbinden</h3>
+    <p>Die Bedingung hat jetzt rechts mehrere Punkte: einen für jeden Zweig und unten <b>Otherwise</b>, das heißt „Andernfalls“. Ziehe von jedem Punkt eine Linie zur passenden Seite. Lass keinen Punkt frei.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/05-ausgaenge.jpg" alt="Bedingung mit zwei Ausgängen" loading="lazy">
+    <span class="mark" style="left:69.4%;top:53.6%;width:5.5%;height:6.9%"></span>
+    <span class="mark" style="left:62.9%;top:51.2%;width:7.0%;height:9.0%"></span>
+  </figure>
+  <h2>So sieht dein Link für Instagram aus</h2>
+  <p>Damit die Regel greift, hängst du an deinen Link ein Fragezeichen und die Angabe an. Diesen Link setzt du dann in dein Instagram-Profil:</p>
+  <pre style="background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px 20px;overflow-x:auto;font-size:14px;line-height:1.6;margin:18px 0">https://deine-adresse.de/angebot?utm_source=instagram</pre>
+  <h2>Was du alles prüfen kannst</h2>
+  <ul>
+    <li><b>URL-Parameter:</b> eine Angabe im Link, wie in unserem Beispiel</li>
+    <li><b>Referrer:</b> die Seite, von der jemand kommt</li>
+    <li><b>Seitenpfad:</b> die Seite, die gerade aufgerufen wird</li>
+    <li><b>Gerät:</b> Handy oder Computer</li>
+    <li><b>Sprache:</b> die Sprache im Browser</li>
+    <li><b>Besucher:</b> neu oder schon einmal da gewesen</li>
+    <li><b>Kontakt-Tag:</b> trägt der Kontakt ein bestimmtes Tag?</li>
+    <li><b>Kontaktfeld:</b> was steht in einem Feld, zum Beispiel beim Ort?</li>
+    <li><b>Besitzt Produkt:</b> hat jemand schon gekauft?</li>
+    <li><b>Zufällig %:</b> ein fester Anteil der Besucher</li>
+  </ul>
+  <h2>Die Vergleiche auf Deutsch</h2>
+  <ul>
+    <li><b>eq</b> ist gleich, <b>neq</b> ist nicht gleich</li>
+    <li><b>contains</b> enthält, <b>not_contains</b> enthält nicht</li>
+    <li><b>starts_with</b> beginnt mit, <b>ends_with</b> endet mit</li>
+    <li><b>exists</b> ist vorhanden, <b>not_exists</b> ist nicht vorhanden</li>
+    <li><b>in</b> ist einer von mehreren Werten, <b>not_in</b> ist keiner davon</li>
+  </ul>
+  <h2>Mehrere Regeln in einem Zweig</h2>
+  <p>Bei <b>Übereinstimmung</b> wählst du, wie streng es sein soll. <b>Alle Regeln</b> bedeutet: Alles muss stimmen, zum Beispiel „von Instagram“ <b>und</b> „am Handy“. <b>Beliebige Regel</b> bedeutet: Eine davon reicht.</p>
+  <div class="tipp hinweis"><b>Wichtig:</b> Regeln zu Kontakten, also Tag, Kontaktfeld oder Produkt, greifen erst, <b>nachdem</b> jemand das Formular des Schritts abgeschickt hat. Vorher weiß condooOS nicht, wer da ist. Setze solche Bedingungen deshalb hinter die Seite mit dem Formular.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Alle landen auf „Andernfalls“. Warum?</dt>
+    <dd>Meist ist ein kleiner Schreibfehler schuld. „Instagram“ im Link und „instagram“ in der Regel sind nicht dasselbe. Nimm am besten überall Kleinbuchstaben.</dd>
+    <dt>Was passiert mit einem Zweig ohne Regel?</dt>
+    <dd>Er trifft nie zu. Lösche ihn oder gib ihm eine Regel.</dd>
+    <dt>Bedingung oder Split-Test?</dt>
+    <dd>Die Bedingung leitet gezielt. Der <a href="../split-test/">Split-Test</a> verteilt zufällig, damit du zwei Seiten vergleichen kannst.</dd>
+    <dt>Brauche ich das am Anfang?</dt>
+    <dd>Nein. Ein einfacher Funnel mit Angebot, Bestellung und Danke-Seite reicht zum Start. Bedingungen lohnen sich, wenn Besucher aus verschiedenen Quellen kommen.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../split-test/"><small>Passt dazu</small><b>Split-Test einrichten</b></a>
+    <a class="weiter-k" href="../tracking-links/"><small>Auch interessant</small><b>Tracking-Links nutzen</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+  <small class="recht">Irrtümer und Änderungen vorbehalten. Maßgeblich sind die tagesaktuellen Preise auf <a href="https://condoo.io/gebuehren/">condoo.io/gebuehren</a>.</small>
+</div></footer>
+</body>
+</html>

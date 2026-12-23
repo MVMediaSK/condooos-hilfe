@@ -83,7 +83,7 @@ ARTIKEL.append(dict(K,
     inhalt=[
         ('schritt', 1, 'Neuen Funnel starten', 'Klicke links auf <span class="ui">Webseiten</span> und oben auf den Reiter <span class="ui">Funnels</span>. Dann rechts oben auf <span class="ui">Neuer Funnel</span>. In der Liste öffnet das <b>Verzweigungs-Symbol</b> später den Ablauf, der <b>Stift</b> den Funnel selbst.'),
         ('bild', '01-funnels.jpg', 'Funnel-Liste mit dem Knopf Neuer Funnel', [[89.7, 8.8, 8.4, 4.8], [90.6, 33.4, 6.8, 4.6]]),
-        ('schritt', 2, 'Startpunkt setzen', 'Du landest auf einer leeren Arbeitsfläche. Klicke auf <span class="ui">Add a start step</span>, um den Einstiegspunkt anzulegen. Links findest du die vier Bausteine: <b>Funnel-Start</b>, <b>Funnel-Seite</b>, <b>Split-Test</b> und <b>Bedingung</b>. Alternativ lässt du dir den Funnel mit <span class="ui">Mit KI erstellen</span> vorschlagen.'),
+        ('schritt', 2, 'Startpunkt setzen', 'Du landest auf einer leeren Arbeitsfläche. Klicke auf <span class="ui">Add a start step</span>, um den Einstiegspunkt anzulegen. Links findest du die vier Bausteine: <b>Funnel-Start</b>, <b>Funnel-Seite</b>, <b>Split-Test</b> und <b>Bedingung</b>. Alternativ lässt du dir den Funnel <a href="../funnel-mit-ki/">mit KI erstellen</a>.'),
         ('bild', '02-leer.jpg', 'Leerer Funnel mit Startknöpfen und Bausteinen links', [[35.9, 56.4, 28.2, 11.0], [0.9, 13.2, 15.7, 31.6]]),
         ('bild', '03-start.jpg', 'Funnel-Start auf der Arbeitsfläche, rechts die Planwerte', [[47.5, 38.6, 22.5, 28.8]]),
         ('schritt', 3, 'Seiten hinzufügen', 'Klicke links auf <span class="ui">Funnel-Seite</span>. Rechts öffnen sich die Einstellungen der Seite: Gib oben einen <b>Namen</b> ein (z.&nbsp;B. „Landingpage Gratis-Beratung“), unter <b>Seitenpfad</b> den Teil der Adresse (z.&nbsp;B. <code>gratis-beratung</code>) und wähle unter <b>Formular</b> das Formular, das auf dieser Seite ausgefüllt wird. Klicke auf <span class="ui">Speichern</span>. Lege genauso eine <b>Danke-Seite</b> an.'),
@@ -98,11 +98,11 @@ ARTIKEL.append(dict(K,
         ('tipp', 'DNS-Änderungen brauchen etwas Zeit – meist nur Minuten, im Einzelfall bis zu 48 Stunden. Einfach später noch einmal prüfen.'),
     ],
     faq=[
-        ('Was bedeuten „Live“ und „Plan“ oben?', 'Im <b>Live</b>-Modus siehst du echte Besucher, Umwandlungen und Umsatz. Im <b>Plan</b>-Modus trägst du geschätzte Werte ein (z.&nbsp;B. Besucher und Umwandlungsrate) und condooOS rechnet dir aus, was der Funnel bringen könnte.'),
-        ('Was ist ein Split-Test?', 'Damit teilst du Besucher auf zwei Seiten-Varianten auf und siehst, welche besser funktioniert.'),
+        ('Was bedeuten „Live“ und „Plan“ oben?', 'Im <b>Live</b>-Modus siehst du echte Besucher, Umwandlungen und Umsatz. Im <b>Plan</b>-Modus trägst du geschätzte Werte ein (z.&nbsp;B. Besucher und Umwandlungsrate) und condooOS rechnet dir aus, was der Funnel bringen könnte. Ausführlich erklärt im <a href="../funnel-simulator/">Funnel-Simulator</a>.'),
+        ('Was ist ein Split-Test?', 'Damit teilst du Besucher auf zwei Seiten-Varianten auf und siehst, welche besser funktioniert. So geht es: <a href="../split-test/">Split-Test einrichten</a>.'),
         ('Wann ist der Funnel online?', 'Erst nach Klick auf <span class="ui">Veröffentlichen</span> oben rechts. Bis dahin steht er als <b>Entwurf</b> in der Liste.'),
     ],
-    weiter=[('webseite-erstellen/', 'Grundlagen', 'Deine erste Website bauen')],
+    weiter=[('funnel-seiten-bearbeiten/', 'Nächster Schritt', 'Funnel-Seiten bearbeiten'), ('funnel-mit-ki/', 'Dasselbe mit KI', 'Funnel mit KI erstellen')],
 ))
 
 if __name__ == '__main__':
