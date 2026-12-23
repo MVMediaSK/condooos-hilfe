@@ -432,9 +432,9 @@ window.HILFE_ARTIKEL = [
     text:'Sehen, wofür dein Guthaben verbraucht wird und was es kostet.',
     stichworte:'ausgaben kosten verbrauch preise nutzungstarife gebühren wallet guthaben sms e-mail ki 10 euro' },
 
-  { url:'eigene-mail-adresse/', titel:'Warum eine eigene Mail-Adresse?', kat:'start', reihe:7.5, dauer:'4 Min.', video:true,
+  { url:'eigene-mail-adresse/', titel:'Warum eine eigene Mail-Adresse?', kat:'start', reihe:7.5, dauer:'5 Min.', video:true,
     text:'Warum mail.deine-firma.de in deiner Adresse steht und was dir das bringt.',
-    stichworte:'warum mail subdomain sendedomain eigene adresse absender outlook thunderbird postfach mx mail1 spam ruf zustellbarkeit visitenkarte e-mail email' },
+    stichworte:'verlauf leads kanal wechseln überblick warum mail subdomain sendedomain eigene adresse absender outlook thunderbird postfach mx mail1 spam ruf zustellbarkeit visitenkarte e-mail email' },
 
   { url:'email-domain-verbinden/', titel:'E-Mails mit eigener Domain verschicken', kat:'start', reihe:8, dauer:'10 Min.', video:true,
     text:'Domain verbinden, DNS-Einträge setzen und Absender anlegen.',
