@@ -42,7 +42,7 @@ ARTIKEL.append(dict(kat_id='kalender', kat_name='Kalender',
         ('tipp', 'Damit Kunden selbst buchen können, veröffentlichst du den Kalender und teilst den Link oder baust ihn in deine Website ein. So geht es: <a href="../kalender-einbinden/">Kalender teilen &amp; einbinden</a>.'),
     ],
     faq=[
-        ('Kann ich für den Workshop Geld nehmen?', 'Ja. Das läuft über das Buchungsformular: Nimm dafür ein <a href="../checkout-formular/">Checkout-Formular</a> mit deinem Produkt. Dann wird beim Buchen gleich bezahlt.'),
+        ('Kann ich für den Workshop Geld nehmen?', 'Ja. Das läuft über das Buchungsformular: Nimm dafür ein <a href="../checkout-formular/">Checkout-Formular</a> mit deinem Produkt. Dann wird beim Buchen gleich bezahlt. Schritt für Schritt: <a href="../termin-bezahlen/">Termine gegen Bezahlung anbieten</a>.'),
         ('Wie erinnere ich alle Teilnehmer?', 'Genau wie bei anderen Terminen, jeder bekommt seine eigene Nachricht: <a href="../termin-erinnerungen/">Termin-Erinnerungen einrichten</a>.'),
         ('Wie ändere ich später die Anzahl der Plätze?', f'Öffne den Kalender, geh auf {ui("Buchungsarten")} und klicke bei der Terminart auf den Stift. Dort änderst du Plätze, Dauer und Zeiten.'),
         ('Der Workshop findet nur einmal statt. Was dann?', f'Dann nimm als Buchungsart <b>Termin</b>. Dort legst du ein festes Datum fest statt eines Wochentags.'),

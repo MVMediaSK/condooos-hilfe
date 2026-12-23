@@ -33,7 +33,7 @@ UNTER = {
         'Schnellaktionen': 'schnellaktionen-pipeline',
     },
     'kalender': {
-        'Kalender': 'buchungskalender-erstellen gruppentermine kalender-einbinden kalender-gestalten buchungsregeln termin-erinnerungen',
+        'Kalender': 'buchungskalender-erstellen gruppentermine termin-bezahlen termin-freigeben kalender-einbinden kalender-gestalten buchungsregeln termin-erinnerungen',
         'Buchungen': 'termin-eintragen buchungen-verwalten',
         'Besprechungsräume': 'besprechungsraeume',
     },
