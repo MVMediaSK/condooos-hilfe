@@ -73,7 +73,7 @@ UNTER = {
         'Portal': 'kundenportal',
     },
     'formulare': {
-        'Formulare': 'formular-erstellen formular-mit-ki formular-gestalten checkout-formular kundenumfrage formular-eintraege formulare-verwalten',
+        'Formulare': 'formular-erstellen formular-mit-ki formular-gestalten newsletter-anmeldung checkout-formular kundenumfrage formular-eintraege formulare-verwalten',
         'Gespeicherte Formularfelder': 'formularfelder-speichern',
         'Signaturen': 'dokumente-unterschreiben',
     },
