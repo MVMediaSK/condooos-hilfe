@@ -102,8 +102,12 @@ UNTER = {
     },
     'konto': {
         'Überblick': 'einstellungen-ueberblick',
+        'Benutzer & Zugriff': 'rollen-rechte',
         'Domains': 'domain-verbinden',
         'Integrationen': 'integrationen umzug-highlevel',
+        'Entwickler & KI': 'api-schluessel ki-programme-verbinden',
+        'Daten & Inhalte': 'kontofelder schnellaktionen-kontakt blueprints',
+        'Sicherheit': 'zwei-faktor-pflicht audit-protokolle',
         'Wallet & Abrechnung': 'kosten-erklaert abo-rechnungen karte-hinterlegen wallet-aufladen automatisch-aufladen ausgaben-ansehen',
     },
 }

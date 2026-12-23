@@ -21,12 +21,12 @@ ARTIKEL.append(dict(K,
         ('bild', '01-einstellungen.jpg', 'Menüpunkt Einstellungen unten im Menü', [[0.9, 83.4, 13.4, 4.2]]),
         ('schritt', 2, 'Die Gruppen oben', 'Oben siehst du eine Leiste mit Gruppen. Fährst du mit der Maus über eine Gruppe, klappt ein Menü mit den einzelnen Seiten auf. Ein Klick auf die Gruppe selbst öffnet ihre erste Seite.'),
         ('bild', '02-menue.jpg', 'Aufgeklapptes Menü der Gruppe Daten und Inhalte', [[43.0, 7.2, 16.2, 32.4], [21.6, 1.6, 59.4, 4.0]]),
-        ('schritt', 3, 'Was steckt wo?', '<b>Benutzer &amp; Zugriff:</b> Team, Abteilungen, Rollen.<br>'
-            '<b>Entwickler:</b> Integrationen (z.&nbsp;B. Gmail, Google-Bewertungen, Facebook) und API-Schlüssel.<br>'
+        ('schritt', 3, 'Was steckt wo?', '<b>Benutzer &amp; Zugriff:</b> <a href="../team-einladen/">Team</a>, Abteilungen, <a href="../rollen-rechte/">Rollen</a>.<br>'
+            '<b>Entwickler:</b> <a href="../integrationen/">Integrationen</a> (z.&nbsp;B. Gmail, Google-Bewertungen, Facebook), <a href="../api-schluessel/">API-Schlüssel</a> und <a href="../ki-programme-verbinden/">KI-Programme</a>.<br>'
             '<b>Mein Konto:</b> Firmendaten, Währung, Zeitzone, Sprache – und Domains.<br>'
-            '<b>Daten &amp; Inhalte:</b> Kontofelder, Kontakt-Einstellungen, Contact Matching (Dubletten), Schnellaktionen, Schnellstart-Vorlagen, Blueprints.<br>'
+            '<b>Daten &amp; Inhalte:</b> <a href="../kontofelder/">Kontofelder</a>, Kontakt-Einstellungen, Contact Matching (<a href="../doppelte-kontakte/">Dubletten</a>), <a href="../schnellaktionen-kontakt/">Schnellaktionen</a>, Schnellstart-Vorlagen, <a href="../blueprints/">Blueprints</a>.<br>'
             '<b>Telefonsystem:</b> eigene Nummern, Nummer kaufen, Anrufverlauf.<br>'
-            '<b>Abrechnung &amp; Sicherheit:</b> Abrechnung, Wallet (<a href="../karte-hinterlegen/">Karte hinterlegen</a>, <a href="../wallet-aufladen/">aufladen</a>, <a href="../ausgaben-ansehen/">Ausgaben ansehen</a>), Sicherheit, Audit-Protokolle.<br>'
+            '<b>Abrechnung &amp; Sicherheit:</b> Abrechnung, Wallet (<a href="../karte-hinterlegen/">Karte hinterlegen</a>, <a href="../wallet-aufladen/">aufladen</a>, <a href="../ausgaben-ansehen/">Ausgaben ansehen</a>), <a href="../zwei-faktor-pflicht/">Sicherheit</a>, <a href="../audit-protokolle/">Audit-Protokolle</a>.<br>'
             '<b>Updates:</b> Neuigkeiten aus der Entwicklung und Wunschliste.'),
         ('tipp', 'Viele Änderungen speicherst du auf der jeweiligen Seite mit einem Knopf oben rechts (z.&nbsp;B. <span class="ui">Alle Änderungen speichern</span>). Verlässt du die Seite vorher, gehen sie verloren.'),
     ],

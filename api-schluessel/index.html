@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API-Schlüssel sicher erstellen – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Ein anderes Programm soll auf condooOS zugreifen? So erstellst du einen API-Schlüssel mit wenigen Rechten und hältst deine Daten geschützt.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#konto">Einstellungen</a> › <a href="../#konto/entwickler-ki">Entwickler &amp; KI</a> › API-Schlüssel</div>
+  <h1><span>API-Schlüssel</span> sicher erstellen</h1>
+  <p class="lead">Dein Entwickler oder ein anderes Programm fragt nach einem „API-Schlüssel“? Das ist ein langes Passwort, mit dem sich ein Programm bei condooOS anmeldet. Hier erstellst du es so, dass es nur darf, was nötig ist.</p>
+  <div class="meta"><span class="pill">⏱ ca. 4 Minuten</span><span class="pill">Bereich: Einstellungen</span><span class="pill">Für Admins</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="api-schluessel.mp4" controls preload="metadata" poster="bilder/01-seite.jpg"></video>
+  </div>
+
+  <p><b>Brauchst du das überhaupt?</b> Meistens nicht. Für viele Dienste gibt es fertige <a href="../integrationen/">Integrationen</a>, und Daten von außen empfängst du oft einfacher per Webhook. Einen API-Schlüssel erstellst du nur, wenn ein Programm oder ein Entwickler ausdrücklich danach fragt.</p>
+  <div class="step"><div class="num">1</div><div>
+    <h3>API-Schlüssel öffnen</h3>
+    <p>Gehe zu <span class="ui">Einstellungen</span> › <span class="ui">Entwickler</span> › <span class="ui">API-Schlüssel</span> und klicke auf <span class="ui">Neuen Schlüssel erstellen</span>. Daneben findest du die <span class="ui">API-Dokumentation</span>. Den Link dorthin kannst du deinem Entwickler geben.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-seite.jpg" alt="Seite API-Schlüssel mit dem Knopf Neuen Schlüssel erstellen" loading="lazy">
+    <span class="mark" style="left:80.5%;top:11.9%;width:16.2%;height:5.6%"></span>
+    <span class="mark" style="left:66.6%;top:11.9%;width:13.3%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Name und Rolle wählen</h3>
+    <p>Nenne den Schlüssel nach seinem Zweck, zum Beispiel „Verbindung zu unserer Website“. Dann kommt das Wichtigste: die <b>Rolle</b>. Der Schlüssel darf alles, was diese Rolle darf. Nimm deshalb nie die Admin-Rolle, sondern eine mit wenigen Rechten.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-rolle.jpg" alt="Name des Schlüssels und Auswahl der Rolle" loading="lazy">
+    <span class="mark" style="left:35.6%;top:59.6%;width:28.7%;height:4.4%"></span>
+    <span class="mark" style="left:35.3%;top:36.8%;width:29.3%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Schlüssel erzeugen und sicher ablegen</h3>
+    <p>Kennt dein Entwickler die feste IP-Adresse seines Servers, trägst du sie bei <b>Zugelassene IP-Adressen</b> ein. Dann funktioniert der Schlüssel nur von dort. Klicke auf <span class="ui">Schlüssel generieren</span>. Kopiere den Schlüssel sofort in deinen Passwort-Manager, denn du kannst nicht damit rechnen, ihn später noch einmal zu sehen.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-erzeugen.jpg" alt="Ausgefülltes Fenster mit dem Knopf Schlüssel generieren" loading="lazy">
+    <span class="mark" style="left:52.7%;top:77.1%;width:12.0%;height:5.6%"></span>
+    <span class="mark" style="left:35.3%;top:61.8%;width:29.3%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Überblick behalten</h3>
+    <p>In der Liste siehst du alle Schlüssel. Unter <b>Last Used</b>, also „zuletzt benutzt“, steht, ob einer noch gebraucht wird. Schlüssel, die niemand mehr nutzt, löschst du: Schiebe die Tabelle nach rechts und klicke auf den Papierkorb.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-liste.jpg" alt="Liste der Schlüssel mit der Spalte Last Used" loading="lazy">
+    <span class="mark" style="left:81.2%;top:30.4%;width:5.5%;height:10.6%"></span>
+    <span class="mark" style="left:22.5%;top:35.3%;width:74.1%;height:7.8%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> <b>Ein API-Schlüssel ist ein Passwort zu deinen Kundendaten.</b> Schicke ihn nicht per E-Mail oder Chat, stelle ihn nicht auf eine Webseite und zeige ihn nicht in einem Video. Ist er doch einmal nach außen gelangt, lösche ihn sofort und erstelle einen neuen.</div>
+  <div class="tipp"><b>Tipp:</b> Erstelle für jedes Programm einen eigenen Schlüssel. Musst du einen löschen, laufen die anderen Verbindungen weiter.</div>
+  <h2>Das kannst du deinem Entwickler schicken</h2>
+  <p>Diese drei Fragen klären fast alles:</p>
+  <ol>
+    <li>Welche Daten willst du lesen, und welche musst du ändern?</li>
+    <li>Von welcher festen IP-Adresse greift dein Programm zu?</li>
+    <li>Wo speicherst du den Schlüssel, und wer kann ihn dort sehen?</li>
+  </ol>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Wie lege ich eine Rolle mit wenigen Rechten an?</dt>
+    <dd>Das zeigt dir Schritt für Schritt <a href="../rollen-rechte/">Rollen und Rechte</a>. Lege am besten eine eigene Rolle nur für diese Verbindung an.</dd>
+    <dt>Was passiert, wenn ich einen Schlüssel lösche?</dt>
+    <dd>Das Programm, das ihn benutzt, kommt nicht mehr an deine Daten. Kläre vorher, ob ihn noch jemand braucht.</dd>
+    <dt>Kann ich einem Schlüssel später eine andere Rolle geben?</dt>
+    <dd>Am einfachsten erstellst du einen neuen Schlüssel mit der richtigen Rolle, trägst ihn im Programm ein und löschst dann den alten.</dd>
+    <dt>Was ist der Unterschied zum Webhook?</dt>
+    <dd>Beim <a href="../webhook-empfangen/">Webhook</a> schickt ein anderes Programm Daten an condooOS. Mit einem API-Schlüssel kann ein Programm selbst in condooOS nachsehen und Dinge ändern. Das ist mächtiger, aber auch heikler.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../ki-programme-verbinden/"><small>Weiter</small><b>KI-Programme verbinden</b></a>
+    <a class="weiter-k" href="../rollen-rechte/"><small>Passt dazu</small><b>Rollen und Rechte</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+  <small class="recht">Irrtümer und Änderungen vorbehalten. Maßgeblich sind die tagesaktuellen Preise auf <a href="https://condoo.io/gebuehren/">condoo.io/gebuehren</a>.</small>
+</div></footer>
+</body>
+</html>

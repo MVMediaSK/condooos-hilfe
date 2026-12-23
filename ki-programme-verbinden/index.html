@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI-Programme per MCP mit condooOS verbinden – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Claude oder ein anderes KI-Programm direkt mit condooOS arbeiten lassen: So verbindest du es über MCP, mit wenigen Rechten und jederzeit abschaltbar.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#konto">Einstellungen</a> › <a href="../#konto/entwickler-ki">Entwickler &amp; KI</a> › KI-Programme verbinden</div>
+  <h1><span>KI-Programme</span> mit condooOS verbinden</h1>
+  <p class="lead">„Welche Termine habe ich morgen?“ oder „Such mir alle Kontakte mit dem Tag Interessiert“: Ein KI-Programm kann solche Fragen beantworten, wenn du es mit condooOS verbindest. Du bestimmst vorher, was es sehen und ändern darf.</p>
+  <div class="meta"><span class="pill">⏱ ca. 6 Minuten</span><span class="pill">Bereich: Einstellungen</span><span class="pill">Für Admins</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="ki-programme-verbinden.mp4" controls preload="metadata" poster="bilder/01-zugriff.jpg"></video>
+  </div>
+
+  <p><b>Was ist MCP?</b> Das ist eine Art Steckdose für KI-Programme. Viele Programme haben den passenden Stecker, zum Beispiel Claude. Steckst du ihn ein, kann die KI mit deinem condooOS-Konto arbeiten.</p>
+  <p><b>Nicht verwechseln:</b> Die <a href="../ki-agent-erstellen/">KI-Agenten</a> in condooOS sprechen mit deinen Kunden. Hier geht es um ein KI-Programm, mit dem <b>du</b> arbeitest.</p>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Zugriff prüfen</h3>
+    <p>Gehe zu <span class="ui">Einstellungen</span> › <span class="ui">Entwickler</span> › <span class="ui">API-Schlüssel</span>. Rechts im Kasten <b>KI-Client-Zugriff</b> muss der Schalter an sein. „KI-Client“ ist nur ein anderes Wort für KI-Programm.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-zugriff.jpg" alt="Kasten KI-Client-Zugriff mit eingeschaltetem Schalter" loading="lazy">
+    <span class="mark" style="left:93.8%;top:77.6%;width:3.1%;height:3.6%"></span>
+    <span class="mark" style="left:60.3%;top:60.6%;width:36.4%;height:27.6%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Eine Rolle für die KI anlegen</h3>
+    <p>Die KI darf nur, was ihre Rolle erlaubt. Lege deshalb unter <b>Rollen</b> eine eigene Rolle an, zum Beispiel „KI-Assistent“. Gib ihr am Anfang nur das Recht <b>Lesen</b>. So kann sie nachsehen, aber nichts verändern.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-rolle.jpg" alt="Liste der Rollen mit dem Knopf Neue Rolle" loading="lazy">
+    <span class="mark" style="left:88.3%;top:12.2%;width:9.3%;height:5.6%"></span>
+    <span class="mark" style="left:22.5%;top:48.9%;width:75.0%;height:7.4%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Schlüssel für die KI erstellen</h3>
+    <p>Zurück bei den API-Schlüsseln klickst du auf <span class="ui">Neuen Schlüssel erstellen</span>. Wähle die Rolle, die du gerade angelegt hast, und klicke auf <span class="ui">Schlüssel generieren</span>. Kopiere ihn sofort in deinen Passwort-Manager. Kann sich dein KI-Programm selbst bei condooOS anmelden, „OAuth“ genannt, brauchst du keinen Schlüssel.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-schluessel.jpg" alt="Fenster Schlüssel erstellen mit der Auswahl der Rolle" loading="lazy">
+    <span class="mark" style="left:52.7%;top:77.1%;width:12.0%;height:5.6%"></span>
+    <span class="mark" style="left:35.3%;top:47.8%;width:29.3%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Adresse ins KI-Programm eintragen</h3>
+    <p>Scrolle nach unten zu <b>KI-Client verbinden</b>. Kopiere die Adresse bei <b>Endpunkt</b>. In deinem KI-Programm suchst du nach „Konnektoren“ oder „MCP-Server“, fügst einen neuen hinzu und setzt die Adresse ein. Verlangt es eine ganze Konfiguration, nimmst du den Text darunter und ersetzt <code>&lt;your API key&gt;</code> durch deinen Schlüssel.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-adresse.jpg" alt="Endpunkt und Konfiguration zum Kopieren" loading="lazy">
+    <span class="mark" style="left:55.7%;top:51.5%;width:3.1%;height:5.6%"></span>
+    <span class="mark" style="left:22.5%;top:51.5%;width:32.7%;height:5.6%"></span>
+    <span class="mark" style="left:22.5%;top:91.1%;width:7.7%;height:4.4%"></span>
+  </figure>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Verbindung kontrollieren und trennen</h3>
+    <p>Programme, die sich selbst angemeldet haben, stehen unter <b>Verbundene Apps</b>. Willst du alle KI-Programme auf einmal aussperren, schaltest du rechts den <b>KI-Client-Zugriff</b> aus.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/05-verbunden.jpg" alt="Kasten Verbundene Apps und der Schalter KI-Client-Zugriff" loading="lazy">
+    <span class="mark" style="left:93.8%;top:77.6%;width:3.1%;height:3.6%"></span>
+    <span class="mark" style="left:22.5%;top:60.6%;width:36.4%;height:27.6%"></span>
+  </figure>
+  <h2>Gute erste Fragen</h2>
+  <p>Fang mit Fragen an, bei denen nichts verändert wird:</p>
+  <ul>
+    <li>„Welche Termine stehen diese Woche im Kalender?“</li>
+    <li>„Welche Kontakte sind in den letzten sieben Tagen dazugekommen?“</li>
+    <li>„Fasse mir die offenen Verkaufschancen zusammen.“</li>
+  </ul>
+  <p>Vergleiche die ersten Antworten mit dem, was du in condooOS siehst. KI-Programme können sich irren.</p>
+  <div class="tipp hinweis"><b>Wichtig:</b> <b>Denk an den Datenschutz.</b> Was die KI liest, geht an den Anbieter des KI-Programms. Verbinde nur ein Programm, mit dem du einen Vertrag zur Auftragsverarbeitung hast, und lass dich im Zweifel beraten. Bei Gesundheitsdaten gelten besonders strenge Regeln.</div>
+  <div class="tipp"><b>Tipp:</b> Erlaube das Ändern erst, wenn du der Verbindung vertraust, und auch dann nur für einzelne Bereiche. Das Recht „Löschen“ braucht eine KI so gut wie nie.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Welche KI-Programme gehen?</dt>
+    <dd>Alle, die MCP mit einer Internetadresse unterstützen. Wie du dort einen eigenen Konnektor hinzufügst, steht in der Hilfe des jeweiligen Programms. Bei manchen brauchst du dafür einen bezahlten Tarif.</dd>
+    <dt>Die KI sagt, sie habe keinen Zugriff.</dt>
+    <dd>Prüfe drei Dinge: Ist der KI-Client-Zugriff eingeschaltet? Hat die Rolle das Recht „Lesen“ für diesen Bereich? Ist der Schlüssel vollständig kopiert, ohne Leerzeichen am Ende?</dd>
+    <dt>Wirkt sich das Ausschalten auf andere Verbindungen aus?</dt>
+    <dd>Nein. Der Schalter sperrt nur KI-Programme. Andere Programme mit einem API-Schlüssel laufen weiter.</dd>
+    <dt>Gibt es eine KI, für die ich nichts verbinden muss?</dt>
+    <dd>Ja, den <a href="../ki-assistent/">KI-Assistenten</a>, der schon in condooOS eingebaut ist.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../ki-assistent/"><small>Passt dazu</small><b>KI-Assistent</b></a>
+    <a class="weiter-k" href="../rollen-rechte/"><small>Auch hilfreich</small><b>Rollen und Rechte</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+  <small class="recht">Irrtümer und Änderungen vorbehalten. Maßgeblich sind die tagesaktuellen Preise auf <a href="https://condoo.io/gebuehren/">condoo.io/gebuehren</a>.</small>
+</div></footer>
+</body>
+</html>
