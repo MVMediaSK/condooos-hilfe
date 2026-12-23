@@ -1,0 +1,222 @@
+"""Kategorie „Zahlungen“, Teil 2: Rechnungsnummern, Design, Senden, Produktfelder, Produkte verwalten, Abos.
+Neu bauen: python3 werkzeug/zahlungen2.py"""
+import os, sys
+sys.path.insert(0, os.path.dirname(__file__))
+from vorlage import bauen
+from praxis import P
+
+WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+K = dict(kat_id='zahlungen', kat_name='Zahlungen')
+ui = lambda t: f'<span class="ui">{t}</span>'
+ARTIKEL = []
+
+ARTIKEL.append(dict(K,
+    ordner='rechnungsnummern', kurz='Rechnungsnummern einrichten',
+    seitentitel='Fortlaufende Rechnungsnummern in condooOS einrichten',
+    titel='<span>Rechnungsnummern</span> einrichten',
+    beschreibung='So vergibt condooOS deine Rechnungsnummern automatisch und fortlaufend: einschalten, Präfix, Jahr und Startnummer festlegen.',
+    lead='Rechnungen brauchen eine eindeutige Nummer. Richte die Nummerierung einmal ein, am besten vor deiner ersten Rechnung. Danach zählt condooOS von selbst weiter.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Zahlungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('schritt', 1, 'Nummerierung öffnen', f'Klicke links auf {ui("Zahlungen")} und oben auf {ui("Rechnungen")}. Rechts oben findest du das Symbol mit den zwei Reglern. Klicke darauf.'),
+        ('bild', '01-liste.jpg', 'Symbol für die Rechnungsnummerierung über der Rechnungsliste', P((910, 86, 40, 40), (697, 14, 109, 34))),
+        ('schritt', 2, 'Einschalten', 'Schalte rechts oben den Schalter ein. Erst dann kannst du die Felder darunter ausfüllen.'),
+        ('bild', '02-aus.jpg', 'Schalter der Rechnungsnummerierung, noch aus', P((1212, 28, 40, 27))),
+        ('schritt', 3, 'Aufbau der Nummer festlegen', f'Trage bei <b>Präfix</b> dein Kürzel ein, zum Beispiel <b>RE</b>. <b>Stellen</b> bestimmt, wie viele Ziffern die laufende Nummer hat, <b>Trennzeichen</b> steht zwischen den Teilen. Mit <b>Jahr einbeziehen</b> steht das Jahr in der Nummer. Darunter siehst du sofort, wie die nächste Nummer aussieht: <b>RE-2026-0001</b>. Klicke dann auf {ui("Nummerierung speichern")}.'),
+        ('bild', '03-aufbau.jpg', 'Aufbau der Rechnungsnummer mit Vorschau RE-2026-0001', P((764, 195, 148, 40), (764, 395, 304, 22), (1016, 648, 232, 40), (764, 281, 320, 40))),
+        ('schritt', 4, 'Bei neuen Rechnungen nichts eintragen', f'Klicke auf {ui("Neue Rechnung")}. Die nächste Nummer steht schon grau im Feld. Lass sowohl das Feld <b>Individuelle Rechnungsnummer</b> als auch das Feld ganz oben links frei. Dann vergibt condooOS die Nummer beim Speichern.'),
+        ('bild', '04-neue-rechnung.jpg', 'Neue Rechnung mit vorgeschlagener Nummer RE-2026-0001', P((122, 253, 533, 40), (97, 76, 200, 34), (122, 322, 216, 19))),
+        ('schritt', 5, 'Fertig', 'Nach dem Speichern steht die Rechnung mit ihrer Nummer in der Liste. Die nächste bekommt automatisch die 0002.'),
+        ('bild', '05-ergebnis.jpg', 'Rechnung RE-2026-0001 in der Liste', P((98, 310, 1150, 50))),
+        ('hinweis', 'Was du oben links von Hand einträgst, sieht dein Kunde als <b>Rechnungsnummer</b>. Schreibe dort also keine internen Notizen oder Namen hinein.'),
+        ('tipp', 'Hast du dieses Jahr schon Rechnungen mit einem anderen Programm geschrieben? Dann trage bei <b>Nächste Nummer</b> die Zahl ein, mit der es weitergehen soll. So entsteht keine doppelte Nummer.'),
+    ],
+    faq=[
+        ('Was passiert zum Jahreswechsel?', 'Laut condooOS wird der Zähler jedes Jahr zurückgesetzt. Mit eingeschaltetem Jahr bleibt trotzdem jede Nummer einmalig.'),
+        ('Ändern sich meine alten Rechnungen?', 'Nein. Die Nummerierung gilt nur für neue Rechnungen.'),
+        ('Gibt es das auch für Angebote?', 'Ja. Unter <b>Quotes</b> findest du das gleiche Symbol. Nimm dort ein eigenes Präfix, zum Beispiel <b>AN</b>.'),
+        ('Welche Regeln gelten für Rechnungsnummern?', 'Das klärst du am besten kurz mit deiner Steuerberatung. Wichtig ist vor allem, dass jede Nummer nur einmal vorkommt.'),
+    ],
+    weiter=[('rechnung-erstellen/', 'Danach', 'Eine Rechnung erstellen'), ('rechnungsdesign/', 'Passt dazu', 'Das Design deiner Rechnungen')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='rechnungsdesign', kurz='Rechnungsdesign auswählen',
+    seitentitel='Design für Rechnungen und Angebote in condooOS auswählen',
+    titel='Das <span>Design deiner Rechnungen</span> auswählen',
+    beschreibung='So wählst du in condooOS einen Stil für Rechnungen und Angebote, siehst ihn vorher an und legst ihn als Standard fest.',
+    lead='condooOS bringt mehrere fertige Stile mit, von klassisch bis modern. Du wählst einen aus, und alle neuen Rechnungen und Angebote sehen so aus.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Zahlungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('schritt', 1, 'Stile öffnen', f'Klicke links auf {ui("Zahlungen")} und oben auf {ui("Rechnungen")}. Klicke rechts oben auf das Symbol mit der Farbpalette.'),
+        ('bild', '01-liste.jpg', 'Symbol mit der Farbpalette über der Rechnungsliste', P((862, 86, 40, 40))),
+        ('schritt', 2, 'Stile vergleichen', 'Hier siehst du alle Stile als kleine Vorschau. Scrolle nach unten für weitere. Mit dem <b>Auge</b> öffnest du einen Stil in groß.'),
+        ('bild', '02-stile.jpg', 'Auswahl der Dokumentstile mit Auge-Symbol', P((1203, 183, 32, 32), (903, 174, 342, 292))),
+        ('schritt', 3, 'In groß ansehen', 'Die Vorschau zeigt das ganze Dokument mit Beispieldaten. Schließe sie danach wieder.'),
+        ('bild', '03-vorschau.jpg', 'Große Vorschau eines Dokumentstils', P((414, 113, 822, 600))),
+        ('schritt', 4, 'Als Standard speichern', f'Klicke auf den Stil, der dir gefällt. Er bekommt einen Haken. Dann klickst du auf {ui("Als Standard speichern")}.'),
+        ('bild', '04-speichern.jpg', 'Stil Professionell ausgewählt, Knopf Als Standard speichern', P((906, 648, 342, 40), (903, 174, 342, 292))),
+        ('schritt', 5, 'Für eine einzelne Rechnung ändern', f'Soll nur eine Rechnung anders aussehen, öffnest du sie und klickst oben auf {ui("Stil")}. Dein Standard bleibt dabei, wie er ist.'),
+        ('bild', '05-einzeln.jpg', 'Knopf Stil in einer Rechnung', P((795, 72, 167, 40))),
+        ('schritt', 6, 'So sieht es dein Kunde', 'Den Stil sieht dein Kunde auf seiner Rechnungsseite und im PDF. Logo, Adresse und USt-IdNr. kommen aus deinen Firmendaten.'),
+        ('bild', '06-ergebnis.jpg', 'Rechnung im Stil Professionell auf der Kundenseite', P((185, 88, 895, 258))),
+        ('tipp', 'Nimm einen hellen Stil, wenn du ein dunkles Logo hast. Auf den Stilen mit dunklem Kopf ist es sonst schlecht zu erkennen.'),
+    ],
+    faq=[
+        ('Ändern sich auch meine alten Rechnungen?', 'Nein. Bereits gespeicherte Rechnungen und Angebote behalten ihren Stil.'),
+        ('Gilt der Stil auch für Angebote?', 'Ja. Der Standard gilt für Rechnungen und Angebote.'),
+        ('Wie ändere ich Logo und Adresse?', 'Das steht unter <a href="../firmendaten-hinterlegen/">Firmendaten hinterlegen</a>.'),
+    ],
+    weiter=[('rechnungsnummern/', 'Passt dazu', 'Rechnungsnummern einrichten'), ('rechnung-senden/', 'Danach', 'Rechnung an den Kunden senden')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='rechnung-senden', kurz='Rechnung senden',
+    seitentitel='Rechnung an den Kunden senden und als bezahlt markieren – condooOS',
+    titel='Eine Rechnung <span>an den Kunden senden</span>',
+    beschreibung='So bekommt dein Kunde seine Rechnung aus condooOS: Link öffnen, per E-Mail schicken und den Status auf Bezahlt setzen.',
+    lead='Zu jeder Rechnung gehört eine eigene Seite im Internet. Du schickst deinem Kunden einfach den Link. Dort kann er die Rechnung ansehen, drucken und online bezahlen.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Zahlungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('schritt', 1, 'Kundenseite öffnen', f'Klicke links auf {ui("Zahlungen")} und oben auf {ui("Rechnungen")}. Klicke bei der Rechnung auf die drei Punkte und dann auf {ui("Öffentliche Rechnung anzeigen")}.'),
+        ('bild', '01-menue.jpg', 'Menü einer Rechnung mit Öffentliche Rechnung anzeigen', P((1005, 392, 232, 32), (1208, 319, 32, 32))),
+        ('schritt', 2, 'Prüfen und Link kopieren', 'Genau so sieht dein Kunde die Rechnung. Prüfe Nummer, Empfänger und Betrag. Dann kopierst du oben im Browser die Adresse der Seite. Das ist der Link für deinen Kunden.'),
+        ('bild', '02-kundenseite.jpg', 'Kundenseite der Rechnung RE-2026-0001', P((886, 128, 146, 144), (513, 412, 174, 100), (874, 32, 206, 32))),
+        ('schritt', 3, 'Was dein Kunde unten sieht', 'Weiter unten kann ein Firmenkunde seine USt-IdNr. eintragen. Darunter wählt er die Zahlungsart. Steht dort wie hier ein gelber Hinweis, ist für diese Rechnung noch keine Online-Zahlung eingerichtet.'),
+        ('bild', '03-bezahlen.jpg', 'Bereich Zahlungsart wählen auf der Kundenseite', P((185, 323, 895, 86), (185, 146, 895, 105))),
+        ('schritt', 4, 'Neue Nachricht schreiben', f'Gehe in den {ui("Posteingang")} und klicke auf das <b>Plus</b>. Wähle als Kanal deine E-Mail, suche den Kunden und trage einen Betreff ein.'),
+        ('bild', '04-empfaenger.jpg', 'Neue Nachricht mit Kanal E-Mail, Empfänger und Betreff', P((764, 481, 481, 40), (764, 175, 481, 40), (764, 395, 481, 40))),
+        ('schritt', 5, 'Link einfügen und senden', f'Schreibe einen kurzen Text und füge den Link ein. Dann klickst du auf {ui("Send Message")}. Mit {ui("Planen")} geht die Nachricht später raus.'),
+        ('bild', '05-nachricht.jpg', 'Nachricht mit dem Link zur Rechnung', P((764, 443, 481, 98), (772, 640, 186, 48), (764, 208, 481, 40))),
+        ('schritt', 6, 'Als bezahlt markieren', f'Kommt das Geld per Überweisung, öffnest du in der Rechnungsliste wieder die drei Punkte und wählst {ui("Bezahlt")}. Bei einer Anzahlung nimmst du {ui("Teilweise bezahlt")}. {ui("Nichtig")} ist für Rechnungen, die nicht mehr gelten.'),
+        ('bild', '01-menue.jpg', 'Status der Rechnung ändern', P((1005, 497, 232, 32), (1005, 465, 232, 160))),
+        ('hinweis', 'Der Kunde muss die gewählte <b>Opt-in-Liste</b> abonniert haben, sonst kommt die Nachricht aus dem Posteingang nicht an. Mehr dazu unter <a href="../double-opt-in-einrichten/">Double-Opt-in einrichten</a>.'),
+        ('tipp', 'Es geht auch automatisch: Die Aktion <b>Rechnung senden</b> verschickt den Link von selbst. Ein fertiges Beispiel findest du unter <a href="../angebot-wird-rechnung/">Angebot wird Rechnung</a>.'),
+    ],
+    faq=[
+        ('Verschickt condooOS die Rechnung beim Speichern?', 'Nein. Gespeichert ist sie erst einmal nur bei dir. Du entscheidest, wann der Kunde den Link bekommt.'),
+        ('Wer kann den Link öffnen?', 'Jeder, der ihn hat. Schicke ihn deshalb nur an deinen Kunden.'),
+        ('Ich finde den Kunden bei „Neue Nachricht“ nicht.', 'Suche nach der E-Mail-Adresse. Vor- und Nachname zusammen liefern manchmal keinen Treffer.'),
+        ('Wie erinnere ich an offene Rechnungen?', 'Das übernimmt eine Automatisierung. Wie, steht unter <a href="../zahlungserinnerung/">An offene Rechnungen erinnern</a>.'),
+    ],
+    weiter=[('zahlungserinnerung/', 'Danach', 'An offene Rechnungen erinnern'), ('zahlungsanbieter-verbinden/', 'Passt dazu', 'Zahlungsanbieter verbinden')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='angebot-senden', kurz='Angebot senden',
+    seitentitel='Angebot senden und annehmen lassen – condooOS',
+    titel='Ein Angebot <span>senden und annehmen lassen</span>',
+    beschreibung='So schickst du deinem Kunden ein Angebot aus condooOS, das er online annehmen oder ablehnen kann, und behältst den Status im Blick.',
+    lead='Dein Kunde bekommt einen Link, liest das Angebot in Ruhe und sagt mit einem Klick Ja oder Nein. Kein Ausdrucken, kein Einscannen.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Zahlungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('schritt', 1, 'Angebotsseite öffnen', f'Klicke links auf {ui("Zahlungen")} und oben auf {ui("Quotes")}. So heißen die Angebote im Menü. Klicke beim Angebot auf die drei Punkte und dann auf {ui("Öffentliche Rechnung anzeigen")}. Das heißt auch bei Angeboten so.'),
+        ('bild', '01-menue.jpg', 'Menü eines Angebots', P((1005, 392, 232, 32), (1208, 319, 32, 32), (927, 14, 67, 34))),
+        ('schritt', 2, 'Prüfen und Link kopieren', 'Das ist die Seite, die dein Kunde sieht. Prüfe Empfänger, Leistung und Preis. Kopiere dann oben im Browser die Adresse und schicke sie deinem Kunden, zum Beispiel per E-Mail aus dem <b>Posteingang</b>.'),
+        ('bild', '02-kundenseite.jpg', 'Angebotsseite AN-2026-0001', P((886, 128, 146, 144), (513, 412, 174, 100), (185, 690, 895, 28))),
+        ('schritt', 3, 'Dein Kunde entscheidet', f'Ganz unten auf der Seite klickt dein Kunde auf {ui("Angebot annehmen")} oder {ui("Angebot ablehnen")}. Klicke selbst nicht darauf, sonst gilt das Angebot als beantwortet.'),
+        ('bild', '03-annehmen.jpg', 'Knöpfe Angebot annehmen und Angebot ablehnen', P((210, 619, 417, 44), (639, 619, 417, 44))),
+        ('schritt', 4, 'Status im Blick behalten', 'In der Liste steht bei jedem Angebot der Status. Neue Angebote sind ein Entwurf (DRAFT).'),
+        ('bild', '04-status.jpg', 'Angebotsliste mit der Spalte Status', P((1036, 322, 60, 26), (98, 310, 1150, 50))),
+        ('schritt', 5, 'Status selbst ändern', f'Über die drei Punkte setzt du den Status von Hand. Nimm {ui("Gesendet")}, sobald der Link raus ist. Sagt dein Kunde am Telefon zu, wählst du {ui("Angenommen")}.'),
+        ('bild', '01-menue.jpg', 'Status des Angebots ändern', P((1005, 497, 232, 32), (1005, 529, 232, 32))),
+        ('tipp', 'Aus einem angenommenen Angebot kann condooOS automatisch eine Rechnung machen. So geht’s: <a href="../angebot-wird-rechnung/">Angebot wird Rechnung</a>.'),
+    ],
+    faq=[
+        ('Wie schicke ich den Link per E-Mail?', 'Genau wie bei einer Rechnung. Schritt für Schritt steht das unter <a href="../rechnung-senden/">Rechnung senden</a>.'),
+        ('Auf der Angebotsseite steht „Rechnungsnummer“.', 'Das ist die Nummer deines Angebots. Die Beschriftung ist bei Angeboten und Rechnungen gleich.'),
+        ('Der Kunde meldet sich nicht. Was tun?', 'Lass condooOS nachfragen: <a href="../angebot-nachfassen/">Bei offenen Angeboten nachfassen</a>.'),
+    ],
+    weiter=[('angebot-wird-rechnung/', 'Danach', 'Angebot wird Rechnung'), ('angebot-nachfassen/', 'Passt dazu', 'Bei Angeboten nachfassen')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='produktfelder', kurz='Eigene Produktfelder',
+    seitentitel='Eigene Produktfelder in condooOS anlegen und ausfüllen',
+    titel='Eigene <span>Produktfelder</span> anlegen',
+    beschreibung='So ergänzt du deine Produkte in condooOS um eigene Angaben wie Kursdauer oder Garantiezeit und füllst sie im Produkt aus.',
+    lead='Name, Preis und Beschreibung reichen nicht immer. Mit Produktfeldern ergänzt du genau die Angaben, die du brauchst, zum Beispiel Kursdauer, Garantiezeit oder Lieferant.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Zahlungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('schritt', 1, 'Produktfelder öffnen', f'Klicke links auf {ui("Zahlungen")} und oben auf {ui("Produktfelder")}. Hier stehen alle eigenen Felder. Klicke auf {ui("Feld hinzufügen")}.'),
+        ('bild', '01-felder.jpg', 'Liste der Produktfelder mit dem Knopf Feld hinzufügen', P((1097, 80, 152, 40), (98, 306, 1150, 47), (153, 14, 116, 34))),
+        ('schritt', 2, 'Feld anlegen', f'Trage bei <b>Feldbeschriftung</b> den Namen ein, zum Beispiel „Kursdauer“. Bei <b>Feldtyp</b> wählst du, was hineinkommt: Text, Zahl, Datum, Auswahl und mehr. Der <b>Platzhalter</b> ist ein graues Beispiel im leeren Feld. Klicke dann auf {ui("Erstellen")}.'),
+        ('bild', '02-anlegen.jpg', 'Neues Produktfeld Kursdauer', P((768, 284, 473, 40), (768, 370, 473, 40), (768, 456, 473, 40), (1016, 640, 232, 48))),
+        ('schritt', 3, 'Produkt öffnen', f'Klicke oben auf {ui("Produkte")}. Schiebe die Tabelle nach rechts und klicke beim Produkt auf den <b>Stift</b>.'),
+        ('bild', '03-produkt.jpg', 'Stift zum Bearbeiten in der Produktliste', P((1172, 312, 32, 32), (495, 14, 85, 34))),
+        ('schritt', 4, 'Feld ausfüllen', f'Ganz unten findest du <b>Benutzerdefinierte Felder</b>. Trage den Wert ein, hier „8 Wochen“, und klicke auf {ui("Produkt aktualisieren")}.'),
+        ('bild', '04-ausfuellen.jpg', 'Feld Kursdauer im Produkt ausgefüllt', P((768, 527, 473, 40), (1016, 640, 232, 48))),
+        ('hinweis', 'Bei <b>Produkttypen</b> legst du fest, für welche Art von Produkt das Feld gilt. Lässt du es leer, erscheint es bei allen. Mit <b>Erforderlich</b> wird es zum Pflichtfeld.'),
+    ],
+    faq=[
+        ('Ich sehe mein Feld im Produkt nicht.', 'Prüfe, ob im Feld der Haken bei <b>Im Formular sichtbar</b> gesetzt ist und ob es zum Typ des Produkts passt.'),
+        ('Wie ändere ich die Reihenfolge?', 'Ziehe das Feld in der Liste am Griff mit den Punkten nach oben oder unten.'),
+        ('Welche Feldtypen gibt es?', 'Unter anderem Text, mehrzeiliger Text, Zahl, Datum, Auswahl, Mehrfachauswahl, Schalter, Link, E-Mail, Telefon, Datei und Adresse. Im Menü stehen sie auf Englisch.'),
+    ],
+    weiter=[('produktarten-felder/', 'Passt dazu', 'Produktarten anlegen'), ('produkte-verwalten/', 'Danach', 'Produkte ordnen und bearbeiten')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='produkte-verwalten', kurz='Produkte verwalten',
+    seitentitel='Produkte in condooOS bearbeiten, ausschalten, ordnen und filtern',
+    titel='Produkte <span>bearbeiten und ordnen</span>',
+    beschreibung='So behältst du in condooOS den Überblick über deine Produkte: bearbeiten, ausschalten, in Ordner legen, filtern und als Karten ansehen.',
+    lead='Je mehr Produkte du hast, desto wichtiger ist Ordnung. Hier siehst du, wie du Produkte änderst, vorübergehend ausschaltest und in Ordner sortierst.',
+    pills=['⏱ ca. 4 Minuten', 'Bereich: Zahlungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('schritt', 1, 'Produktliste öffnen', f'Klicke links auf {ui("Zahlungen")} und oben auf {ui("Produkte")}. Du siehst alle Produkte mit Typ, Preisen und Status. Über das Suchfeld findest du ein Produkt nach Namen.'),
+        ('bild', '01-liste.jpg', 'Produktliste mit Suche', P((495, 14, 85, 34), (102, 200, 383, 40), (98, 298, 1150, 118))),
+        ('schritt', 2, 'Aus- und einschalten', 'Mit dem Schalter in der Spalte <b>Status</b> nimmst du ein Produkt vorübergehend aus dem Verkauf. Ganz rechts stehen der <b>Stift</b> zum Bearbeiten und der Papierkorb. Dafür schiebst du die Tabelle nach rechts.'),
+        ('bild', '02-aktionen.jpg', 'Schalter Aktiv, Stift und Papierkorb', P((852, 316, 76, 26), (1172, 312, 32, 32))),
+        ('schritt', 3, 'Produkt bearbeiten', f'Nach dem Klick auf den Stift änderst du Name, Beschreibung, Preise und Zugriff. Klicke zum Schluss auf {ui("Produkt aktualisieren")}.'),
+        ('bild', '03-bearbeiten.jpg', 'Fenster Produkt bearbeiten', P((1016, 640, 232, 48), (768, 283, 473, 40), (764, 153, 300, 40))),
+        ('schritt', 4, 'Ordner anlegen', f'Klicke auf {ui("Neuer Ordner")}, gib einen Namen ein, zum Beispiel „Kurse“, und klicke auf {ui("Ordner erstellen")}. In der Tabelle darunter legst du bei Bedarf fest, welche Rolle den Ordner sehen und bearbeiten darf.'),
+        ('bild', '04-ordner.jpg', 'Neuer Ordner Kurse', P((764, 167, 492, 40), (1014, 648, 234, 40), (764, 248, 492, 100))),
+        ('schritt', 5, 'Produkt auswählen', f'Setze links den Haken bei allen Produkten, die in den Ordner sollen. Oben erscheint eine Leiste. Klicke dort auf {ui("Verschieben")}.'),
+        ('bild', '05-markieren.jpg', 'Markiertes Produkt mit der Leiste Verschieben', P((620, 239, 114, 29), (110, 389, 24, 24))),
+        ('schritt', 6, 'In den Ordner verschieben', f'Wähle den Zielordner und klicke auf {ui("Verschieben")}. Ein Klick auf den Ordner in der Liste zeigt dir, was darin liegt.'),
+        ('bild', '06-verschieben.jpg', 'Zielordner Kurse auswählen', P((453, 354, 375, 40), (723, 426, 105, 40))),
+        ('schritt', 7, 'Filtern', f'Über {ui("Filter")} zeigst du nur bestimmte Produkte. Wähle Feld, Bedingung und Wert und klicke auf {ui("Ergebnisse aktualisieren")}. Mit {ui("Filter löschen")} siehst du wieder alles.'),
+        ('bild', '07-filter.jpg', 'Filter für Produkte', P((621, 268, 607, 40), (621, 344, 607, 112), (939, 640, 301, 48))),
+        ('schritt', 8, 'Als Karten ansehen', 'Mit den beiden Symbolen rechts wechselst du zwischen Tabelle und Karten. In den Karten siehst du Preise und Stift ohne Schieben.'),
+        ('bild', '08-karten.jpg', 'Produkte als Karten', P((1177, 203, 66, 34), (98, 257, 567, 252))),
+        ('hinweis', 'Hebe die Auswahl nach dem Verschieben wieder auf. Die Produkte bleiben sonst markiert, und in der Leiste steht direkt neben <b>Verschieben</b> auch <b>Löschen</b>.'),
+    ],
+    faq=[
+        ('Ausschalten oder löschen?', 'Schalte ein Produkt lieber aus. So bleibt es erhalten und du kannst es jederzeit wieder anbieten.'),
+        ('Ändert ein neuer Preis alte Rechnungen?', 'Prüfe nach einer Preisänderung deine offenen Rechnungen und Angebote kurz über die Vorschau. So bist du sicher, dass der richtige Betrag darin steht.'),
+        ('Wie hole ich ein Produkt wieder aus dem Ordner?', 'Öffne den Ordner, markiere das Produkt und wähle beim Verschieben <b>Root (kein Ordner)</b>.'),
+    ],
+    weiter=[('produkt-anlegen/', 'Vorher', 'Ein Produkt anlegen'), ('produktfelder/', 'Passt dazu', 'Eigene Produktfelder anlegen')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='abonnements', kurz='Abos verkaufen und verwalten',
+    seitentitel='Abonnements in condooOS verkaufen und verwalten',
+    titel='<span>Abos</span> verkaufen und verwalten',
+    beschreibung='So verkaufst du in condooOS ein Abo: wiederkehrenden Preis anlegen, per Rechnung oder Checkout verkaufen und laufende Abos im Blick behalten.',
+    lead='Mitgliedschaft, Wartung oder monatliches Coaching: Mit einem Abo-Preis zahlt dein Kunde regelmäßig. Hier siehst du den Weg vom Preis bis zur Übersicht.',
+    pills=['⏱ ca. 3 Minuten', 'Bereich: Zahlungen', 'Für alle Nutzer'],
+    inhalt=[
+        ('html', '  <p>Voraussetzung: Du hast einen <a href="../zahlungsanbieter-verbinden/">Zahlungsanbieter verbunden</a>, zum Beispiel Stripe.</p>'),
+        ('schritt', 1, 'Preis auf Wiederkehrend stellen', f'Öffne unter {ui("Zahlungen")} und {ui("Produkte")} dein Produkt. Scrolle zu den Preisen und stelle den <b>Typ</b> auf {ui("Wiederkehrend")}. Bei <b>Alle</b> und <b>Intervall</b> legst du den Rhythmus fest, hier jeden Monat. Darunter kannst du auch einen <b>kostenlosen Testzeitraum</b> einschalten. Speichere das Produkt.'),
+        ('bild', '01-preis.jpg', 'Preis Monatsabo mit Typ Wiederkehrend', P((785, 411, 214, 36), (785, 513, 439, 36), (785, 342, 439, 36), (1016, 640, 232, 48))),
+        ('schritt', 2, 'Abo verkaufen', 'Wähle den Abo-Preis in einer Rechnung oder in einem Checkout-Formular aus. In der Rechnung erscheint dann das Feld <b>Anzahl der Zahlungen</b>. Mit <b>0</b> läuft das Abo weiter, bis es beendet wird. Mit <b>12</b> endet es nach zwölf Zahlungen.'),
+        ('bild', '02-rechnung.jpg', 'Rechnung mit Monatsabo und Anzahl der Zahlungen', P((801, 572, 118, 34), (114, 547, 616, 40))),
+        ('schritt', 3, 'Laufende Abos ansehen', f'Klicke oben auf {ui("Abonnements")}. Sobald der erste Kunde bezahlt hat, steht sein Abo in der Liste, mit Plan, Betrag, Status und nächster Abbuchung. Oben siehst du, wie viele Abos aktiv sind und was sie im Monat einbringen.'),
+        ('bild', '03-liste.jpg', 'Übersicht der Abonnements', P((807, 14, 118, 34), (98, 177, 1150, 148), (98, 447, 1150, 147))),
+        ('schritt', 4, 'Aktualisieren und exportieren', f'Fehlt ein Abo oder stimmt der Status nicht, klicke auf {ui("Vom Anbieter aktualisieren")}. Dann holt condooOS den neuesten Stand. Mit {ui("CSV exportieren")} lädst du die Liste herunter, zum Beispiel für die Buchhaltung.'),
+        ('bild', '03-liste.jpg', 'Knöpfe Vom Anbieter aktualisieren und CSV exportieren', P((901, 96, 213, 40), (1122, 96, 127, 40))),
+        ('hinweis', 'Welche Aktionen bei einem Abo möglich sind, hängt vom Zahlungsanbieter ab. Ist eine Aktion grau, fahre mit der Maus darüber. Dann siehst du den Grund.'),
+    ],
+    faq=[
+        ('Die Liste ist leer.', 'Ein Abo erscheint erst, wenn ein Kunde es gekauft und bezahlt hat.'),
+        ('Was ist der Unterschied zur Ratenzahlung?', 'Ein Abo läuft weiter, bis es endet. Bei Raten teilst du einen festen Betrag in mehrere Zahlungen auf.'),
+        ('Warum steht da ein Dollar-Zeichen?', 'Die Währung kommt aus deinen Kontoeinstellungen. Wie du sie änderst, steht unter <a href="../firmendaten-hinterlegen/">Firmendaten hinterlegen</a>.'),
+    ],
+    weiter=[('checkout-formular/', 'Passt dazu', 'Ein Checkout-Formular bauen'), ('zahlungen-ueberblick/', 'Danach', 'Transaktionen im Blick')],
+))
+
+if __name__ == '__main__':
+    for a in ARTIKEL:
+        bauen(a, WURZEL)

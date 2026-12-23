@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Transaktionen, Abonnements, Rückbuchungen und Abgleich in condooOS – condooOS Hilfe</title>
+<title>Transaktionen, Rückbuchungen und Abgleich in condooOS – condooOS Hilfe</title>
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
-<meta name="description" content="So findest du in condooOS alle Zahlungen, Abonnements, Rückbuchungen (Disputes) und den Abgleich mit Gebühren und Auszahlungen – inklusive CSV-Export.">
+<meta name="description" content="So findest du in condooOS alle Zahlungen, Rückbuchungen (Disputes) und den Abgleich mit Gebühren und Auszahlungen, mit CSV-Export für die Buchhaltung.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="../assets/hilfe.css">
 <script src="../assets/hilfe.js"></script>
@@ -22,9 +22,9 @@
 </div></header>
 
 <section class="hero"><div class="in">
-  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#zahlungen">Zahlungen</a> › <a href="../#zahlungen/transaktionen-abos">Transaktionen &amp; Abos</a> › Zahlungen im Blick</div>
-  <h1>Zahlungen und <span>Abos</span> im Blick</h1>
-  <p class="lead">Sobald Geld fließt, willst du wissen: Was ist reingekommen, welche Abos laufen, gab es Rückbuchungen? Diese vier Ansichten geben dir die Antwort.</p>
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#zahlungen">Zahlungen</a> › <a href="../#zahlungen/transaktionen">Transaktionen</a> › Transaktionen im Blick</div>
+  <h1><span>Transaktionen</span> im Blick</h1>
+  <p class="lead">Was ist reingekommen? Gab es Rückbuchungen? Was hat der Zahlungsanbieter abgezogen? Diese Ansichten geben dir die Antwort.</p>
   <div class="meta"><span class="pill">⏱ ca. 3 Minuten</span><span class="pill">Bereich: Zahlungen</span><span class="pill">Für alle Nutzer</span></div>
 </div></section>
 
@@ -34,52 +34,56 @@
   </div>
 
   <div class="step"><div class="num">1</div><div>
-    <h3>Transaktionen</h3>
-    <p>Ein Klick auf <span class="ui">Zahlungen</span> im Menü links öffnet die <b>Transaktionen</b>. Oben siehst du den <b>Gesamtumsatz</b>, die Zahl der erfolgreichen Zahlungen und den Durchschnitt pro Zahlung. Darunter steht jede einzelne Zahlung mit Datum, Rechnung, Kunde, Betrag, Zahlungsart und Status. Mit <span class="ui">CSV exportieren</span> lädst du alles für deine Buchhaltung herunter.</p>
+    <h3>Transaktionen öffnen</h3>
+    <p>Klicke links auf <span class="ui">Zahlungen</span> und oben auf <span class="ui">Transaktionen</span>. Oben siehst du den <b>Gesamtumsatz</b>, die Zahl der erfolgreichen Zahlungen und den Durchschnitt pro Zahlung.</p>
   </div></div>
   <figure>
-    <img src="bilder/01-transaktionen.jpg" alt="Transaktionen mit Kennzahlen und Knöpfen oben rechts" loading="lazy">
-    <span class="mark" style="left:18.0%;top:17.4%;width:80.1%;height:16.5%"></span>
-    <span class="mark" style="left:75.0%;top:9.6%;width:23.0%;height:4.4%"></span>
+    <img src="bilder/01-transaktionen.jpg" alt="Transaktionen mit Kennzahlen" loading="lazy">
+    <span class="mark" style="left:29.2%;top:1.9%;width:9.3%;height:4.7%"></span>
+    <span class="mark" style="left:7.7%;top:21.8%;width:89.8%;height:20.6%"></span>
   </figure>
   <div class="step"><div class="num">2</div><div>
+    <h3>Zahlung finden und exportieren</h3>
+    <p>Darunter steht jede einzelne Zahlung mit Datum, Rechnung, Kunde, Betrag, Zahlungsart und Status. Über das Suchfeld findest du eine bestimmte. Mit <span class="ui">CSV exportieren</span> lädst du alles für deine Buchhaltung herunter.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-transaktionen.jpg" alt="Suche und CSV-Export bei den Transaktionen" loading="lazy">
+    <span class="mark" style="left:85.8%;top:11.9%;width:11.8%;height:5.6%"></span>
+    <span class="mark" style="left:8.0%;top:46.0%;width:29.9%;height:5.4%"></span>
+    <span class="mark" style="left:7.7%;top:53.8%;width:89.8%;height:18.9%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
     <h3>Rückbuchungen (Disputes)</h3>
-    <p>Über <span class="ui">Disputes</span> siehst du Rückbuchungen, die dein Zahlungsanbieter (z.&nbsp;B. Stripe) meldet. Den Fall selbst klärst du beim Anbieter – condooOS zeigt dir, was Aufmerksamkeit braucht und welche Rechnung betroffen ist.</p>
+    <p>Klicke oben auf <span class="ui">Disputes</span>. Hier stehen Rückbuchungen, die dein Zahlungsanbieter meldet, und welche Rechnung betroffen ist. Den Fall selbst klärst du beim Anbieter. Zurück kommst du über <span class="ui">Zahlungen</span> im Menü links.</p>
   </div></div>
   <figure>
     <img src="bilder/02-disputes.jpg" alt="Seite Disputes ohne offene Fälle" loading="lazy">
-    <span class="mark" style="left:17.9%;top:9.0%;width:56.4%;height:5.6%"></span>
+    <span class="mark" style="left:7.7%;top:21.8%;width:89.8%;height:8.9%"></span>
   </figure>
-  <div class="step"><div class="num">3</div><div>
+  <div class="step"><div class="num">4</div><div>
     <h3>Abgleich (Reconciliation)</h3>
-    <p>Unter <span class="ui">Reconciliation</span> stehen für die letzten 30 Tage Brutto-Umsatz, Gebühren des Zahlungsanbieters, Netto-Betrag, Erstattungen und Auszahlungen – getrennt nach Währung. Praktisch, um Kontoauszug und Umsätze abzugleichen.</p>
+    <p>Unter <span class="ui">Reconciliation</span> stehen für die letzten 30 Tage Umsatz, Gebühren, Netto-Betrag, Erstattungen und Auszahlungen. So vergleichst du schnell mit deinem Kontoauszug.</p>
   </div></div>
   <figure>
     <img src="bilder/03-abgleich.jpg" alt="Seite Reconciliation für die letzten 30 Tage" loading="lazy">
-    <span class="mark" style="left:17.9%;top:9.0%;width:33.0%;height:5.6%"></span>
+    <span class="mark" style="left:7.7%;top:21.8%;width:89.8%;height:8.9%"></span>
   </figure>
-  <div class="step"><div class="num">4</div><div>
-    <h3>Abonnements</h3>
-    <p>Im Reiter <span class="ui">Abonnements</span> siehst du alle laufenden Kunden-Abos: Anzahl aktiver Abos, den <b>monatlich wiederkehrenden Umsatz</b> und die Gesamtzahl. Oben filterst du nach Zahlungsanbieter, holst mit <span class="ui">Vom Anbieter aktualisieren</span> den neuesten Stand und exportierst die Liste als CSV.</p>
-  </div></div>
-  <figure>
-    <img src="bilder/04-abonnements.jpg" alt="Abonnements mit Kennzahlen und Anbieter-Filter" loading="lazy">
-    <span class="mark" style="left:18.0%;top:19.6%;width:80.1%;height:16.5%"></span>
-    <span class="mark" style="left:67.7%;top:10.7%;width:30.4%;height:4.4%"></span>
-  </figure>
-  <div class="tipp hinweis"><b>Wichtig:</b> Damit hier Zahlungen auftauchen, muss ein Zahlungsanbieter verbunden sein. Wie das geht, steht in der Anleitung <a href="../zahlungsanbieter-verbinden/">Zahlungsanbieter verbinden</a>.</div>
+  <div class="tipp hinweis"><b>Wichtig:</b> Damit hier Zahlungen auftauchen, muss ein Zahlungsanbieter verbunden sein. Wie das geht, steht unter <a href="../zahlungsanbieter-verbinden/">Zahlungsanbieter verbinden</a>.</div>
 
   <h2>Häufige Fragen</h2>
   <dl class="faq">
     <dt>Warum sehe ich keine Zahlungen?</dt>
-    <dd>Entweder ist noch kein Zahlungsanbieter verbunden oder es wurde noch nichts bezahlt. Zahlungen per Überweisung erscheinen nicht automatisch – markiere die Rechnung dann von Hand als bezahlt.</dd>
-    <dt>Kostet condooOS extra Gebühren für Abos?</dt>
-    <dd>Laut condooOS werden Abos als einzelne Zahlungen abgerechnet, ohne zusätzliche Stripe-Abo-Gebühren.</dd>
+    <dd>Entweder ist noch kein Zahlungsanbieter verbunden oder es wurde noch nichts bezahlt. Kommt das Geld per Überweisung, markierst du die Rechnung von Hand als bezahlt.</dd>
+    <dt>Warum steht da ein Dollar-Zeichen?</dt>
+    <dd>Die Währung kommt aus deinen Kontoeinstellungen. Wie du sie änderst, steht unter <a href="../firmendaten-hinterlegen/">Firmendaten hinterlegen</a>.</dd>
+    <dt>Wo finde ich laufende Abos?</dt>
+    <dd>Im eigenen Reiter daneben. Siehe <a href="../abonnements/">Abos verkaufen und verwalten</a>.</dd>
   </dl>
 
   <h2>Wie geht es weiter?</h2>
   <div class="weiter">
-    <a class="weiter-k" href="../zahlungsanbieter-verbinden/"><small>Weiter</small><b>Zahlungsanbieter verbinden</b></a>
+    <a class="weiter-k" href="../abonnements/"><small>Passt dazu</small><b>Abos verkaufen und verwalten</b></a>
+    <a class="weiter-k" href="../zahlungsanbieter-verbinden/"><small>Vorher</small><b>Zahlungsanbieter verbinden</b></a>
   </div>
 </main>
 
