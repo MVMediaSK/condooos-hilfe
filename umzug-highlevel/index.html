@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Von HighLevel zu condooOS umziehen: Kontakte, Pipelines, Workflows – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="So holst du Kontakte, Pipelines, Unterhaltungen und Workflows aus HighLevel (GHL) nach condooOS – Schritt für Schritt mit dem Konto-Importer.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#konto">Einstellungen</a> › <a href="../#konto/integrationen">Integrationen</a> › Umzug von HighLevel</div>
+  <h1>Von <span>HighLevel</span> umziehen</h1>
+  <p class="lead">Du kommst von HighLevel? Dann musst du nicht bei null anfangen. Mit dem Konto-Importer holst du deine wichtigsten Daten direkt nach condooOS.</p>
+  <div class="meta"><span class="pill">⏱ ca. 15 Minuten</span><span class="pill">Bereich: Einstellungen</span><span class="pill">Für Admins</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="umzug-highlevel.mp4" controls preload="metadata" poster="bilder/01-menue.jpg"></video>
+  </div>
+
+  <h2>Was kommt mit?</h2>
+  <p>Der Importer holt <b>Kontakte</b>, <b>Pipelines</b>, <b>Unterhaltungen</b> und <b>Workflows</b>. Alles andere, zum Beispiel Webseiten und Kalender, richtest du in condooOS neu ein.</p>
+  <h2>Vorher: Schlüssel in HighLevel holen</h2>
+  <p>condooOS braucht einen Schlüssel, um deine Daten lesen zu dürfen. Er heißt dort „Private Integration“. HighLevel ist auf Englisch, darum stehen hier die englischen Namen:</p>
+  <ol>
+    <li>Öffne in HighLevel das Unterkonto, das du umziehen willst, und gehe zu <b>Settings</b> › <b>Private Integrations</b>.</li>
+    <li>Klicke auf <b>Create New Integration</b> und gib einen Namen ein, zum Beispiel „Umzug condooOS“.</li>
+    <li>Wähle die Rechte aus, die der Import braucht: das Lesen von Kontakten, Pipelines (dort „Opportunities“) und Unterhaltungen („Conversations“).</li>
+    <li>Kopiere den Schlüssel sofort. HighLevel zeigt ihn dir nur einmal.</li>
+  </ol>
+  <div class="tipp hinweis"><b>Wichtig:</b> Der Schlüssel ist wie ein Passwort zu deinen Kundendaten. Schicke ihn niemandem per E-Mail oder Chat. Nach dem Umzug löschst du ihn in HighLevel wieder.</div>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Konto-Importer öffnen</h3>
+    <p>Gehe in condooOS zu <span class="ui">Einstellungen</span> › <span class="ui">Entwickler</span> › <span class="ui">Integrationen</span>. Klicke dann auf den Reiter <span class="ui">Konto-Importer</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-menue.jpg" alt="Integrationen mit dem Reiter Konto-Importer" loading="lazy">
+    <span class="mark" style="left:53.0%;top:22.5%;width:10.5%;height:4.4%"></span>
+    <span class="mark" style="left:24.1%;top:10.3%;width:18.6%;height:5.0%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>HighLevel auswählen</h3>
+    <p>Klicke bei <b>HighLevel (GHL)</b> auf <span class="ui">Connect</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-verbinden.jpg" alt="Karte HighLevel mit dem Knopf Connect" loading="lazy">
+    <span class="mark" style="left:27.0%;top:38.1%;width:8.0%;height:4.4%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Schlüssel eintragen und testen</h3>
+    <p>Füge deinen Schlüssel bei <b>Privates Integrationstoken</b> ein. Die <b>Standort-ID</b> ist freiwillig. Du findest sie in der Adresszeile von HighLevel hinter „location/“. Klicke dann auf <span class="ui">Verbindung testen und speichern</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-token.jpg" alt="Felder für Integrationstoken und Standort-ID" loading="lazy">
+    <span class="mark" style="left:60.0%;top:25.4%;width:37.0%;height:5.6%"></span>
+    <span class="mark" style="left:60.0%;top:36.2%;width:37.0%;height:5.6%"></span>
+    <span class="mark" style="left:60.0%;top:44.0%;width:37.0%;height:4.4%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Daten importieren</h3>
+    <p>Klicke auf <span class="ui">Daten jetzt importieren</span>. condooOS holt nun Kontakte, Pipelines und Unterhaltungen. Das läuft im Hintergrund und kann bei vielen Kontakten etwas dauern.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-import.jpg" alt="Knopf Daten jetzt importieren" loading="lazy">
+    <span class="mark" style="left:60.0%;top:54.2%;width:37.0%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Workflows holen</h3>
+    <p>Scrolle zu <b>Workflows importieren</b>. Hier brauchst du einen zweiten Schlüssel, den <b>Session-Token</b>. Am leichtesten bekommst du ihn mit dem kleinen <b>Chrome-Helfer</b>, die Anleitung steht direkt darunter. Füge ihn ein und klicke auf <span class="ui">Workflows importieren</span>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/05-workflows.jpg" alt="Bereich Workflows importieren mit Session-Token" loading="lazy">
+    <span class="mark" style="left:60.0%;top:45.3%;width:37.0%;height:5.6%"></span>
+    <span class="mark" style="left:60.0%;top:32.2%;width:37.0%;height:5.6%"></span>
+    <span class="mark" style="left:60.0%;top:71.5%;width:37.0%;height:6.1%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Mit dem Session-Token ist man in deinem HighLevel-Konto angemeldet. Füge ihn nur hier ein und gib ihn niemals weiter. condooOS verwendet ihn einmal und speichert ihn nicht.</div>
+  <h2>Danach: in Ruhe prüfen</h2>
+  <ul>
+    <li><b>Kontakte:</b> Stimmt die Anzahl? Öffne ein paar Kontakte und vergleiche sie mit HighLevel.</li>
+    <li><b>Pipelines:</b> Sind alle Phasen da, und liegen die Deals in der richtigen?</li>
+    <li><b>Workflows:</b> Öffne jeden einzeln. Prüfe Absender, Texte und Links, bevor du ihn einschaltest.</li>
+    <li><b>Abmeldungen:</b> Wer sich in HighLevel abgemeldet hat, darf auch hier keine Werbung bekommen. Prüfe das vor dem ersten Newsletter.</li>
+  </ul>
+  <p>Schalte einen Workflow in HighLevel aus, sobald er in condooOS läuft. Sonst bekommen deine Kunden alles doppelt. Kündige HighLevel erst, wenn hier alles funktioniert.</p>
+  <div class="tipp"><b>Tipp:</b> <b>Du möchtest das nicht allein machen?</b> Den ersten Umzugs-Call bekommst du kostenlos: bis zu 30 Minuten, persönlich und auf Deutsch. <a href="https://condoo.io/gohighlevel-alternative/#umzug">Umzugs-Call anfragen</a></div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Die Verbindung klappt nicht. Was kann ich tun?</dt>
+    <dd>Prüfe, ob du den ganzen Schlüssel ohne Leerzeichen kopiert hast und ob du in HighLevel die nötigen Rechte ausgewählt hast. Trage zusätzlich die Standort-ID ein.</dd>
+    <dt>Ich finde „Private Integrations“ in HighLevel nicht.</dt>
+    <dd>Der Punkt ist nur für Nutzer mit den passenden Rechten sichtbar. Laut HighLevel kann es auch sein, dass du ihn dort erst unter „Labs“ einschalten musst.</dd>
+    <dt>Kann ich auch nur meine Kontakte mitnehmen?</dt>
+    <dd>Ja. Exportiere sie in HighLevel als CSV-Datei und folge dann der Anleitung <a href="../kontakte-importieren/">Kontakte importieren</a>.</dd>
+    <dt>Könnt ihr den Umzug für mich machen?</dt>
+    <dd>Ja, auf Wunsch übernehmen wir ihn gegen Bezahlung. Was das in deinem Fall kostet, klären wir im kostenlosen Umzugs-Call.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../kontakte-importieren/"><small>Passt dazu</small><b>Kontakte importieren</b></a>
+    <a class="weiter-k" href="../automatisierung-testen/"><small>Danach</small><b>Automatisierung testen</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+  <small class="recht">Irrtümer und Änderungen vorbehalten. Maßgeblich sind die tagesaktuellen Preise auf <a href="https://condoo.io/gebuehren/">condoo.io/gebuehren</a>.</small>
+</div></footer>
+</body>
+</html>

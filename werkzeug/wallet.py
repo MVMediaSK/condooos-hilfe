@@ -113,6 +113,34 @@ ARTIKEL.append(dict(K,
             ('automatisch-aufladen/', 'Mehr dazu', 'Wallet automatisch aufladen')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='abo-rechnungen', kurz='Abo & Rechnungen',
+    seitentitel='Dein condooOS-Abo und deine Rechnungen finden',
+    titel='Dein <span>Abo und deine Rechnungen</span>',
+    beschreibung='Welchen Plan habe ich, seit wann läuft er und wo stehen meine Zahlungen? So findest du dein condooOS-Abo und deinen Rechnungsverlauf.',
+    lead='Welchen Plan habe ich? Mit welcher Karte wird bezahlt? Und wo sind meine Rechnungen? Das alles steht auf einer einzigen Seite.',
+    pills=['⏱ ca. 2 Minuten', 'Bereich: Einstellungen', 'Für Admins'],
+    inhalt=[
+        ('schritt', 1, 'Abrechnung öffnen', 'Gehe zu <span class="ui">Einstellungen</span>, fahre oben auf <span class="ui">Abrechnung &amp; Sicherheit</span> und klicke auf <span class="ui">Abrechnung</span>.'),
+        ('bild', '01-menue.jpg', 'Menü Abrechnung und Sicherheit mit dem Punkt Abrechnung', P((756, 74, 238, 36), (747, 15, 188, 32))),
+        ('schritt', 2, 'Deinen Plan ansehen', 'Links steht dein <b>Abonnement-Plan</b> mit Name und Preis. Darunter siehst du, ob er aktiv ist und seit wann. Den Preis haben wir im Bild unkenntlich gemacht.'),
+        ('bild', '02-plan.jpg', 'Abonnement-Plan mit Status und Startdatum', P((98, 157, 758, 299))),
+        ('schritt', 3, 'Karte für das Abo hinterlegen', 'Klicke rechts bei <b>Zahlungsmethoden</b> auf das Plus. Trage deine Karte ein und klicke auf <span class="ui">Änderungen speichern</span>.'),
+        ('bild', '03-karte.jpg', 'Fenster Methode hinzufügen', P((1016, 640, 232, 48), (764, 304, 481, 287))),
+        ('schritt', 4, 'Rechnungsverlauf ansehen', 'Unten steht der <b>Rechnungsverlauf</b>. Zu jedem Eintrag siehst du Zeitpunkt, Details, Typ und Betrag. In einem neuen Konto ist die Liste noch leer.'),
+        ('bild', '04-rechnungen.jpg', 'Rechnungsverlauf in den Abrechnungseinstellungen', P((98, 490, 1150, 89))),
+        ('html', '''  <h2>Abo oder Wallet: Was steht wo?</h2>
+  <p>Auf der Seite <b>Abrechnung</b> geht es um deinen festen Monats- oder Jahrespreis. Was E-Mails, SMS, Telefon und KI nach Verbrauch kosten, steht im <b>Wallet</b>. Warum das getrennt ist, erklären wir dir unter <a href="../kosten-erklaert/">Warum zahle ich für E-Mails extra?</a>.</p>'''),
+    ],
+    faq=[
+        ('Wo finde ich die Rechnungen, die ich meinen Kunden schreibe?', 'Die stehen im Menü <b>Zahlungen</b> unter <b>Rechnungen</b>. Wie das geht, liest du unter <a href="../rechnung-erstellen/">Rechnung erstellen</a>.'),
+        ('Kann ich mein Abo jederzeit kündigen?', 'Ja, zum Ende des laufenden Abrechnungszeitraums: bei monatlicher Zahlung zum Ende deines Abo-Monats, bei jährlicher Zahlung zum Ende deines Abo-Jahres.'),
+        ('Was kosten die Pläne im Moment?', 'Die aktuellen Preise stehen immer auf <a href="https://condoo.io/preise/">condoo.io/preise</a>.'),
+    ],
+    weiter=[('kosten-erklaert/', 'Passt dazu', 'Warum zahle ich für E-Mails extra?'),
+            ('ausgaben-ansehen/', 'Mehr dazu', 'Ausgaben und Preise ansehen')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)

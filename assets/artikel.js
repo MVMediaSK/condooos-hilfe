@@ -420,6 +420,18 @@ window.HILFE_ARTIKEL = [
     text:'Grundgebühr und Verbrauch einfach erklärt, mit allen Preisen auf einen Blick.',
     stichworte:'kosten preise preisliste preis gebühren gebühr grundgebühr verbrauch extra bezahlen zahlen warum teuer rechnung monatlich guthaben wallet e-mail sms telefon ki whatsapp speicher nutzungskosten tarif plan complete 97 10 euro dollar auto' },
 
+  { url:'kundenportal/', titel:'Kundenportal einrichten', kat:'webseiten', sub:'Portal', reihe:13, dauer:'10 Min.', video:true,
+    text:'Kunden sehen Rechnungen, Angebote, Kurse und Dateien an einem Ort.',
+    stichworte:'kundenportal portal kundenbereich login anmelden magic link einladen einladung dateien teilen rechnungen kunden kundenlogin client portal' },
+
+  { url:'abo-rechnungen/', titel:'Dein Abo und deine Rechnungen', kat:'konto', sub:'Wallet & Abrechnung', reihe:3.7, dauer:'2 Min.', video:true,
+    text:'Plan, Zahlungsmethode und Rechnungsverlauf auf einer Seite.',
+    stichworte:'abo abonnement plan tarif rechnung rechnungen rechnungsverlauf beleg kündigen kündigung abrechnung zahlungsmethode karte' },
+
+  { url:'umzug-highlevel/', titel:'Von HighLevel umziehen', kat:'konto', sub:'Integrationen', reihe:3.2, dauer:'15 Min.', video:true,
+    text:'Kontakte, Pipelines, Unterhaltungen und Workflows mitnehmen.',
+    stichworte:'umzug highlevel gohighlevel ghl umziehen wechseln wechsel importieren import migration konto-importer workflows token' },
+
   { url:'karte-hinterlegen/', titel:'Deine Karte hinterlegen', kat:'konto', sub:'Wallet & Abrechnung', reihe:4, dauer:'2 Min.', video:true,
     text:'Zahlungsmethode speichern, damit alles ohne Unterbrechung läuft.',
     stichworte:'karte kreditkarte zahlungsmethode hinterlegen wallet bezahlen guthaben stripe' },

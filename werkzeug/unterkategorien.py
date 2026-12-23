@@ -64,7 +64,7 @@ UNTER = {
         'Kurse': 'kurs-erstellen',
         'Communitys': 'community-erstellen',
         'Tracking': 'besucher-tracking',
-        'Portal': '',
+        'Portal': 'kundenportal',
     },
     'formulare': {
         'Formulare': 'formular-erstellen formular-gestalten checkout-formular formular-eintraege formulare-verwalten',
@@ -95,8 +95,8 @@ UNTER = {
     'konto': {
         'Überblick': 'einstellungen-ueberblick',
         'Domains': 'domain-verbinden',
-        'Integrationen': 'integrationen',
-        'Wallet & Abrechnung': 'kosten-erklaert karte-hinterlegen wallet-aufladen automatisch-aufladen ausgaben-ansehen',
+        'Integrationen': 'integrationen umzug-highlevel',
+        'Wallet & Abrechnung': 'kosten-erklaert abo-rechnungen karte-hinterlegen wallet-aufladen automatisch-aufladen ausgaben-ansehen',
     },
 }
 ORT = {o: (k, s) for k, u in UNTER.items() for s, l in u.items() for o in l.split()}

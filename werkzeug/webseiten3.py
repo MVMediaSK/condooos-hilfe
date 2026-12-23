@@ -385,6 +385,47 @@ ARTIKEL.append(dict(K,
     weiter=[('globaler-header/', 'Passt dazu', 'Globaler Header mit Navigation'), ('cookie-hinweis/', 'Danach', 'Cookie-Hinweis einrichten')],
 ))
 
+ARTIKEL.append(dict(K,
+    ordner='kundenportal', kurz='Kundenportal',
+    seitentitel='Kundenportal einrichten und Kunden einladen – condooOS',
+    titel='Dein <span>Kundenportal</span> einrichten',
+    beschreibung='So schaltest du in condooOS das Kundenportal ein: Funktionen auswählen, Einladung auf Deutsch, eigene Farbe, Kunden einladen und Dateien teilen.',
+    lead='Im Kundenportal finden deine Kunden ihre Rechnungen, Angebote, Kurse und Dateien an einem Ort. Sie brauchen dafür kein Passwort.',
+    pills=['⏱ ca. 10 Minuten', 'Bereich: Webseiten', 'Für Admins'],
+    inhalt=[
+        ('html', '''  <h2>So melden sich deine Kunden an</h2>
+  <p>Dein Kunde öffnet den Link zum Portal und gibt seine E-Mail-Adresse ein. Er bekommt eine E-Mail mit einem Anmelde-Link, klickt darauf und ist drin. Der Link gilt <b>15 Minuten</b>, danach bleibt dein Kunde <b>30 Tage</b> angemeldet.</p>'''),
+        ('schritt', 1, 'Portal öffnen', f'Gehe zu {ui("Webseiten")} und klicke oben auf {ui("Portal")}.'),
+        ('bild', '01-menue.jpg', 'Menüpunkt Portal bei den Webseiten', P((815, 15, 66, 32))),
+        ('schritt', 2, 'Portal einschalten', 'Schalte rechts bei <b>Portalzugriff</b> den Schalter ein. Danach erscheint der Link zu deinem Portal.'),
+        ('bild', '02-einschalten.jpg', 'Schalter Portalzugriff', P((864, 201, 32, 19))),
+        ('schritt', 3, 'Festlegen, was Kunden sehen', 'Scrolle zu <b>Funktionssichtbarkeit</b>. Hier schaltest du jeden Bereich einzeln ein oder aus, zum Beispiel Rechnungen, Angebote, Support-Tickets, Kurse und Dateien. Am Anfang ist alles eingeschaltet.'),
+        ('bild', '03-funktionen.jpg', 'Schalter für die Bereiche im Kundenportal', P((843, 152, 32, 19), (312, 121, 576, 580))),
+        ('hinweis', 'Schau dir <b>Abrechnungsverwaltung</b> genau an: Damit können Kunden selbst ihre Zahlungsmethoden verwalten und Abos kündigen. Möchtest du das nicht, schalte den Punkt aus.'),
+        ('schritt', 4, 'E-Mail auf Deutsch umstellen', 'Der Text der Anmelde-E-Mail ist am Anfang englisch. Schreibe Betreff und Inhalt auf Deutsch. Den Platzhalter <b>{{magic_link}}</b> musst du stehen lassen, denn dort setzt condooOS den Anmelde-Link ein.'),
+        ('bild', '04-mail.jpg', 'Deutscher Text der Anmelde-E-Mail', P((313, 241, 574, 247))),
+        ('schritt', 5, 'Logo und Farbe wählen', 'Bei <b>Erscheinungsbild</b> lädst du dein Logo hoch und wählst deine Markenfarbe. Die Vorschau zeigt dir sofort, wie es aussieht.'),
+        ('bild', '05-farbe.jpg', 'Markenfarbe mit Vorschau', P((958, 557, 48, 36))),
+        ('schritt', 6, 'Speichern und veröffentlichen', f'Klicke auf {ui("Änderungen speichern")} und danach auf {ui("Veröffentlichen")}. Erst mit dem zweiten Klick geht dein Portal online.'),
+        ('bild', '06-speichern.jpg', 'Knöpfe Veröffentlichen und Änderungen speichern', P((1048, 100, 190, 40), (893, 100, 147, 40))),
+        ('schritt', 7, 'Link weitergeben', f'Klicke auf {ui("Link kopieren")}. Du kannst ihn zum Beispiel auf deine Website setzen oder in deine E-Mails schreiben.'),
+        ('bild', '07-link.jpg', 'Portal-Link kopieren', P((633, 365, 122, 32), (144, 360, 481, 42))),
+        ('schritt', 8, 'Einen Kunden einladen', f'Oder du lädst einen Kunden direkt ein: Öffne ihn unter {ui("Kontakte")} und klappe links {ui("Portal-Zugriff")} auf. Mit {ui("Send Portal Invite")} schickst du ihm die Einladung.'),
+        ('bild', '08-einladen.jpg', 'Einladung zum Portal beim Kontakt', P((96, 573, 180, 36), (82, 366, 209, 257))),
+        ('schritt', 9, 'Dateien teilen', f'Wechsle beim Kontakt zum Reiter {ui("Dateien")} und lade eine Datei hoch. Schalte in der Spalte <b>Kundenportal</b> den Schalter ein. Nur geteilte Dateien sieht dein Kunde.'),
+        ('bild', '09-datei.jpg', 'Schalter für das Teilen einer Datei im Kundenportal', P((844, 540, 25, 15), (650, 74, 85, 28))),
+        ('tipp', 'Probiere es zuerst selbst aus: Lege dich als Kontakt an, lade dich ein und melde dich an. So siehst du genau, was deine Kunden sehen.'),
+    ],
+    faq=[
+        ('Brauchen meine Kunden ein Passwort?', 'Nein. Sie bekommen jedes Mal einen Anmelde-Link per E-Mail. Der Link gilt 15 Minuten.'),
+        ('Kann das Portal unter meiner eigenen Adresse laufen?', 'Ja. Trage bei <b>Portal-Domain</b> zum Beispiel portal.deine-firma.de ein. Wie du eine Domain vorbereitest, steht unter <a href="../domain-verbinden/">Eigene Domain verbinden</a>.'),
+        ('Sieht ein Kunde die Dateien von anderen Kunden?', 'Du teilst jede Datei einzeln direkt bei einem Kontakt. Die Freigabe gilt nur für diesen Kontakt.'),
+        ('Kann ein Kunde die Sprache ändern?', 'Ja. Du legst bei <b>Portalsprache</b> fest, womit das Portal startet. Besucher können dort selbst umschalten.'),
+        ('Ich habe etwas geändert, aber Kunden sehen es nicht.', 'Klicke nach dem Speichern noch einmal auf <b>Veröffentlichen</b>.'),
+    ],
+    weiter=[('domain-verbinden/', 'Passt dazu', 'Eigene Domain verbinden'), ('rechnung-erstellen/', 'Danach', 'Rechnung erstellen')],
+))
+
 if __name__ == '__main__':
     for a in ARTIKEL:
         bauen(a, WURZEL)

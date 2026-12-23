@@ -3,6 +3,7 @@ Neu bauen: python3 werkzeug/konto.py"""
 import os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from vorlage import bauen
+from praxis import P
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 K = dict(kat_id='konto', kat_name='Einstellungen')
@@ -82,7 +83,7 @@ ARTIKEL.append(dict(K,
         ('bild', '02-kommunikation.jpg', 'Reiter Kommunikation mit CRM-Mail, Gmail und Slack', [[28.2, 18.0, 9.6, 3.8], [18.0, 28.6, 25.4, 54.6], [45.0, 28.6, 25.4, 54.6]]),
         ('schritt', 3, 'Einen Dienst verbinden', 'Klicke auf der Karte des Dienstes auf <span class="ui">Verbinden</span>, <span class="ui">Hinzufügen</span> oder <span class="ui">Connect</span>. Meist öffnet sich ein Fenster des Anbieters (z.&nbsp;B. Google), in dem du dich anmeldest und condooOS den Zugriff erlaubst. Bei manchen Diensten trägst du stattdessen einen Schlüssel ein, den du beim Anbieter erzeugst. Karten mit <b>Demnächst</b> sind noch nicht verfügbar.'),
         ('hinweis', 'Verbinde nur Konten, die dir bzw. deiner Firma gehören, und gib dabei nur die Rechte frei, die wirklich nötig sind. Schlüssel und Passwörter teilst du nie per E-Mail oder Chat.'),
-        ('schritt', 4, 'Von HighLevel umziehen', 'Kommst du von HighLevel? Im Reiter <span class="ui">Konto-Importer</span> verbindest du dein altes Konto und holst <b>Kontakte, Pipelines und Konversationen</b> nach condooOS.'),
+        ('schritt', 4, 'Von HighLevel umziehen', 'Kommst du von HighLevel? Im Reiter <span class="ui">Konto-Importer</span> verbindest du dein altes Konto und holst <b>Kontakte, Pipelines, Unterhaltungen und Workflows</b> nach condooOS. Alle Schritte stehen unter <a href="../umzug-highlevel/">Von HighLevel umziehen</a>.'),
         ('bild', '03-importer.jpg', 'Konto-Importer für HighLevel', [[18.0, 28.6, 25.6, 17.4]]),
     ],
     faq=[
@@ -90,6 +91,55 @@ ARTIKEL.append(dict(K,
         ('Wo verbinde ich meinen Google- oder Outlook-Kalender?', 'Das machst du in deinem persönlichen Profil – siehe <a href="../arbeitszeiten-kalender/">Arbeitszeiten &amp; Kalender verbinden</a>.'),
     ],
     weiter=[('einstellungen-ueberblick/', 'Überblick', 'Die Einstellungen im Überblick')],
+))
+
+ARTIKEL.append(dict(K,
+    ordner='umzug-highlevel', kurz='Umzug von HighLevel',
+    seitentitel='Von HighLevel zu condooOS umziehen: Kontakte, Pipelines, Workflows',
+    titel='Von <span>HighLevel</span> umziehen',
+    beschreibung='So holst du Kontakte, Pipelines, Unterhaltungen und Workflows aus HighLevel (GHL) nach condooOS – Schritt für Schritt mit dem Konto-Importer.',
+    lead='Du kommst von HighLevel? Dann musst du nicht bei null anfangen. Mit dem Konto-Importer holst du deine wichtigsten Daten direkt nach condooOS.',
+    pills=['⏱ ca. 15 Minuten', 'Bereich: Einstellungen', 'Für Admins'],
+    inhalt=[
+        ('html', '''  <h2>Was kommt mit?</h2>
+  <p>Der Importer holt <b>Kontakte</b>, <b>Pipelines</b>, <b>Unterhaltungen</b> und <b>Workflows</b>. Alles andere, zum Beispiel Webseiten und Kalender, richtest du in condooOS neu ein.</p>
+  <h2>Vorher: Schlüssel in HighLevel holen</h2>
+  <p>condooOS braucht einen Schlüssel, um deine Daten lesen zu dürfen. Er heißt dort „Private Integration“. HighLevel ist auf Englisch, darum stehen hier die englischen Namen:</p>
+  <ol>
+    <li>Öffne in HighLevel das Unterkonto, das du umziehen willst, und gehe zu <b>Settings</b> › <b>Private Integrations</b>.</li>
+    <li>Klicke auf <b>Create New Integration</b> und gib einen Namen ein, zum Beispiel „Umzug condooOS“.</li>
+    <li>Wähle die Rechte aus, die der Import braucht: das Lesen von Kontakten, Pipelines (dort „Opportunities“) und Unterhaltungen („Conversations“).</li>
+    <li>Kopiere den Schlüssel sofort. HighLevel zeigt ihn dir nur einmal.</li>
+  </ol>'''),
+        ('hinweis', 'Der Schlüssel ist wie ein Passwort zu deinen Kundendaten. Schicke ihn niemandem per E-Mail oder Chat. Nach dem Umzug löschst du ihn in HighLevel wieder.'),
+        ('schritt', 1, 'Konto-Importer öffnen', 'Gehe in condooOS zu <span class="ui">Einstellungen</span> › <span class="ui">Entwickler</span> › <span class="ui">Integrationen</span>. Klicke dann auf den Reiter <span class="ui">Konto-Importer</span>.'),
+        ('bild', '01-menue.jpg', 'Integrationen mit dem Reiter Konto-Importer', P((678, 162, 135, 32), (308, 74, 238, 36))),
+        ('schritt', 2, 'HighLevel auswählen', 'Klicke bei <b>HighLevel (GHL)</b> auf <span class="ui">Connect</span>.'),
+        ('bild', '02-verbinden.jpg', 'Karte HighLevel mit dem Knopf Connect', P((345, 274, 103, 32))),
+        ('schritt', 3, 'Schlüssel eintragen und testen', 'Füge deinen Schlüssel bei <b>Privates Integrationstoken</b> ein. Die <b>Standort-ID</b> ist freiwillig. Du findest sie in der Adresszeile von HighLevel hinter „location/“. Klicke dann auf <span class="ui">Verbindung testen und speichern</span>.'),
+        ('bild', '03-token.jpg', 'Felder für Integrationstoken und Standort-ID', P((768, 183, 473, 40), (768, 261, 473, 40), (768, 317, 473, 32))),
+        ('schritt', 4, 'Daten importieren', 'Klicke auf <span class="ui">Daten jetzt importieren</span>. condooOS holt nun Kontakte, Pipelines und Unterhaltungen. Das läuft im Hintergrund und kann bei vielen Kontakten etwas dauern.'),
+        ('bild', '04-import.jpg', 'Knopf Daten jetzt importieren', P((768, 390, 473, 40))),
+        ('schritt', 5, 'Workflows holen', 'Scrolle zu <b>Workflows importieren</b>. Hier brauchst du einen zweiten Schlüssel, den <b>Session-Token</b>. Am leichtesten bekommst du ihn mit dem kleinen <b>Chrome-Helfer</b>, die Anleitung steht direkt darunter. Füge ihn ein und klicke auf <span class="ui">Workflows importieren</span>.'),
+        ('bild', '05-workflows.jpg', 'Bereich Workflows importieren mit Session-Token', P((768, 326, 473, 40), (768, 232, 473, 40), (768, 515, 473, 44))),
+        ('hinweis', 'Mit dem Session-Token ist man in deinem HighLevel-Konto angemeldet. Füge ihn nur hier ein und gib ihn niemals weiter. condooOS verwendet ihn einmal und speichert ihn nicht.'),
+        ('html', '''  <h2>Danach: in Ruhe prüfen</h2>
+  <ul>
+    <li><b>Kontakte:</b> Stimmt die Anzahl? Öffne ein paar Kontakte und vergleiche sie mit HighLevel.</li>
+    <li><b>Pipelines:</b> Sind alle Phasen da, und liegen die Deals in der richtigen?</li>
+    <li><b>Workflows:</b> Öffne jeden einzeln. Prüfe Absender, Texte und Links, bevor du ihn einschaltest.</li>
+    <li><b>Abmeldungen:</b> Wer sich in HighLevel abgemeldet hat, darf auch hier keine Werbung bekommen. Prüfe das vor dem ersten Newsletter.</li>
+  </ul>
+  <p>Schalte einen Workflow in HighLevel aus, sobald er in condooOS läuft. Sonst bekommen deine Kunden alles doppelt. Kündige HighLevel erst, wenn hier alles funktioniert.</p>'''),
+        ('tipp', '<b>Du möchtest das nicht allein machen?</b> Den ersten Umzugs-Call bekommst du kostenlos: bis zu 30 Minuten, persönlich und auf Deutsch. <a href="https://condoo.io/gohighlevel-alternative/#umzug">Umzugs-Call anfragen</a>'),
+    ],
+    faq=[
+        ('Die Verbindung klappt nicht. Was kann ich tun?', 'Prüfe, ob du den ganzen Schlüssel ohne Leerzeichen kopiert hast und ob du in HighLevel die nötigen Rechte ausgewählt hast. Trage zusätzlich die Standort-ID ein.'),
+        ('Ich finde „Private Integrations“ in HighLevel nicht.', 'Der Punkt ist nur für Nutzer mit den passenden Rechten sichtbar. Laut HighLevel kann es auch sein, dass du ihn dort erst unter „Labs“ einschalten musst.'),
+        ('Kann ich auch nur meine Kontakte mitnehmen?', 'Ja. Exportiere sie in HighLevel als CSV-Datei und folge dann der Anleitung <a href="../kontakte-importieren/">Kontakte importieren</a>.'),
+        ('Könnt ihr den Umzug für mich machen?', 'Ja, auf Wunsch übernehmen wir ihn gegen Bezahlung. Was das in deinem Fall kostet, klären wir im kostenlosen Umzugs-Call.'),
+    ],
+    weiter=[('kontakte-importieren/', 'Passt dazu', 'Kontakte importieren'), ('automatisierung-testen/', 'Danach', 'Automatisierung testen')],
 ))
 
 if __name__ == '__main__':
