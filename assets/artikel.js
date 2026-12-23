@@ -506,6 +506,50 @@ window.HILFE_ARTIKEL = [
     text:'Alle Kanäle im Überblick: was heute geht, was du brauchst und was extra kostet.',
     stichworte:'kanäle channels übersicht welche email sms telefon whatsapp telegram slack live chat instagram facebook messenger api kosten posteingang' },
 
+  { url:'unterhaltungen-ordnen/', titel:'Unterhaltungen ordnen und zuweisen', kat:'posteingang', sub:'Posteingang', reihe:11, dauer:'4 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Zuweisen, Status setzen, zurückstellen und mehrere Nachrichten auf einmal bearbeiten.',
+    stichworte:'unterhaltung zuweisen status offen gelöst geschlossen zurückstellen snooze stern wichtig spam massenaktionen team posteingang aufräumen' },
+
+  { url:'antworten-mit-ki/', titel:'Im Posteingang mit KI antworten', kat:'posteingang', sub:'Posteingang', reihe:12, dauer:'3 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Die KI schlägt eine Antwort vor oder fasst zusammen. Du prüfst und sendest.',
+    stichworte:'ki ai assist antwort vorschlag entwurf zusammenfassen übersetzen künstliche intelligenz schreiben posteingang' },
+
+  { url:'opt-in-listen/', titel:'Opt-in-Listen anlegen und verwalten', kat:'posteingang', sub:'Opt-in-Listen', reihe:13, dauer:'3 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Wer darf welche Nachrichten bekommen? Listen, Abmeldewörter und Nachweise.',
+    stichworte:'opt-in liste einwilligung zustimmung abmelden stop opt-out dsgvo newsletter export nachweis standardliste' },
+
+  { url:'ticket-ueberblick/', titel:'So funktioniert Ticketing', kat:'posteingang', sub:'Ticketing', reihe:14, dauer:'4 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Was ein Ticket ist und auf welchen vier Wegen Anfragen auf deinem Board landen.',
+    stichworte:'ticket ticketing support helpdesk überblick kundenanfrage wie kommen tickets rein board' },
+
+  { url:'ticket-board/', titel:'Dein Ticket-Board einrichten', kat:'posteingang', sub:'Ticketing', reihe:15, dauer:'4 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Phasen anlegen, umbenennen und einfärben: von Neu bis Gelöst.',
+    stichworte:'ticket board phasen stages spalten anlegen umbenennen farbe support einrichten währung' },
+
+  { url:'ticket-anlegen/', titel:'Ein Ticket von Hand anlegen', kat:'posteingang', sub:'Ticketing', reihe:16, dauer:'3 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Nach einem Anruf schnell ein Ticket mit Priorität und Kontakt anlegen.',
+    stichworte:'ticket anlegen erstellen neues ticket priorität kontakt verknüpfen anruf support' },
+
+  { url:'tickets-bearbeiten/', titel:'Tickets bearbeiten und lösen', kat:'posteingang', sub:'Ticketing', reihe:17, dauer:'4 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Karten verschieben, Status ändern, interne Notizen schreiben und abschließen.',
+    stichworte:'ticket bearbeiten verschieben status phase gelöst geschlossen notiz privat intern ziehen' },
+
+  { url:'ticket-tags-felder/', titel:'Ticket-Tags und eigene Felder', kat:'posteingang', sub:'Ticketing', reihe:18, dauer:'4 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Tickets nach Themen sortieren und eigene Angaben festhalten.',
+    stichworte:'ticket tags felder ticketing-tags ticketing-felder eigene felder farbe label pflichtfeld' },
+
+  { url:'tickets-filtern/', titel:'Tickets filtern und sortieren', kat:'posteingang', sub:'Ticketing', reihe:19, dauer:'3 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Nur offene Tickets zeigen, nach Priorität sortieren oder zur Tabelle wechseln.',
+    stichworte:'ticket filter sortieren tabelle offene tickets priorität suche ansicht überblick' },
+
+  { url:'support-formular/', titel:'Support-Formular für deine Kunden', kat:'posteingang', sub:'Ticketing', reihe:20, dauer:'5 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Kunden eröffnen selbst ein Ticket: Texte, Felder, Spam-Schutz und Link.',
+    stichworte:'support formular website widget hilfe knopf ticket kunden selbst eröffnen einbetten code link spam' },
+
+  { url:'tickets-kundenportal/', titel:'Tickets über das Kundenportal', kat:'posteingang', sub:'Ticketing', reihe:21, dauer:'3 Min.', video:true, neu:'2026-12-23T11:05Z',
+    text:'Kunden eröffnen und verfolgen ihre Tickets selbst im Portal.',
+    stichworte:'ticket kundenportal portal support board kunden login verfolgen' },
+
   { url:'sms-kanal/', titel:'SMS-Kanal einrichten und testen', kat:'posteingang', sub:'Kanäle', reihe:5, dauer:'4 Min.', video:true, neu:'2026-12-22T20:17Z',
     text:'SMS-Kanal anlegen, kostenlos testen und die erste SMS schreiben.',
     stichworte:'sms kanal einrichten testleitung test nummer telefonnummer nachricht senden zeichen segment posteingang' },
