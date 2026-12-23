@@ -25,7 +25,7 @@ UNTER = {
         'Schnellaktionen': '',
     },
     'pipelines': {
-        'Pipelines': 'pipeline-anlegen pipeline-einstellungen pipeline-ansichten pipelines-importieren routen-planen',
+        'Pipelines': 'pipeline-anlegen pipeline-einstellungen pipeline-ansichten pipelines-importieren routen-planen aufgaben-board',
         'Deals': 'deal-anlegen deals-bearbeiten',
         'Pipeline-Felder': 'pipeline-felder',
         'Pipeline-Typen': 'pipeline-typen',

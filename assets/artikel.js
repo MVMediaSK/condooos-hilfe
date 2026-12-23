@@ -297,6 +297,9 @@ window.HILFE_ARTIKEL = [
     stichworte:'kalender buchungskalender terminbuchung online buchen terminart buchungsart booking type verfügbarkeit dauer puffer link einbetten veröffentlichen calendly' },
 
   /* Pipelines & Deals */
+  { url:'aufgaben-board/', titel:'Aufgaben-Board einrichten', kat:'pipelines', sub:'Pipelines', reihe:7, dauer:'5 Min.', video:true, neu:'2026-12-23T17:14Z',
+    text:'Zu erledigen, in Arbeit, erledigt: deine Aufgaben auf einen Blick, mit Fälligkeit und Kunde.',
+    stichworte:'aufgaben board todo to-do tasks task aufgabenliste aufgabenverwaltung kanban fällig frist erledigt projekt trello team' },
   { url:'pipeline-einstellungen/', titel:'Pipeline-Einstellungen im Überblick', kat:'pipelines', sub:'Pipelines', reihe:4, dauer:'3 Min.', video:true, neu:'2026-12-23T11:25Z',
     text:'Währung, Startansicht, eigene Status-Namen und wer die Pipeline sehen darf.',
     stichworte:'pipeline einstellungen zahnrad währung euro dollar zugriff rechte rolle standardansicht status umbenennen farbe' },
