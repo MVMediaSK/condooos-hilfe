@@ -114,7 +114,7 @@ def kurzform(s):
 
 
 def kategorien():
-    return dict(re.findall(r"\{ id:'([^']+)',\s*bereich:'[^']+',\s*name:'([^']+)'", open(JS, encoding='utf-8').read()))
+    return dict(re.findall(r"\{ id:'([^']+)',\s*bereich:'[^']+',(?:\s*farbe:'[^']+',)?\s*name:'([^']+)'", open(JS, encoding='utf-8').read()))
 
 
 def krumen(ordner, kat_id, kurz):
