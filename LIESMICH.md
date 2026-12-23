@@ -22,7 +22,7 @@ Lokal ansehen: im Ordner `python3 -m http.server 8772`, dann http://127.0.0.1:87
 - `kontakte-importieren/beispiel-import.csv` – Vorlage zum Herunterladen für Leser.
 - `abdecken.py` – private Daten in Screenshots übermalen: `python3 werkzeug/abdecken.py bild.jpg x0 y0 x1 y1 "Ersatztext"`.
 - Markierungen: `[links, oben, breite, höhe]` in Prozent des 1280×720-Screenshots.
-- In `assets/artikel.js` steuert `reihe` die Reihenfolge innerhalb einer Kategorie; die letzten 6 Einträge erscheinen unter „Neue Anleitungen“.
+- In `assets/artikel.js` steuert `reihe` die Reihenfolge innerhalb einer Kategorie. „Neue Anleitungen“ auf der Startseite zeigt immer die 6 neuesten Videos aus ALLEN Bereichen (Nutzer + White Label), sortiert nach `neu:` (Datum der ersten Veröffentlichung, setzt `werkzeug/neuheiten.py`, läuft in live.sh mit).
 
 ## Preise: täglicher automatischer Abgleich
 - `werkzeug/kosten.py` baut `kosten-erklaert/` aus den Preisen auf https://condoo.io/gebuehren/ (Liste, Rechenbeispiele, Grundgebühr, Guthaben; „im Schnitt 10 €“ in den Wallet-Anleitungen zieht mit). Texte nur dort ändern, nie in der index.html.
