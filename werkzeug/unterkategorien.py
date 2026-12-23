@@ -17,7 +17,7 @@ UNTER = {
         'Ticketing': 'ticket-ueberblick ticket-board ticket-anlegen tickets-bearbeiten ticket-tags-felder tickets-filtern support-formular tickets-kundenportal',
     },
     'crm': {
-        'Kontakte': 'kontakt-anlegen visitenkarte-scannen kontaktliste-anpassen kontaktprofil kontakte-importieren sammelaktionen',
+        'Kontakte': 'kontakt-anlegen visitenkarte-scannen kontaktliste-anpassen kontaktprofil kontakte-importieren sammelaktionen kontakt-loeschen',
         'Kontakttypen': '',
         'Kontaktfelder': 'kontaktfelder-anlegen',
         'Tags': 'tags-vergeben',
@@ -33,7 +33,7 @@ UNTER = {
         'Schnellaktionen': 'schnellaktionen-pipeline',
     },
     'kalender': {
-        'Kalender': 'buchungskalender-erstellen kalender-einbinden kalender-gestalten buchungsregeln termin-erinnerungen',
+        'Kalender': 'buchungskalender-erstellen gruppentermine kalender-einbinden kalender-gestalten buchungsregeln termin-erinnerungen',
         'Buchungen': 'termin-eintragen buchungen-verwalten',
         'Besprechungsräume': 'besprechungsraeume',
     },
@@ -90,7 +90,7 @@ UNTER = {
         'Termine': 'whatsapp-automatisch termin-abgesagt termin-verpasst bewertung-bitten',
         'Verkauf & Zahlungen': 'danke-nach-zahlung zahlungserinnerung warenkorb-erinnerung angebot-nachfassen '
                                'angebot-wird-rechnung deal-faellig',
-        'Kurse & Kundenservice': 'kurszugang-nach-kauf kurszugang-entziehen ticket-geloest',
+        'Kurse & Kundenservice': 'kurszugang-nach-kauf kurszugang-entziehen community-begruessen ticket-geloest',
         'Team & Aufgaben': 'wiederkehrende-aufgaben',
         'Andere Programme': 'webhook-empfangen daten-senden google-sheets slack-nachricht',
     },

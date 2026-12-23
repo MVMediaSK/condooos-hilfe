@@ -253,6 +253,9 @@ window.HILFE_ARTIKEL = [
     stichworte:'signatur signaturen unterschrift unterschreiben vertrag pdf dokument unterzeichner initialen datum e-signatur esign merge feld' },
 
   /* Kalender & Termine */
+  { url:'gruppentermine/', titel:'Gruppentermine und Workshops anbieten', kat:'kalender', sub:'Kalender', reihe:2, dauer:'10 Min.', video:true, neu:'2026-12-23T16:07Z',
+    text:'Mehrere Personen buchen denselben Termin: Plätze begrenzen, feste Zeiten, Warteliste.',
+    stichworte:'gruppentermin gruppenbuchung workshop kurs webinar seminar teilnehmer plätze kapazität slot begrenzt warteliste gruppe mehrere personen termin buchen teilnehmerliste' },
   { url:'kalender-einbinden/', titel:'Kalender teilen & einbinden', kat:'kalender', sub:'Kalender', reihe:3, dauer:'3 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Buchungslink teilen oder den Kalender mit einem Code in die Webseite einbauen.',
     stichworte:'kalender einbinden einbetten code html webseite link teilen buchungslink buchungsseite widget' },
@@ -314,6 +317,9 @@ window.HILFE_ARTIKEL = [
     stichworte:'pipeline anlegen erstellen vertrieb sales phasen stufen spalten umbenennen währung euro kanban board' },
 
   /* CRM & Kontakte */
+  { url:'kontakt-loeschen/', titel:'Kundendaten löschen (DSGVO)', kat:'crm', sub:'Kontakte', reihe:9, dauer:'4 Min.', video:true, neu:'2026-12-23T16:07Z',
+    text:'Ein Kunde will gelöscht werden? Was du vorher prüfst und wie du den Kontakt entfernst.',
+    stichworte:'löschen kontakt entfernen dsgvo datenschutz kundendaten recht auf vergessenwerden löschanfrage daten delete rechnungen aufbewahren' },
   { url:'sammelaktionen/', titel:'Mehrere Kontakte auf einmal bearbeiten', kat:'crm', sub:'Kontakte', reihe:8, dauer:'3 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Mit den Massenaktionen Tags vergeben, Abläufe starten oder Kontakte löschen.',
     stichworte:'massenaktion sammelaktion mehrere kontakte alle auswählen markieren bulk tags vergeben löschen flow automation dialer liste' },
@@ -350,6 +356,9 @@ window.HILFE_ARTIKEL = [
   { url:'firmendaten-hinterlegen/', titel:'Firmendaten hinterlegen', kat:'start', reihe:5, dauer:'5 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Firmenname, Adresse, USt-ID, Währung und Zeitzone eintragen.',
     stichworte:'firma unternehmen firmendaten kontoeinstellungen mein konto adresse ust-id umsatzsteuer mehrwertsteuer steuer währung euro zeitzone sprache datumsformat impressum rechnung' },
+  { url:'passwort-vergessen/', titel:'Passwort vergessen', kat:'start', reihe:3.5, dauer:'2 Min.', video:true, neu:'2026-12-23T16:07Z',
+    text:'Neues Passwort per Link, auch wenn du nicht mehr an dein Postfach kommst.',
+    stichworte:'passwort vergessen zurücksetzen reset neues passwort login anmelden einloggen geht nicht backup e-mail ersatz adresse ausgesperrt' },
   { url:'konto-absichern/', titel:'Dein Konto absichern', kat:'start', reihe:4, dauer:'5 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Passwort ändern, Backup-E-Mail hinterlegen und Zwei-Faktor-Anmeldung einschalten.',
     stichworte:'sicherheit passwort ändern vergessen zwei-faktor 2fa mfa authenticator google authenticator authy qr-code backup e-mail wiederherstellung login schutz' },
@@ -414,6 +423,9 @@ window.HILFE_ARTIKEL = [
     text:'Daten aus Shop, Zapier, Make und anderen Tools empfangen und daraus Kontakte anlegen.',
     stichworte:'webhook eingehend inbound empfangen url zapier make shop schnittstelle api json payload daten übernehmen externes tool verbinden 404 secret bearer' },
 
+  { url:'community-begruessen/', titel:'Neue Community-Mitglieder automatisch begrüßen', kat:'praxis', sub:'Kurse & Kundenservice', reihe:2.5, dauer:'6 Min.', video:true, neu:'2026-12-23T16:07Z',
+    text:'Willkommensbeitrag und persönliche E-Mail für jedes neue Mitglied.',
+    stichworte:'community mitglied begrüßen willkommen beigetreten neu automatisch beitrag post e-mail onboarding member joined' },
   { url:'kurszugang-nach-kauf/', titel:'Kurszugang nach dem Kauf automatisch freischalten', kat:'praxis', sub:'Kurse & Kundenservice', reihe:2, dauer:'5 Min.', video:true, neu:'2026-12-22T17:36Z',
     text:'Käufer bekommen sofort Zugang zu deinem Kurs – über das Produkt oder per Automatisierung mit Zugangs-Mail.',
     stichworte:'kurs kurszugang freischalten kauf käufer zugang mitglied mitgliedschaft automatisch rechnung bezahlt passwort zugangsdaten login zugangs-mail produkt' },
