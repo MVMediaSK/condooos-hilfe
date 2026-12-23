@@ -9,7 +9,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/hilfe.css">
 <script src="assets/hilfe.js"></script>
-<script src="assets/artikel.js?v=62"></script>
+<script src="assets/artikel.js?v=63"></script>
 <style>
 .hero.big .in{max-width:900px;padding:76px 24px 96px;text-align:center}
 .hero.big h1{font-size:56px;margin-bottom:14px}
@@ -19,7 +19,7 @@
 .search input:focus{box-shadow:0 0 0 4px rgba(75,162,227,.45),0 20px 60px rgba(0,0,0,.35)}
 .search .ico{position:absolute;left:20px;top:21px;width:22px;height:22px;color:#697484}
 .search kbd{position:absolute;right:18px;top:19px;font:600 13px var(--font);color:#697484;border:1px solid #d6dde7;border-radius:6px;padding:3px 8px;background:#f5f7fb}
-.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px;font-size:14px;color:#9fb0c8}
+.chips{display:flex;align-items:center;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:18px;font-size:14px;color:#9fb0c8}
 .chips button{font:inherit;color:#dbe4f2;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:4px 13px;cursor:pointer}
 .chips button:hover{background:rgba(255,255,255,.12)}
 .sec{max-width:1120px;margin:0 auto;padding:0 24px}
@@ -51,7 +51,7 @@
 .grid:not(.vier) .cat:first-child b{font-size:28px}
 .grid:not(.vier) .cat:first-child .was{font-size:17px}
 .grid:not(.vier) .cat:first-child em{margin-top:6px}}
-main{background:radial-gradient(760px 620px at 4% 420px,rgba(42,77,209,.13),transparent 70%),radial-gradient(760px 640px at 100% 900px,rgba(85,181,166,.17),transparent 70%),radial-gradient(720px 620px at 0% 1550px,rgba(194,48,92,.10),transparent 70%),radial-gradient(760px 640px at 100% 2200px,rgba(200,97,26,.11),transparent 70%),var(--soft)}
+main{display:flow-root;background:radial-gradient(760px 620px at 4% 420px,rgba(42,77,209,.13),transparent 70%),radial-gradient(760px 640px at 100% 900px,rgba(85,181,166,.17),transparent 70%),radial-gradient(720px 620px at 0% 1550px,rgba(194,48,92,.10),transparent 70%),radial-gradient(760px 640px at 100% 2200px,rgba(200,97,26,.11),transparent 70%),var(--soft)}
 .banner{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:230px;margin-top:20px;padding:30px 36px;border-radius:22px;overflow:hidden;background:#0e1a2b;color:#fff}
 .banner img{position:absolute;right:0;top:0;width:66%;height:100%;object-fit:cover}
 .banner:after{content:"";position:absolute;inset:0;background:linear-gradient(to right,color-mix(in srgb,var(--f) 55%,#0e1a2b) 34%,color-mix(in srgb,var(--f) 40%,transparent) 68%,transparent)}
@@ -201,7 +201,7 @@ function bereich(id){akt=id;
   var ks=K.filter(function(k){return bid(k)===id;}),as=A.filter(function(a){return bid(kat(a.kat))===id;});
   $('bereiche').innerHTML=B.map(function(b){return '<button class="bereich" type="button" data-bereich="'+b.id+'" aria-pressed="'+(b.id===id)+'"><span class="ic">'+svg(b.icon)+'</span><span><b>'+esc(b.name)+'</b><span>'+esc(b.text)+'</span></span></button>';}).join('');
   $('kategorien').innerHTML=ks.map(function(k){var n=as.filter(function(a){return a.kat===k.id;}).length;
-    return '<button class="cat" type="button" data-kat="'+k.id+'" style="--f:'+farbe(k)+'"><span class="foto"><img src="assets/kat/'+k.id+'.webp" alt="" width="760" height="428" loading="lazy"></span><span class="txt"><span class="ic">'+svg(k.icon)+'</span><b>'+esc(k.name)+'</b><span class="was">'+esc(unter(k).length>1?unter(k).join(' · '):k.text)+'</span><em class="'+(n?'':'leer')+'">'+(n?n+(n===1?' Anleitung':' Anleitungen'):'Anleitungen folgen')+'</em></span></button>';}).join('')
+    return '<button class="cat" type="button" data-kat="'+k.id+'" style="--f:'+farbe(k)+'"><span class="foto"><img src="assets/kat/'+k.id+'.webp?v=2" alt="" width="760" height="428" loading="lazy"></span><span class="txt"><span class="ic">'+svg(k.icon)+'</span><b>'+esc(k.name)+'</b><span class="was">'+esc(unter(k).length>1?unter(k).join(' · '):k.text)+'</span><em class="'+(n?'':'leer')+'">'+(n?n+(n===1?' Anleitung':' Anleitungen'):'Anleitungen folgen')+'</em></span></button>';}).join('')
     ||'<div class="empty" style="grid-column:1/-1;margin:0">Hier entstehen gerade die ersten Anleitungen. Schau bald wieder vorbei!</div>';
   $('kategorien').classList.toggle('vier',ks.length===4);
   $('anzahl').textContent=as.length?as.length+(as.length===1?' Anleitung':' Anleitungen')+' · '+as.filter(function(a){return a.video;}).length+' mit Video':'';
@@ -228,7 +228,7 @@ function zeigeKat(weg){var id=weg.split('/')[0],k=kat(id);if(bid(k)!==akt)bereic
     'Für dieses Thema entstehen gerade die ersten Anleitungen. Schau bald wieder vorbei!',
     us.length<2?'':knopf(id,'Alle',l.length,!w)+us.map(function(u){return knopf(id+'/'+kf(u),u,von(u).length,u===w);}).join(''));
   $('erg-titel').classList.add('hidden');$('banner').style.setProperty('--f',farbe(k));$('banner').classList.remove('hidden');
-  $('banner').innerHTML='<img src="assets/kat/'+k.id+'-banner.webp" alt=""><h2>'+esc(k.name)+'</h2><p>'+esc(k.text)+'</p><small>'+l.length+(l.length===1?' Anleitung':' Anleitungen')+'</small>';}
+  $('banner').innerHTML='<img src="assets/kat/'+k.id+'-banner.webp?v=2" alt=""><h2>'+esc(k.name)+'</h2><p>'+esc(k.text)+'</p><small>'+l.length+(l.length===1?' Anleitung':' Anleitungen')+'</small>';}
 function hin(){$('ergebnisse').scrollIntoView();}
 var q=$('q'),t;
 q.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){suche(q.value.trim());history.replaceState(null,'',q.value.trim()?'#suche='+encodeURIComponent(q.value.trim()):adresse());},120);});
