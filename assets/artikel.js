@@ -737,6 +737,9 @@ window.HILFE_ARTIKEL = [
     text:'Interne Absprachen direkt in condooOS, ohne zusätzliches Programm.',
     stichworte:'team chat intern nachrichten kollegen mitarbeiter kanal absprache' },
 
+  { url:'email-signatur/', titel:'E-Mail-Signatur einrichten', kat:'posteingang', sub:'Kanäle', reihe:4.5, dauer:'5 Min.', video:true, neu:'2026-12-23T17:04Z',
+    text:'Name, Telefon und Termin-Link unter jeder E-Mail.',
+    stichworte:'signatur unterschrift fußzeile visitenkarte e-mail mail email logo grüße abschluss html kontaktdaten' },
   { url:'kanal-bearbeiten/', titel:'Kanäle anpassen und ordnen', kat:'posteingang', sub:'Kanäle', reihe:4, dauer:'3 Min.', video:true, neu:'2026-12-22T20:17Z',
     text:'Name, Symbol, Farbe, Zugriff und Reihenfolge deiner Kanäle ändern.',
     stichworte:'kanal bearbeiten umbenennen symbol farbe zugriff benutzer berechtigung reihenfolge sortieren löschen' },
