@@ -173,7 +173,7 @@ ARTIKEL.append(dict(K,
         ('Wo finde ich den Raum zu einer Buchung?', 'In den Buchungsdetails unter <b>Meeting-Link</b> oder über <span class="ui">Meeting beitreten</span>.'),
         ('Kann ich eine eigene Adresse für die Räume nutzen?', 'Oben rechts gibt es <span class="ui">Benutzerdefinierte Domain</span>. Dafür brauchst du eine eigene Domain, siehe <a href="../domain-verbinden/">Eigene Domain verbinden</a>.'),
     ],
-    weiter=[('buchungen-verwalten/', 'Passend dazu', 'Buchungen verwalten')],
+    weiter=[('besprechung-durchfuehren/', 'Als Nächstes', 'Einen Videocall mit Kunden führen'), ('buchungen-verwalten/', 'Passend dazu', 'Buchungen verwalten')],
 ))
 
 if __name__ == '__main__':

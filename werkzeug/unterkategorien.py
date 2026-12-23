@@ -18,7 +18,7 @@ UNTER = {
     },
     'crm': {
         'Kontakte': 'kontakt-anlegen visitenkarte-scannen kontaktliste-anpassen kontaktprofil kontakte-importieren sammelaktionen kontakt-loeschen',
-        'Kontakttypen': '',
+        'Kontakttypen': 'kontakttypen',
         'Kontaktfelder': 'kontaktfelder-anlegen',
         'Tags': 'tags-vergeben',
         'Smart-Listen': 'smart-listen',
@@ -35,7 +35,7 @@ UNTER = {
     'kalender': {
         'Kalender': 'buchungskalender-erstellen gruppentermine termin-bezahlen termin-freigeben kalender-einbinden kalender-gestalten buchungsregeln termin-erinnerungen',
         'Buchungen': 'termin-eintragen buchungen-verwalten',
-        'Besprechungsräume': 'besprechungsraeume',
+        'Besprechungsräume': 'besprechungsraeume besprechung-durchfuehren',
     },
     'zahlungen': {
         'Produkte': 'produkt-anlegen produkte-verwalten',
@@ -65,7 +65,7 @@ UNTER = {
                      'fassung-zurueckholen blog-starten webseiten-ordnen',
         'Funnels': 'funnel-erstellen funnel-mit-ki funnel-seiten-bearbeiten funnel-seite-mit-ki funnel-bestellseite '
                    'split-test funnel-bedingung funnel-simulator funnel-veroeffentlichen',
-        'Webinare': 'webinar-erstellen webinar-live-raum webinar-anmeldeseite webinar-angebot webinar-automatisch',
+        'Webinare': 'webinar-erstellen webinar-live-raum webinar-anmeldeseite webinar-angebot webinar-teilnehmer webinar-automatisch',
         'Mitgliedschaften': 'mitgliederbereich',
         'Kurse': 'kurs-erstellen kurs-lektion-gestalten kurs-fortschritt',
         'Communitys': 'community-erstellen community-premium community-rollen',
