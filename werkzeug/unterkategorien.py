@@ -78,12 +78,12 @@ UNTER = {
         'Signaturen': 'dokumente-unterschreiben',
     },
     'automation': {
-        'Automatisierungen': 'automatisierung-erstellen automatisierung-verlauf automatisierung-ki automatisierung-logik '
+        'Automatisierungen': 'automatisierung-erstellen automatisierung-verlauf automatisierung-ki ki-workflow automatisierung-logik '
                              'automatisierung-testen automatisierungen-verwalten',
         'Flow Maps': 'flow-maps',
     },
     'praxis': {
-        'Anfragen & neue Kontakte': 'anfrage-melden anfrage-zuweisen anfrage-wird-deal anfrage-wird-ticket ki-schreibt-an '
+        'Anfragen & neue Kontakte': 'anfrage-komplett anfrage-melden anfrage-zuweisen anfrage-wird-deal anfrage-wird-ticket ki-schreibt-an '
                                     'freebie-verschicken kunde-oder-neu kunden-begruessen kontakte-bewerten doppelte-kontakte',
         'Nachrichten & Nachfassen': 'email-sequenz-14-tage sms-automatisch sms-antwort nachfassen nachfassen-stoppen '
                                     'anruf-verpasst platzhalter',

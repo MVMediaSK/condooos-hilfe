@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neue Anfrage komplett automatisieren – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Schritt für Schritt: Formular ausgefüllt, sofort Antwort mit Buchungslink, Deal in der Pipeline, Team informiert und nach zwei Tagen eine Erinnerung, falls noch kein Termin steht.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#praxis">Automationen in der Praxis</a> › <a href="../#praxis/anfragen-neue-kontakte">Anfragen &amp; neue Kontakte</a> › Neue Anfrage komplett automatisieren</div>
+  <h1>Neue Anfrage <span>komplett automatisieren</span></h1>
+  <p class="lead">Jemand füllt dein Formular aus. Sofort geht eine Antwort raus, der Deal liegt in der Pipeline und dein Team weiß Bescheid. Bucht die Person zwei Tage lang keinen Termin, wird sie freundlich erinnert. Das baust du einmal, danach läuft es allein.</p>
+  <div class="meta"><span class="pill">⏱ ca. 20 Minuten</span><span class="pill">Bereich: Automatisierungen</span><span class="pill">Für alle Nutzer</span></div>
+</div></section>
+
+<main class="wrap">
+  <div class="video">
+    <video src="anfrage-komplett.mp4" controls preload="metadata" poster="bilder/01-ausloeser.jpg"></video>
+  </div>
+
+  <p><b>Das brauchst du vorher:</b> ein <a href="../formular-erstellen/">Formular</a>, einen <a href="../buchungskalender-erstellen/">Buchungskalender</a> und eine <a href="../pipeline-anlegen/">Pipeline</a>. Wir bauen zwei Automatisierungen: den <b>Hauptablauf</b> und einen kleinen <b>Helfer</b>, der sich merkt, wer schon gebucht hat.</p>
+  <p>Lieber alles in einer Minute bauen lassen? Dann nimm <a href="../ki-workflow/">Kompletten Workflow von der KI bauen lassen</a>. Diese Anleitung hier zeigt dir, was in jedem Schritt passiert.</p>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Auslöser: Formular gesendet</h3>
+    <p>Klicke links auf <span class="ui">Automatisierungen</span>, dann auf <span class="ui">Neue Automatisierung</span> und <span class="ui">Trigger auswählen</span>. Wähle <span class="ui">Formular gesendet</span>. Rechts stellst du dein Formular und eine <b>Opt-in-Liste</b> ein. Klicke auf <span class="ui">Speichern</span>. Der Auslöser ist der Startschuss: Ab hier läuft alles von allein.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/01-ausloeser.jpg" alt="Auslöser Formular gesendet mit Formular und Opt-in-Liste" loading="lazy">
+    <span class="mark" style="left:72.3%;top:35.3%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:48.1%;width:25.9%;height:13.9%"></span>
+    <span class="mark" style="left:85.5%;top:92.2%;width:13.3%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Sofort antworten: E-Mail senden</h3>
+    <p>Klicke links auf den Reiter <span class="ui">Aktionen</span> und auf <span class="ui">E-Mail senden</span>. Wähle bei <b>Opt-in-Liste</b> dieselbe Liste wie im Auslöser. Das ist wichtig: Die E-Mail geht nur an Kontakte, die auf dieser Liste stehen.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/02-email.jpg" alt="Schritt E-Mail senden mit Opt-in-Liste" loading="lazy">
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+    <span class="mark" style="left:72.3%;top:70.3%;width:25.0%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Buchungslink einsetzen</h3>
+    <p>Schreib deinen Text. An der Stelle, an der der Link stehen soll, klickst du auf <span class="ui">Merge-Felder</span>, dann auf <span class="ui">Kalender</span> und auf den Buchungslink deines Kalenders. So findet jeder direkt einen Termin.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/03-link.jpg" alt="Buchungslink des Kalenders als Platzhalter auswählen" loading="lazy">
+    <span class="mark" style="left:75.8%;top:81.0%;width:19.5%;height:4.4%"></span>
+    <span class="mark" style="left:73.8%;top:33.5%;width:23.5%;height:5.3%"></span>
+  </figure>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Text und Betreff prüfen</h3>
+    <p>Der Link steht jetzt als Platzhalter in geschweiften Klammern im Text. Lass ihn genau so stehen, condooOS macht beim Versand die richtige Adresse daraus. Mit <code>{{contact.first_name}}</code> sprichst du die Person mit Vornamen an. Trage noch einen Betreff ein und speichere.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/04-text.jpg" alt="E-Mail-Text mit Platzhalter für Namen und Buchungslink" loading="lazy">
+    <span class="mark" style="left:72.3%;top:53.5%;width:25.0%;height:30.3%"></span>
+    <span class="mark" style="left:72.3%;top:28.5%;width:25.0%;height:5.6%"></span>
+  </figure>
+  <p><b>Zum Kopieren:</b></p>
+  <pre style="background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px 20px;white-space:pre-wrap;font-size:14px;line-height:1.6;margin:18px 0">Hallo {{contact.first_name}},
+
+vielen Dank für deine Anfrage!
+
+Am schnellsten geht es weiter, wenn du dir gleich einen Termin aussuchst:
+[Buchungslink über Merge-Felder einsetzen]
+
+Bis bald
+[Dein Name]</pre>
+  <div class="step"><div class="num">5</div><div>
+    <h3>Deal in die Pipeline legen</h3>
+    <p>Füge <span class="ui">Pipeline-Element erstellen</span> hinzu. Wähle deine Pipeline und die erste Phase. Als Titel nimmst du zum Beispiel <code>Probestunde: {{contact.full_name}}</code>. Dann steht der Name gleich auf der Karte.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/05-deal.jpg" alt="Deal anlegen mit Pipeline, Phase und Titel" loading="lazy">
+    <span class="mark" style="left:72.3%;top:35.3%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:46.9%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:74.7%;width:25.0%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">6</div><div>
+    <h3>Team informieren</h3>
+    <p>Füge <span class="ui">Benachrichtigung senden</span> hinzu. Bei <b>Senden an</b> wählst du „Alle mit Zugang“ oder eine bestimmte Person. Schreib Titel und Nachricht dazu.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/06-team.jpg" alt="Benachrichtigung an alle im Team" loading="lazy">
+    <span class="mark" style="left:72.3%;top:43.1%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:59.2%;width:25.0%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:77.5%;width:25.0%;height:8.9%"></span>
+  </figure>
+  <div class="tipp hinweis"><b>Wichtig:</b> Diese Nachricht erscheint nur <b>in condooOS</b> bei der Glocke. Willst du auch eine E-Mail bekommen, füge einen zweiten Schritt „E-Mail senden“ hinzu, der an den Kontaktinhaber geht. Mehr dazu: <a href="../anfrage-melden/">Team bei neuen Anfragen informieren</a>.</div>
+  <div class="step"><div class="num">7</div><div>
+    <h3>Zwei Tage warten</h3>
+    <p>Wechsle zum Reiter <span class="ui">Logik</span> und füge <span class="ui">Warten</span> hinzu. Trage <b>2</b> ein und wähle <b>Tage</b>. Der Ablauf macht jetzt für diesen einen Kontakt Pause. Andere Anfragen laufen ganz normal weiter.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/07-warten.jpg" alt="Warten-Schritt mit zwei Tagen" loading="lazy">
+    <span class="mark" style="left:72.3%;top:48.1%;width:25.9%;height:5.6%"></span>
+    <span class="mark" style="left:72.3%;top:59.7%;width:25.9%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">8</div><div>
+    <h3>Prüfen: Schon ein Termin gebucht?</h3>
+    <p>Füge aus <span class="ui">Logik</span> eine <span class="ui">Bedingung</span> hinzu. Eine Bedingung ist eine Frage mit zwei Wegen: ja oder nein. Stelle ein: Eigenschaft <b>Tags</b>, Operator <b>Enthält</b>, Wert <b>Erstgespräch gebucht</b>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/08-bedingung.jpg" alt="Bedingung prüft den Tag Erstgespräch gebucht" loading="lazy">
+    <span class="mark" style="left:73.6%;top:73.2%;width:22.3%;height:5.0%"></span>
+    <span class="mark" style="left:73.6%;top:54.3%;width:22.3%;height:5.0%"></span>
+    <span class="mark" style="left:73.6%;top:63.8%;width:22.3%;height:5.0%"></span>
+  </figure>
+  <p><b>Warum ein Tag?</b> Die Bedingung kann nicht direkt nachsehen, ob ein Termin im Kalender steht. Tags kann sie aber lesen. Ein <b>Tag</b> ist wie ein Klebezettel am Kontakt. Deshalb klebt gleich unser kleiner Helfer bei jeder Buchung den Zettel „Erstgespräch gebucht“ an den Kontakt. Der Hauptablauf schaut nach zwei Tagen nur noch: Ist der Zettel da? Gibt es den Tag bei dir noch nicht, legst du ihn vorher unter <a href="../tags-vergeben/">Tags</a> an.</p>
+  <div class="step"><div class="num">9</div><div>
+    <h3>Erinnerung schreiben</h3>
+    <p>Füge noch einmal <span class="ui">E-Mail senden</span> hinzu: eine kurze, freundliche Erinnerung, wieder mit Buchungslink und derselben Opt-in-Liste. Dazu kommt aus <span class="ui">Logik</span> der Schritt <span class="ui">Flow verlassen</span> für alle, die schon gebucht haben.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/09-erinnerung.jpg" alt="Erinnerungs-E-Mail mit Betreff und Text" loading="lazy">
+    <span class="mark" style="left:72.3%;top:56.2%;width:25.0%;height:24.7%"></span>
+    <span class="mark" style="left:72.3%;top:31.2%;width:25.0%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">10</div><div>
+    <h3>Alles verbinden</h3>
+    <p>Ziehe vom Punkt unten an jedem Kasten eine Linie zum nächsten. Bei der Bedingung gibt es zwei Punkte: <b>Wahr</b> (Tag ist da) führt zu „Flow verlassen“, <b>Falsch</b> (Tag fehlt) führt zur Erinnerung. Sind alle Linien da, wird das Prüfzeichen oben grün.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/10-verbinden.jpg" alt="Fertig verbundener Ablauf mit grünem Häkchen" loading="lazy">
+    <span class="mark" style="left:50.4%;top:11.9%;width:24.4%;height:84.2%"></span>
+    <span class="mark" style="left:65.2%;top:1.4%;width:2.8%;height:5.0%"></span>
+  </figure>
+  <div class="step"><div class="num">11</div><div>
+    <h3>Als Entwurf speichern</h3>
+    <p>Klicke oben auf den Pfeil neben dem Speichern-Symbol und auf <span class="ui">Als Entwurf speichern</span>. Der Ablauf ist gesichert, tut aber noch nichts. Gib ihm über den Stift neben dem Namen einen klaren Namen, z.&nbsp;B. „Neue Anfrage Probestunde“.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/11-speichern.jpg" alt="Speichern-Menü mit Als Entwurf speichern" loading="lazy">
+    <span class="mark" style="left:79.7%;top:8.6%;width:18.8%;height:5.3%"></span>
+    <span class="mark" style="left:93.9%;top:1.1%;width:5.2%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">12</div><div>
+    <h3>Der Helfer: Auslöser Termin gebucht</h3>
+    <p>Lege eine zweite, neue Automatisierung an. Auslöser ist <span class="ui">Termin gebucht</span>. Wähle deinen Kalender aus. Bei den Status brauchst du nichts anzuhaken, dann zählt jede Buchung.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/12-buchung.jpg" alt="Auslöser Termin gebucht mit Kalender" loading="lazy">
+    <span class="mark" style="left:72.3%;top:61.2%;width:25.0%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">13</div><div>
+    <h3>Der Helfer: Tag setzen</h3>
+    <p>Füge <span class="ui">Tag hinzufügen</span> hinzu und wähle genau den Tag, den deine Bedingung abfragt, hier „Erstgespräch gebucht“. Verbinde beide Kästen und speichere. Mehr braucht der Helfer nicht.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/13-tag.jpg" alt="Tag Erstgespräch gebucht auswählen" loading="lazy">
+    <span class="mark" style="left:71.8%;top:68.2%;width:17.1%;height:4.4%"></span>
+    <span class="mark" style="left:1.2%;top:38.3%;width:22.4%;height:5.8%"></span>
+  </figure>
+  <div class="step"><div class="num">14</div><div>
+    <h3>Testen, ohne etwas zu verschicken</h3>
+    <p>Öffne wieder den Hauptablauf und klicke oben auf den <b>Glaskolben</b>. Wähle einen Kontakt und klicke auf <span class="ui">Run test</span>. Der Testlauf überspringt die Wartezeit, und <b>es wird nichts verschickt</b>.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/14-test.jpg" alt="Testmodus mit ausgewähltem Kontakt" loading="lazy">
+    <span class="mark" style="left:61.0%;top:43.5%;width:37.4%;height:5.6%"></span>
+  </figure>
+  <div class="step"><div class="num">15</div><div>
+    <h3>Ergebnis lesen und live schalten</h3>
+    <p>Du siehst jeden Schritt und jede E-Mail so, wie sie ankommen würde. <b>Would send</b> heißt: würde verschickt. <b>Skipped</b> heißt: im Test ausgelassen. Stimmt alles, schaltest du <b>beide</b> Automatisierungen über <span class="ui">Save &amp; Publish Live</span> ein.</p>
+  </div></div>
+  <figure>
+    <img src="bilder/15-ergebnis.jpg" alt="Testergebnis mit fertiger Erinnerungs-E-Mail" loading="lazy">
+    <span class="mark" style="left:61.0%;top:70.0%;width:36.6%;height:27.2%"></span>
+  </figure>
+  <div class="tipp"><b>Tipp:</b> Fülle danach dein eigenes Formular einmal selbst aus, mit deiner privaten E-Mail-Adresse. So erlebst du genau das, was deine Interessenten erleben.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Was passiert, wenn ich den Helfer vergesse?</dt>
+    <dd>Dann bekommt niemand den Tag, und auch Leute mit Termin werden erinnert. Deshalb müssen immer beide Automatisierungen live sein.</dd>
+    <dt>Jemand hatte schon früher einen Termin. Wird er noch erinnert?</dt>
+    <dd>Nein, denn der Tag von damals klebt noch am Kontakt. Willst du das ändern, füge im Hauptablauf ganz am Anfang den Schritt <b>Tag entfernen</b> ein.</dd>
+    <dt>Kann ich mehr als eine Erinnerung verschicken?</dt>
+    <dd>Ja. Hänge an die Erinnerung einfach wieder Warten, Bedingung und E-Mail an. Zwei bis drei Erinnerungen reichen völlig.</dd>
+    <dt>Jemand antwortet mir, bekommt aber trotzdem die Erinnerung.</dt>
+    <dd>Baue dazu einen Stopp ein: <a href="../nachfassen-stoppen/">Nachfassen stoppen, wenn jemand antwortet</a>.</dd>
+    <dt>Die E-Mail kommt nicht an.</dt>
+    <dd>Prüfe zuerst die Opt-in-Liste. In jeder E-Mail muss dieselbe Liste stehen wie im Auslöser.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../ki-workflow/"><small>Noch schneller</small><b>Kompletten Workflow von der KI bauen lassen</b></a>
+    <a class="weiter-k" href="../automatisierung-testen/"><small>Passt dazu</small><b>Automatisierung testen</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+  <small class="recht">Irrtümer und Änderungen vorbehalten. Maßgeblich sind die tagesaktuellen Preise auf <a href="https://condoo.io/gebuehren/">condoo.io/gebuehren</a>.</small>
+</div></footer>
+</body>
+</html>

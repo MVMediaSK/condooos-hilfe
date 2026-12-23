@@ -37,7 +37,7 @@ ARTIKEL.append(dict(K,
         ('Kann ich den Ablauf danach noch ändern?', 'Ja. Alles, was die KI baut, sind ganz normale Schritte. Du kannst sie verschieben, löschen, ergänzen oder neu einstellen.'),
         ('Was, wenn mir das Ergebnis nicht gefällt?', 'Klicke auf <span class="ui">Zurücksetzen</span> im Assistenten oder nutze <b>Rückgängig</b> (Strg+Z). Dann formuliere deine Beschreibung genauer.'),
     ],
-    weiter=[('automatisierung-logik/', 'Weiter', 'Bedingungen, Warten und andere Logik-Bausteine')],
+    weiter=[('ki-workflow/', 'Die große Version', 'Kompletten Workflow von der KI bauen lassen'), ('automatisierung-logik/', 'Weiter', 'Bedingungen, Warten und andere Logik-Bausteine')],
 ))
 
 # ---------------------------------------------------------------- Logik

@@ -117,6 +117,9 @@ window.HILFE_ARTIKEL = [
   { url:'automatisierung-ki/', titel:'Automatisierung mit KI erstellen', kat:'automation', sub:'Automatisierungen', reihe:3, dauer:'5 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Ablauf in eigenen Worten beschreiben – der KI-Assistent baut die Schritte.',
     stichworte:'automatisierung ki assistent künstliche intelligenz beschreiben automatisch bauen flow erstellen vorschlag übernehmen erklären' },
+  { url:'ki-workflow/', titel:'Kompletten Workflow von der KI bauen lassen', kat:'automation', sub:'Automatisierungen', reihe:3.5, dauer:'12 Min.', video:true, neu:'2026-12-23T13:52Z',
+    text:'24 Schritte mit E-Mails, SMS und Prüfungen in gut einer Minute. Du passt nur noch an.',
+    stichworte:'ki workflow komplett bauen lassen automatisierung künstliche intelligenz prompt vorlage ablauf interessenten leads nachfassen sms e-mail groß komplex' },
   { url:'automatisierung-logik/', titel:'Bedingungen, Warten & Logik', kat:'automation', sub:'Automatisierungen', reihe:4, dauer:'6 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Wenn/Sonst, Wartezeiten, auf Antwort warten, A/B-Test und weitere Logik-Bausteine.',
     stichworte:'bedingung wenn sonst if else warten verzögerung wartezeit antwort link klick a/b test split zufällig ziel goal ratenbegrenzung mathe verzweigung' },
@@ -441,6 +444,10 @@ window.HILFE_ARTIKEL = [
   { url:'nachfassen-stoppen/', titel:'Nachfassen stoppen, sobald jemand antwortet', kat:'praxis', sub:'Nachrichten & Nachfassen', reihe:13, dauer:'3 Min.', video:true, neu:'2026-12-22T17:59Z',
     text:'Kontakt automatisch aus einem laufenden Ablauf nehmen.',
     stichworte:'stoppen beenden aus flow entfernen sequenz abbrechen antwort customer replied nachfassen' },
+
+  { url:'anfrage-komplett/', titel:'Neue Anfrage komplett automatisieren', kat:'praxis', sub:'Anfragen & neue Kontakte', reihe:13.5, dauer:'20 Min.', video:true, neu:'2026-12-23T13:52Z',
+    text:'Sofort antworten, Deal anlegen, Team informieren und nach zwei Tagen erinnern.',
+    stichworte:'anfrage komplett lead formular antwort buchungslink deal pipeline team erinnerung zwei tage termin gebucht tag bedingung workflow beispiel' },
 
   { url:'anfrage-wird-deal/', titel:'Aus einer Anfrage automatisch einen Deal machen', kat:'praxis', sub:'Anfragen & neue Kontakte', reihe:14, dauer:'4 Min.', video:true, neu:'2026-12-22T18:05Z',
     text:'Neue Anfragen landen von allein als Karte in deiner Pipeline.',

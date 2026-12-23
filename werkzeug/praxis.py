@@ -461,7 +461,7 @@ ARTIKEL.append(dict(K,
         ('Kann ich auch den Wert des Deals eintragen?', 'Ja, im Feld <b>Wert</b> weiter unten im selben Schritt.'),
     ],
     weiter=[('pipeline-anlegen/', 'Vorher', 'Pipeline anlegen'),
-            ('anfrage-melden/', 'Nächster Schritt', 'Team über neue Anfragen informieren')],
+            ('anfrage-komplett/', 'Das ganze Paket', 'Neue Anfrage komplett automatisieren')],
 ))
 
 ARTIKEL.append(dict(K,
