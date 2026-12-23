@@ -43,7 +43,7 @@ ARTIKEL.append(dict(K,
         ('Wie sehe ich meinen Kurs mit den Augen eines Teilnehmers?', 'Klicke im Kurs-Builder oben rechts auf <span class="ui">Vorschau</span> oder in der Kursliste auf das Pfeil-Symbol.'),
         ('Kann ich einen Kurs als Vorlage nutzen?', 'Ja. Mit <b>Duplizieren</b> in der Kursliste legst du eine Kopie an und baust darauf auf.'),
     ],
-    weiter=[('mitgliederbereich/', 'Weiter', 'Einen Mitgliederbereich einrichten')],
+    weiter=[('kurs-lektion-gestalten/', 'Nächster Schritt', 'Lektionen schön gestalten'), ('mitgliederbereich/', 'Danach', 'Mitgliederbereich einrichten')],
 ))
 
 # ---------------------------------------------------------------- Mitgliederbereich
@@ -51,7 +51,7 @@ ARTIKEL.append(dict(K,
     ordner='mitgliederbereich', kurz='Mitgliederbereich',
     seitentitel='Einen Mitgliederbereich in condooOS einrichten – Kurse bündeln, Domain, Design',
     titel='Einen <span>Mitgliederbereich</span> einrichten',
-    beschreibung='So bündelst du in condooOS deine Kurse in einem Mitgliederbereich: Name und Adresse festlegen, Kurse zuordnen, Community verknüpfen, eigene Domain, Zugang, Farben und die Passwort-Mail einstellen.',
+    beschreibung='So bündelst du in condooOS deine Kurse in einem Mitgliederbereich: Name und Adresse festlegen, Kurse zuordnen, Community verknüpfen, eigene Domain, Farben und die Passwort-Mail einstellen.',
     lead='Ein Mitgliederbereich ist das Zuhause deiner Kunden: Hier melden sie sich an und finden alle Kurse, die sie gekauft haben – auf Wunsch unter deiner eigenen Domain und in deinen Farben.',
     pills=['⏱ ca. 6 Minuten', 'Bereich: Webseiten › Mitgliedschaften', 'Für alle Nutzer'],
     inhalt=[
@@ -62,8 +62,8 @@ ARTIKEL.append(dict(K,
         ('schritt', 3, 'Kurse zuordnen', 'Scrolle nach unten zu <b>Kurse auswählen</b>. Unter „Verfügbare Kurse“ klickst du bei jedem Kurs auf <span class="ui">Zur Mitgliedschaft hinzufügen</span>. Er wandert nach oben in „Kurse in dieser Mitgliedschaft“. Mit dem Griff links änderst du die Reihenfolge.'),
         ('bild', '03-kurse.jpg', 'Zugeordneter Kurs, Community-Auswahl und Schalter für die Mobile App', [[67.7, 33.5, 30.1, 8.2], [67.7, 56.9, 30.1, 4.4], [67.7, 71.5, 30.1, 4.9]]),
         ('schritt', 4, 'Community und App', 'Unter <b>Community-Integration</b> verknüpfst du den Bereich mit einer <a href="../community-erstellen/">Community</a> – dann können Mitglieder dort mitdiskutieren. Mit dem Schalter <b>PWA (Mobile App)</b> dürfen Teilnehmer den Bereich wie eine App auf ihrem Handy installieren.'),
-        ('schritt', 5, 'Eigene Domain und Zugang', 'Unter <b>Benutzerdefinierte Domäne</b> trägst du eine eigene Adresse ein, z.&nbsp;B. „kurse.deinefirma.de“, und klickst auf <span class="ui">Link</span>. Darunter steht der <b>CNAME-Eintrag</b>, den du bei deinem Domain-Anbieter einträgst (siehe <a href="../domain-verbinden/">Eigene Domain verbinden</a>). Unter <b>Access &amp; checkout</b> legst du fest, wer beitreten darf: offen für alle, nur nach Freigabe, nur mit Einladung oder nur nach Kauf. Für den Kauf wählst du darunter ein Checkout-Formular.'),
-        ('bild', '04-domain-zugang.jpg', 'Eigene Domain mit CNAME-Eintrag und Auswahl, wer beitreten darf', [[67.7, 35.7, 30.1, 4.4], [67.7, 41.9, 30.1, 19.9], [67.7, 78.8, 30.1, 4.4]]),
+        ('schritt', 5, 'Eigene Domain', 'Unter <b>Benutzerdefinierte Domäne</b> trägst du eine eigene Adresse ein, z.&nbsp;B. „kurse.deinefirma.de“, und klickst auf <span class="ui">Link</span>. Darunter steht der <b>CNAME-Eintrag</b>, den du bei deinem Domain-Anbieter einträgst (siehe <a href="../domain-verbinden/">Eigene Domain verbinden</a>).'),
+        ('bild', '04-domain-zugang.jpg', 'Eigene Domain mit CNAME-Eintrag', [[59.7, 41.5, 32.5, 5.6], [92.8, 41.5, 4.5, 5.6], [61.1, 57.4, 34.8, 9.6]]),
         ('hinweis', 'Die Änderung am Domain-Anbieter kann bis zu 24 Stunden dauern. Die eigene Domain zeigt den Bereich erst, wenn er veröffentlicht ist.'),
         ('schritt', 6, 'Farben und Darstellung', 'Im Reiter <span class="ui">Styling</span> wählst du oben ein fertiges <b>Farbschema</b> (Blau, Grün, Violett, Rosa, Bernstein, Schiefer) und passt danach <b>Designfarbe</b>, <b>Rahmenfarbe</b> und <b>Rahmenbreite</b> an – getrennt für den hellen und den dunklen Modus. Weiter unten stellst du die Anzahl der <b>Spalten</b>, die <b>Schriften</b> und die Breite ein und legst fest, ob Mitglieder alle Kurse sehen oder nur die, auf die sie Zugriff haben.'),
         ('bild', '05-styling.jpg', 'Reiter Styling mit Farbschemas und Farben für den hellen Modus', [[67.7, 30.1, 29.8, 7.5], [67.7, 51.8, 30.1, 4.4]]),
@@ -75,6 +75,8 @@ ARTIKEL.append(dict(K,
     ],
     faq=[
         ('Was ist der Unterschied zwischen Kurs und Mitgliederbereich?', 'Ein Kurs ist ein einzelnes Lernprogramm. Der Mitgliederbereich ist die Seite, auf der deine Kunden sich anmelden und alle ihre Kurse finden.'),
+        ('Wie bekommt jemand Zugang?', 'Am einfachsten über den Kauf: Beim Produkt hakst du im Reiter <b>Zugriff</b> deinen Mitgliederbereich an. Schritt für Schritt steht das unter <a href="../kurszugang-nach-kauf/">Kurszugang nach dem Kauf</a>.'),
+        ('Wo sehe ich meine Mitglieder?', 'Öffne den Bereich mit dem Stift und klicke auf den Reiter <b>Members</b>. Was die Zahlen bedeuten, erklärt <a href="../kurs-fortschritt/">Teilnehmer und Fortschritt</a>.'),
         ('Kann ein Kurs in mehreren Mitgliederbereichen sein?', 'Ja. Du kannst denselben Kurs in mehreren Bereichen zuordnen, z.&nbsp;B. in einem Einsteiger- und einem Komplettpaket.'),
         ('Brauche ich eine eigene Domain?', 'Nein. Ohne eigene Domain ist der Bereich über die Adresse von condooOS erreichbar. Eine eigene Domain wirkt aber professioneller.'),
     ],
@@ -116,9 +118,9 @@ ARTIKEL.append(dict(K,
     faq=[
         ('Brauche ich OBS oder ein anderes Programm?', 'Nein. Über den Host-Raum sendest du direkt aus dem Browser. OBS ist nur nötig, wenn du aufwendige Szenen mit mehreren Kameras willst.'),
         ('Wo sehe ich, wer sich angemeldet hat?', 'In der Webinar-Liste über das Personen-Symbol oder im Reiter Chat unter <b>Registrierungen verwalten</b>.'),
-        ('Kann ich die Aufzeichnung später zeigen?', 'Ja. Schalte im Reiter Stream <b>Replay aufzeichnen</b> ein. Für Wiederholungen ohne Live-Auftritt nimmst du ein automatisiertes Webinar.'),
+        ('Kann ich die Aufzeichnung später zeigen?', 'Ja. Schalte im Reiter Stream <b>Replay aufzeichnen</b> ein. Für Wiederholungen ohne Live-Auftritt nimmst du ein <a href="../webinar-automatisch/">automatisiertes Webinar</a>.'),
     ],
-    weiter=[('community-erstellen/', 'Weiter', 'Eine Community aufbauen')],
+    weiter=[('webinar-anmeldeseite/', 'Nächster Schritt', 'Anmeldeseite gestalten'), ('webinar-angebot/', 'Danach', 'Im Webinar verkaufen')],
 ))
 
 # ---------------------------------------------------------------- Community
@@ -154,9 +156,9 @@ ARTIKEL.append(dict(K,
     faq=[
         ('Wie lade ich Mitglieder ein?', 'Teile den Einladungslink aus dem Widget rechts in der Community oder verknüpfe die Community mit einem Mitgliederbereich.'),
         ('Können Gäste ohne Anmeldung mitlesen?', 'Ja, in Räumen mit dem Datenschutz „Öffentlich“. Private und Premium-Räume sehen nur Mitglieder.'),
-        ('Kann ich eine kostenpflichtige Community anbieten?', 'Ja. Lege eine Stufe an, ordne sie einem Produkt zu und stelle die Räume auf „Premium“. Verkauft wird über ein <a href="../checkout-formular/">Checkout-Formular</a>.'),
+        ('Kann ich eine kostenpflichtige Community anbieten?', 'Ja. Lege eine Stufe an, ordne sie einem Produkt zu und stelle die Räume auf „Premium“. Genau erklärt unter <a href="../community-premium/">Bezahlte Community</a>. Verkauft wird über ein <a href="../checkout-formular/">Checkout-Formular</a>.'),
     ],
-    weiter=[('besucher-tracking/', 'Weiter', 'Besucher und Klicks auswerten')],
+    weiter=[('community-premium/', 'Nächster Schritt', 'Bezahlte Community'), ('community-rollen/', 'Passt dazu', 'Rollen und Moderation')],
 ))
 
 # ---------------------------------------------------------------- Tracking

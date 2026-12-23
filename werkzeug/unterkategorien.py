@@ -64,10 +64,10 @@ UNTER = {
                      'fassung-zurueckholen blog-starten',
         'Funnels': 'funnel-erstellen funnel-mit-ki funnel-seiten-bearbeiten funnel-seite-mit-ki funnel-bestellseite '
                    'split-test funnel-bedingung funnel-simulator funnel-veroeffentlichen',
-        'Webinare': 'webinar-erstellen',
+        'Webinare': 'webinar-erstellen webinar-anmeldeseite webinar-angebot webinar-automatisch',
         'Mitgliedschaften': 'mitgliederbereich',
-        'Kurse': 'kurs-erstellen',
-        'Communitys': 'community-erstellen',
+        'Kurse': 'kurs-erstellen kurs-lektion-gestalten kurs-fortschritt',
+        'Communitys': 'community-erstellen community-premium community-rollen',
         'Tracking': 'besucher-tracking',
         'Portal': 'kundenportal',
     },
