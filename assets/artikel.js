@@ -230,6 +230,12 @@ window.HILFE_ARTIKEL = [
     stichworte:'tracking analyse statistik besucher seitenaufrufe klicks heatmap scrolltiefe auswertung website funnel' },
 
   /* Formulare */
+  { url:'formular-mit-ki/', titel:'Formular mit KI erstellen', kat:'formulare', sub:'Formulare', reihe:1.5, dauer:'6 Min.', video:true, neu:'2026-12-23T16:32Z',
+    text:'Vorlage wählen, von der KI übersetzen lassen und per Satz ergänzen.',
+    stichworte:'formular ki ai künstliche intelligenz erstellen übersetzen deutsch vorlage template angebot anfrage datenschutz kästchen einwilligung' },
+  { url:'kundenumfrage/', titel:'Eine Kundenumfrage erstellen', kat:'formulare', sub:'Formulare', reihe:3.5, dauer:'6 Min.', video:true, neu:'2026-12-23T16:32Z',
+    text:'Umfrage mit Sternen und einer Zusatzfrage nur für unzufriedene Kunden.',
+    stichworte:'umfrage kundenumfrage survey feedback zufriedenheit sterne bewertung befragung rückmeldung nps logik bedingung' },
   { url:'formular-eintraege/', titel:'Formular-Einsendungen ansehen', kat:'formulare', sub:'Formulare', reihe:2, dauer:'2 Min.', video:true, neu:'2026-12-21T23:28Z',
     text:'Sehen, wer dein Formular ausgefüllt hat, und jede Einsendung im Detail öffnen.',
     stichworte:'formular einsendungen submissions einträge antworten anfragen ausgefüllt herunterladen teilweise vollständig' },
@@ -444,6 +450,9 @@ window.HILFE_ARTIKEL = [
   { url:'email-design-mit-ki/', titel:'E-Mail mit KI gestalten', kat:'marketing', sub:'Broadcasts', reihe:8, dauer:'7 Min.', video:true, neu:'2026-12-23T12:56Z',
     text:'Farben, Überschrift und Knopf: fertige Vorlage ohne Programmieren.',
     stichworte:'e-mail design gestalten ki ai vorlage html template email architect newsletter schön farben knopf' },
+  { url:'mediathek/', titel:'Mediathek ordnen und Dateien teilen', kat:'marketing', sub:'Medien', reihe:19, dauer:'5 Min.', video:true, neu:'2026-12-23T16:32Z',
+    text:'Ordner anlegen, Dateien verschieben, umbenennen, filtern und mit Kunden teilen.',
+    stichworte:'mediathek medien dateien bilder fotos ordner verschieben hochladen upload umbenennen filtern teilen öffentlicher link passwort kundenportal pdf' },
   { url:'bilder-mit-ki/', titel:'Bilder mit KI erstellen', kat:'marketing', sub:'Medien', reihe:20, dauer:'4 Min.', video:true, neu:'2026-12-23T12:56Z',
     text:'Bild beschreiben, Format wählen und überall verwenden.',
     stichworte:'bild ki ai erstellen generieren create with ai mediathek medien foto prompt' },

@@ -57,7 +57,7 @@ UNTER = {
         'Tracking-Links': 'tracking-links',
         'Aufnahmen': 'bildschirm-aufnehmen',
         'QR-Codes': 'qr-code-erstellen',
-        'Medien': 'bilder-mit-ki',
+        'Medien': 'mediathek bilder-mit-ki',
     },
     'webseiten': {
         'Webseiten': 'webseite-erstellen webseite-bearbeiten website-mit-ki schriften-farben website-handy popup-erstellen '
@@ -73,7 +73,7 @@ UNTER = {
         'Portal': 'kundenportal',
     },
     'formulare': {
-        'Formulare': 'formular-erstellen formular-gestalten checkout-formular formular-eintraege formulare-verwalten',
+        'Formulare': 'formular-erstellen formular-mit-ki formular-gestalten checkout-formular kundenumfrage formular-eintraege formulare-verwalten',
         'Gespeicherte Formularfelder': 'formularfelder-speichern',
         'Signaturen': 'dokumente-unterschreiben',
     },
