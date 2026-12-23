@@ -9,7 +9,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="assets/hilfe.css">
 <script src="assets/hilfe.js"></script>
-<script src="assets/artikel.js?v=53"></script>
+<script src="assets/artikel.js?v=54"></script>
 <style>
 .hero.big .in{max-width:900px;padding:76px 24px 96px;text-align:center}
 .hero.big h1{font-size:56px;margin-bottom:14px}
@@ -158,8 +158,8 @@ function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&
 function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss');}
 function kat(id){for(var i=0;i<K.length;i++)if(K[i].id===id)return K[i];return {name:'',icon:'doc'};}
 function hl(t,ws){var s=esc(t);ws.forEach(function(w){if(w.length<2)return;s=s.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>');});return s;}
-function karte(a,ws,zusatz){ws=ws||[];var k=kat(a.kat);
-  return '<a class="art" href="'+a.url+'"><span class="ic">'+svg(k.icon)+'</span><span><b>'+hl(a.titel,ws)+'</b><span>'+hl(a.text,ws)+'</span></span><span class="tags">'+(a.video?'<span class="tag vid">▶ Video</span>':'')+(zusatz?'<span class="tag">'+esc(zusatz)+'</span>':'')+'<span class="tag">'+esc(a.sub||k.name)+'</span>'+(a.dauer?'<span class="tag">'+a.dauer+'</span>':'')+'</span></a>';}
+function karte(a,ws){ws=ws||[];var k=kat(a.kat);
+  return '<a class="art" href="'+a.url+'"><span class="ic">'+svg(k.icon)+'</span><span><b>'+hl(a.titel,ws)+'</b><span>'+hl(a.text,ws)+'</span></span><span class="tags">'+(a.video?'<span class="tag vid">▶ Video</span>':'')+'<span class="tag">'+esc(a.sub||k.name)+'</span>'+(a.dauer?'<span class="tag">'+a.dauer+'</span>':'')+'</span></a>';}
 function kf(t){return t.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 // Unterkategorien, zu denen es schon Anleitungen gibt
 function unter(k){return (k.unter||[]).filter(function(u){return A.some(function(a){return a.kat===k.id&&a.sub===u;});});}
@@ -176,12 +176,11 @@ function bereich(id){akt=id;
     return '<button class="cat" type="button" data-kat="'+k.id+'"><span class="ic">'+svg(k.icon)+'</span><span><b>'+esc(k.name)+'</b><span>'+esc(unter(k).length>1?unter(k).join(' · '):k.text)+'</span><em class="'+(n?'':'leer')+'">'+(n?n+(n===1?' Anleitung':' Anleitungen'):'Anleitungen folgen')+'</em></span></button>';}).join('')
     ||'<div class="empty" style="grid-column:1/-1;margin:0">Hier entstehen gerade die ersten Anleitungen. Schau bald wieder vorbei!</div>';
   $('anzahl').textContent=as.length?as.length+(as.length===1?' Anleitung':' Anleitungen')+' · '+as.filter(function(a){return a.video;}).length+' mit Video':'';
-}
+  // Neue Anleitungen: die 6 zuletzt veröffentlichten Videos des Bereichs, quer durch alle Kategorien (Datum setzt werkzeug/neuheiten.py)
+  var neu=as.map(function(a,i){return{a:a,i:i,d:a.neu||''};}).filter(function(x){return x.d;}).sort(function(x,y){return x.d<y.d?1:x.d>y.d?-1:y.i-x.i;}).slice(0,6);
+  $('neu').innerHTML=neu.map(function(x){return karte(x.a);}).join('');
+  $('neu-titel').classList.toggle('hidden',!neu.length);}
 bereich(akt);
-// Neue Anleitungen: immer die 6 zuletzt veröffentlichten Videos, unabhängig vom gewählten Bereich (Datum setzt werkzeug/neuheiten.py)
-$('neu').innerHTML=A.map(function(a,i){return{a:a,i:i,d:a.neu||''};}).filter(function(x){return x.d;})
-  .sort(function(x,y){return x.d<y.d?1:x.d>y.d?-1:y.i-x.i;}).slice(0,6)
-  .map(function(x){var b=bid(kat(x.a.kat));return karte(x.a,[],b===B[0].id?'':(B.filter(function(y){return y.id===b;})[0]||{}).name);}).join('');
 function zeige(titel,liste,leer,filter){$('erg-filter').innerHTML=filter||'';$('home').classList.add('hidden');$('ergebnisse').classList.remove('hidden');$('erg-titel').textContent=titel;
   $('erg-liste').innerHTML=liste||'<div class="empty">'+leer+'</div>';}
 function home(){$('home').classList.remove('hidden');$('ergebnisse').classList.add('hidden');}

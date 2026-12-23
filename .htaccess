@@ -2,3 +2,10 @@
 RedirectMatch 404 ^/(werkzeug|\.git)(/|$)
 RedirectMatch 404 ^/LIESMICH\.md$
 Options -Indexes
+
+# Seiten immer auf neue Fassung prüfen (sonst zeigt der Browser evtl. eine alte Startseite)
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
