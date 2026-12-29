@@ -1,8 +1,9 @@
-"""Kategorie „Sites“ – Hilfe bei Problemen im Seiten-Editor (reine Text-Anleitungen, ohne Video).
+"""Kategorie „Sites“ – Hilfe bei Problemen im Seiten-Editor (Anleitungen mit Bildern, ohne Video).
 Neu bauen: python3 werkzeug/site_fehler.py"""
 import html, os, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from vorlage import bauen
+from praxis import P
 
 WURZEL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 K = dict(kat_id='webseiten', kat_name='Sites')
@@ -23,9 +24,9 @@ ARTIKEL.append(dict(K,
     <li>Die Seite wurde außerhalb von condooOS erstellt, zum Beispiel mit condooPage, Claude oder ChatGPT, und als Code eingefügt.</li>
     <li>Im Editor siehst du nur einen Teil, oft nur den Kopf der Seite. Darunter ist alles leer.</li>
     <li>Fährst du mit der Maus über die leere Fläche, erscheinen Rahmen um unsichtbare Blöcke.</li>
-  </ul>
-
-  <h2>Warum passiert das?</h2>
+  </ul>'''),
+        ('bild', '01-unsichtbar.jpg', 'Seite im Editor: Nur der Kopf ist zu sehen, darunter erscheint beim Drüberfahren ein leerer Rahmen', P((190, 212, 935, 90))),
+        ('html', '''  <h2>Warum passiert das?</h2>
   <p>Viele Seiten blenden ihre Blöcke erst beim Scrollen sanft ein. Dafür sind zwei Teile nötig:</p>
   <ul>
     <li><b>Das CSS</b> macht die Blöcke am Anfang durchsichtig.</li>
@@ -35,9 +36,12 @@ ARTIKEL.append(dict(K,
 
   <h2>So machst du die Elemente sichtbar</h2>'''),
         ('schritt', 1, 'Code-Editor öffnen', f'Öffne deine Seite im Editor und klicke oben in der Leiste auf {ui("Code-Editor")}. Fahre mit der Maus über die Symbole, dann siehst du ihre Namen.'),
+        ('bild', '02-code-editor.jpg', 'Symbol Code-Editor in der oberen Leiste', P((807, 5, 37, 37))),
         ('schritt', 2, 'Reiter CSS wählen', f'Klicke im Code-Editor auf den Reiter {ui("CSS")}. Lass alles stehen, was dort schon steht, und setze den Cursor ganz ans Ende.'),
         ('schritt', 3, 'Passenden Code einfügen', 'Welcher Code passt, hängt davon ab, womit die Seite erstellt wurde. Beide Fassungen stehen gleich darunter. Füge deine in einer neuen Zeile am Ende ein.'),
-        ('schritt', 4, 'Änderungen übernehmen', f'Klicke auf {ui("Änderungen übernehmen")}. Die Blöcke sind jetzt im Editor zu sehen, und du kannst sie bearbeiten. Speichere danach die Seite.'),
+        ('bild', '03-css.jpg', 'Reiter CSS mit dem eingefügten Code am Ende und dem Knopf Änderungen übernehmen', P((36, 402, 420, 107), (370, 97, 43, 28), (1053, 37, 186, 32))),
+        ('schritt', 4, 'Änderungen übernehmen', f'Klicke auf {ui("Änderungen übernehmen")}. Die Blöcke sind jetzt im Editor zu sehen, und du kannst sie bearbeiten. Klicke danach oben rechts auf das Speichern-Symbol.'),
+        ('bild', '04-sichtbar.jpg', 'Dieselbe Seite im Editor, jetzt sind alle Blöcke zu sehen', P((190, 205, 935, 427), (1047, 5, 37, 37))),
         ('html', '''  <h2>Fassung A: Seite aus condooPage</h2>
   <p>Diesen Code kannst du ohne Änderung übernehmen:</p>'''),
         code('''/* Nur im Editor: animierte Blöcke immer anzeigen */
