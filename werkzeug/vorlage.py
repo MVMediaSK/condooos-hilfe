@@ -2,7 +2,7 @@
 Ein Artikel = dict mit ordner, titel (HTML, <span> = Verlaufstext), seitentitel, beschreibung, lead,
 kat_id, kat_name, kurz (Brotkrumen), pills, video (Dateiname oder None), inhalt (Liste von Blöcken), faq."""
 import html, os
-from unterkategorien import krumen
+from unterkategorien import krumen, mit_knopf
 
 KOPF = '''<!DOCTYPE html>
 <html lang="de">
@@ -13,8 +13,8 @@ KOPF = '''<!DOCTYPE html>
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 <meta name="description" content="{beschreibung}">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="../assets/hilfe.css">
-<script src="../assets/hilfe.js"></script>
+<link rel="stylesheet" href="../assets/hilfe.css?v=2">
+<script src="../assets/hilfe.js?v=2"></script>
 </head>
 <body>
 <header class="top"><div class="in">
@@ -102,5 +102,5 @@ def bauen(a, wurzel):
     ziel = os.path.join(wurzel, a['ordner'], 'index.html')
     os.makedirs(os.path.dirname(ziel), exist_ok=True)
     with open(ziel, 'w', encoding='utf-8') as f:
-        f.write(out + FUSS)
+        f.write(mit_knopf(out + FUSS, a['ordner'], a['kat_id']))
     print('geschrieben', a['ordner'])

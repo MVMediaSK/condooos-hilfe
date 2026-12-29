@@ -7,9 +7,9 @@
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <meta name="description" content="Das Hilfe-Center von condooOS: Schritt-für-Schritt-Anleitungen mit Bildern und kurzen Videos zu CRM, E-Mails, Webseiten, Automatisierungen und mehr.">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="assets/hilfe.css">
-<script src="assets/hilfe.js"></script>
-<script src="assets/artikel.js?v=88"></script>
+<link rel="stylesheet" href="assets/hilfe.css?v=2">
+<script src="assets/hilfe.js?v=2"></script>
+<script src="assets/artikel.js?v=89"></script>
 <style>
 .hero.big .in{max-width:900px;padding:76px 24px 96px;text-align:center}
 .hero.big h1{font-size:56px;margin-bottom:14px}
@@ -238,7 +238,7 @@ document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeE
 document.addEventListener('click',function(e){var c=e.target.closest('[data-kat]'),p=e.target.closest('[data-q]'),h=e.target.closest('[data-home]');
   if(c){var f=c.closest('.filter');zeigeKat(c.dataset.kat);history.replaceState(null,'','#'+c.dataset.kat);if(f){var n=$('erg-filter').querySelector('[data-kat="'+c.dataset.kat+'"]');if(n)n.focus({preventScroll:true});}else hin();}
   if(e.target.closest('[data-bereich]')){bereich(e.target.closest('[data-bereich]').dataset.bereich);history.replaceState(null,'',adresse());}
-  if(p){q.value=p.dataset.q;suche(p.dataset.q);}
+  if(p){q.value=p.dataset.q;suche(p.dataset.q);history.replaceState(null,'','#suche='+encodeURIComponent(p.dataset.q));}
   if(h){q.value='';home();history.replaceState(null,'',adresse());}});
 // Direktlinks: #crm oder #suche=...
 var hsh=decodeURIComponent(location.hash.slice(1));

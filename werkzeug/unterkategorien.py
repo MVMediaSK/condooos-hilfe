@@ -156,6 +156,21 @@ def krumen(ordner, kat_id, kurz):
     return t + kurz
 
 
+def zurueck(ordner, kat_id, ort):
+    """Knopf „Zurück zur Übersicht“, ort = 'oben' (über den Brotkrumen) oder 'unten' (am Ende des Artikels).
+    Das Ziel ist die Unterkategorie. Kam man direkt von der Übersicht, springt hilfe.js an genau diese Stelle zurück."""
+    kat, sub = ORT.get(ordner, (kat_id, None))
+    ziel = f'../#{kat}' + (f'/{kurzform(sub)}' if sub and sub != kategorien()[kat] else '')
+    return f'  <a class="zurueck {ort}" href="{ziel}">← Zurück zur Übersicht</a>\n'
+
+
+def mit_knopf(t, ordner, kat_id):
+    """Setzt beide Knöpfe in eine fertige Seite (vorhandene werden ersetzt)."""
+    t = re.sub(r' *<a class="zurueck [^\n]*\n', '', t)
+    t = re.sub(r' *<div class="crumbs">', lambda m: zurueck(ordner, kat_id, 'oben') + m.group(0), t, count=1)
+    return t.replace('</main>', zurueck(ordner, kat_id, 'unten') + '</main>', 1)
+
+
 def main():
     s = open(JS, encoding='utf-8').read()
     ohne = []
@@ -179,6 +194,7 @@ def main():
         m = re.search(r'<div class="crumbs">(.*?)</div>', t)
         kurz = m.group(1).split(' › ')[-1]
         x = t.replace(m.group(0), f'<div class="crumbs">{krumen(o, kat, kurz)}</div>')
+        x = mit_knopf(x, o, kat)
         if x != t:
             open(p, 'w', encoding='utf-8').write(x)
             n += 1
