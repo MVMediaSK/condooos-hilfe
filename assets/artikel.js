@@ -270,7 +270,7 @@ window.HILFE_ARTIKEL = [
   { url:'community-rollen/', titel:'Rollen und Moderation in der Community', kat:'webseiten', sub:'Communitys', reihe:37, dauer:'5 Min.', video:true, neu:'2026-12-23T12:34Z',
     text:'Wer darf was? Und was tun mit gemeldeten Beiträgen?',
     stichworte:'community rollen rechte moderator admin moderation gemeldet beitrag löschen ausblenden' },
-  { url:'elemente-unsichtbar/', titel:'Elemente im Seiten-Editor sind unsichtbar', kat:'webseiten', sub:'Webseiten', reihe:15, dauer:'5 Min.',
+  { url:'elemente-unsichtbar/', titel:'Elemente im Seiten-Editor sind unsichtbar', kat:'webseiten', sub:'Webseiten', reihe:15, dauer:'5 Min.', neu:'2026-12-29T12:14Z',
     text:'Eingefügte Seite wirkt im Editor leer? So machst du durchsichtige Blöcke sichtbar.',
     stichworte:'transparent durchsichtig unsichtbar nicht sichtbar leer leere seite sitebuilder site builder seitenbuilder editor elemente blöcke verschwunden weg opacity animation css javascript js custom code body eingefügt extern condoopage claude chatgpt html import' },
   { url:'webseiten-ordnen/', titel:'Webseiten in Ordnern sortieren', kat:'webseiten', sub:'Webseiten', reihe:14, dauer:'3 Min.', video:true, neu:'2026-12-23T12:56Z',

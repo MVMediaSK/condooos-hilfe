@@ -1,4 +1,4 @@
-"""Trägt in assets/artikel.js ein, wann das Video eines Artikels zum ersten Mal online ging (neu:'2026-12-23T09:40Z').
+"""Trägt in assets/artikel.js ein, wann ein Artikel (bzw. sein Video) zum ersten Mal online ging (neu:'2026-12-23T09:40Z').
 Die Startseite zeigt danach unter „Neue Anleitungen“ die sechs neuesten, egal aus welchem Bereich.
 Läuft automatisch in live.sh. Ein vorhandenes Datum bleibt stehen, auch wenn ein Video später neu gerendert wird."""
 import os, re, subprocess
@@ -31,6 +31,9 @@ def main():
         m = re.match(r"\s*\{ url:'([^']+)/'", z)
         if m and 'video:true' in z and " neu:'" not in z:
             zeilen[i] = z.replace('video:true', "video:true, neu:'%s'" % form(wann.get(m.group(1), jetzt)), 1)
+            n += 1
+        elif m and " neu:'" not in z and re.search(r"dauer:'[^']*'", z):      # reine Text-Anleitung ohne Video
+            zeilen[i] = re.sub(r"(dauer:'[^']*')", lambda x: x.group(1) + ", neu:'%s'" % form(jetzt), z, count=1)
             n += 1
     open(JS, 'w', encoding='utf-8').write('\n'.join(zeilen))
     print('neuheiten:', n, 'Datum eingetragen')
