@@ -63,7 +63,7 @@ UNTER = {
     'webseiten': {
         'Webseiten': 'webseite-erstellen webseite-bearbeiten website-mit-ki schriften-farben website-handy popup-erstellen '
                      'cookie-hinweis formular-einbauen bilder-austauschen menue-unterseiten globaler-header globale-fusszeile seite-google seitenvorlage '
-                     'fassung-zurueckholen blog-starten webseiten-ordnen',
+                     'fassung-zurueckholen blog-starten webseiten-ordnen elemente-unsichtbar',
         'Funnels': 'funnel-erstellen funnel-mit-ki funnel-seiten-bearbeiten funnel-seite-mit-ki funnel-bestellseite '
                    'split-test funnel-bedingung funnel-simulator funnel-veroeffentlichen',
         'Webinare': 'webinar-erstellen webinar-live-raum webinar-anmeldeseite webinar-angebot webinar-teilnehmer webinar-automatisch',

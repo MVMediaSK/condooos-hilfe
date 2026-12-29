@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elemente im Seiten-Editor sind transparent und nicht sichtbar – condooOS – condooOS Hilfe</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+<meta name="description" content="Deine Seite ist im condooOS-Editor fast leer, obwohl alle Blöcke da sind? So machst du durchsichtige Elemente mit ein paar Zeilen CSS wieder sichtbar.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="../assets/hilfe.css">
+<script src="../assets/hilfe.js"></script>
+</head>
+<body>
+<header class="top"><div class="in">
+  <a href="../"><img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS"></a>
+  <span class="label">Hilfe-Center</span>
+  <button class="mode" type="button" aria-label="Hell oder dunkel umschalten" title="Hell / Dunkel">
+    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
+  <a class="btn" href="https://app.condoo.io">Zu condooOS</a>
+</div></header>
+
+<section class="hero"><div class="in">
+  <div class="crumbs"><a href="../">Hilfe-Center</a> › <a href="../#webseiten">Sites</a> › <a href="../#webseiten/webseiten">Webseiten</a> › Elemente sind unsichtbar</div>
+  <h1>Elemente im Seiten-Editor sind <span>transparent und nicht sichtbar</span></h1>
+  <p class="lead">Du hast eine fertige Seite eingefügt, und im Editor ist sie fast leer. Fährst du mit der Maus darüber, erscheinen aber Rahmen. Keine Sorge: Es ist alles da, die Elemente sind nur durchsichtig. Mit ein paar Zeilen CSS siehst du sie wieder.</p>
+  <div class="meta"><span class="pill">⏱ ca. 5 Minuten</span><span class="pill">Bereich: Sites</span><span class="pill">Für extern erstellte Seiten</span></div>
+</div></section>
+
+<main class="wrap">
+  <h2>Woran du das Problem erkennst</h2>
+  <ul>
+    <li>Die Seite wurde außerhalb von condooOS erstellt, zum Beispiel mit condooPage, Claude oder ChatGPT, und als Code eingefügt.</li>
+    <li>Im Editor siehst du nur einen Teil, oft nur den Kopf der Seite. Darunter ist alles leer.</li>
+    <li>Fährst du mit der Maus über die leere Fläche, erscheinen Rahmen um unsichtbare Blöcke.</li>
+  </ul>
+
+  <h2>Warum passiert das?</h2>
+  <p>Viele Seiten blenden ihre Blöcke erst beim Scrollen sanft ein. Dafür sind zwei Teile nötig:</p>
+  <ul>
+    <li><b>Das CSS</b> macht die Blöcke am Anfang durchsichtig.</li>
+    <li><b>Ein kleines JavaScript</b> macht sie sichtbar, sobald man zu ihnen scrollt.</li>
+  </ul>
+  <p>Im Editor läuft dieses JavaScript nicht. Deshalb bleiben die Blöcke dort durchsichtig. Die Lösung ist eine kleine CSS-Regel, die <b>nur im Editor</b> gilt und dort alles anzeigt. Auf deiner veröffentlichten Seite bleibt die Animation erhalten.</p>
+
+  <h2>So machst du die Elemente sichtbar</h2>
+  <div class="step"><div class="num">1</div><div>
+    <h3>Code-Editor öffnen</h3>
+    <p>Öffne deine Seite im Editor und klicke oben in der Leiste auf <span class="ui">Code-Editor</span>. Fahre mit der Maus über die Symbole, dann siehst du ihre Namen.</p>
+  </div></div>
+  <div class="step"><div class="num">2</div><div>
+    <h3>Reiter CSS wählen</h3>
+    <p>Klicke im Code-Editor auf den Reiter <span class="ui">CSS</span>. Lass alles stehen, was dort schon steht, und setze den Cursor ganz ans Ende.</p>
+  </div></div>
+  <div class="step"><div class="num">3</div><div>
+    <h3>Passenden Code einfügen</h3>
+    <p>Welcher Code passt, hängt davon ab, womit die Seite erstellt wurde. Beide Fassungen stehen gleich darunter. Füge deine in einer neuen Zeile am Ende ein.</p>
+  </div></div>
+  <div class="step"><div class="num">4</div><div>
+    <h3>Änderungen übernehmen</h3>
+    <p>Klicke auf <span class="ui">Änderungen übernehmen</span>. Die Blöcke sind jetzt im Editor zu sehen, und du kannst sie bearbeiten. Speichere danach die Seite.</p>
+  </div></div>
+  <h2>Fassung A: Seite aus condooPage</h2>
+  <p>Diesen Code kannst du ohne Änderung übernehmen:</p>
+  <p><b>Zum Kopieren:</b></p>
+  <pre style="background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px 20px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.6;margin:18px 0">/* Nur im Editor: animierte Blöcke immer anzeigen */
+.cs .cs-anim[data-gjs-type]:not(.cs-anim-reihe),
+.cs .cs-anim-reihe &gt; [data-gjs-type] {
+  opacity: 1 !important;
+  transform: none !important;
+  filter: none !important;
+}</pre>
+  <h2>Fassung B: Seite von Claude, ChatGPT oder einem anderen Programm</h2>
+  <p>Hier heißen die animierten Blöcke auf jeder Seite anders. Du brauchst also zuerst ihren Namen, die sogenannte <b>Klasse</b>. So findest du ihn:</p>
+  <ol>
+    <li>Suche im Reiter <span class="ui">CSS</span> nach <code>opacity: 0</code> oder <code>opacity:0</code>.</li>
+    <li>Schau, was direkt vor der geschweiften Klammer steht. Bei <code>.fade-in { opacity: 0; … }</code> ist der Name <code>.fade-in</code>. Andere häufige Namen sind <code>.reveal</code> oder <code>.animate</code>.</li>
+    <li>Ersetze im folgenden Code <code>.fade-in</code> durch deinen Namen. Der Punkt davor gehört dazu.</li>
+  </ol>
+  <p><b>Zum Kopieren:</b></p>
+  <pre style="background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px 20px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.6;margin:18px 0">/* Nur im Editor: animierte Blöcke immer anzeigen */
+[data-gjs-type].fade-in {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+  filter: none !important;
+}</pre>
+  <div class="tipp hinweis"><b>Wichtig:</b> Nicht jedes <code>opacity: 0</code> gehört zu einer Einblendung. Auch Menüs, die erst beim Klicken aufgehen, sind so versteckt. Trage nur die Klasse ein, die an den unsichtbaren Blöcken hängt.</div>
+  <h2>Du findest den Namen nicht? Lass die KI suchen</h2>
+  <p>Gib der KI, die deine Seite erstellt hat, diesen Auftrag. Hast du den Chat nicht mehr, kopiere den Code deiner Seite dazu.</p>
+  <p><b>Zum Kopieren:</b></p>
+  <pre style="background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:18px 20px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.6;margin:18px 0">Ich habe diese Seite in den Editor von condooOS eingefügt (er basiert auf GrapesJS). Dort läuft das JavaScript der Seite nicht. Deshalb bleiben alle Blöcke unsichtbar, die erst beim Scrollen eingeblendet werden.
+
+Schreibe mir eine CSS-Regel, die ich ans Ende meines CSS setze:
+- Sie gilt nur im Editor. Dort hat jedes Element das Attribut data-gjs-type.
+- Sie zeigt alle Blöcke an, die am Anfang per CSS versteckt sind (opacity, visibility, transform, filter), jeweils mit !important.
+- Menüs, Popups und andere Teile, die erst beim Klicken aufgehen, bleiben versteckt.
+- Auf der veröffentlichten Seite bleibt die Animation unverändert.
+
+Gib mir nur das fertige CSS.</pre>
+  <div class="tipp"><b>Tipp:</b> Lässt du eine neue Seite von einer KI erstellen, schreibe gleich dazu: „Verzichte auf Einblend-Animationen beim Scrollen.“ Dann tritt das Problem gar nicht erst auf.</div>
+
+  <h2>Häufige Fragen</h2>
+  <dl class="faq">
+    <dt>Sehen meine Besucher die Seite auch leer?</dt>
+    <dd>Normalerweise nicht, denn auf der veröffentlichten Seite läuft das JavaScript. Öffne sie zur Sicherheit einmal im Browser und scrolle ganz nach unten. Fehlen dort auch Blöcke, wurde das JavaScript wahrscheinlich nicht mit eingefügt. Es gehört im Code-Editor in den Reiter <span class="ui">JS</span>.</dd>
+    <dt>Geht dadurch meine Animation verloren?</dt>
+    <dd>Nein. Die Regel gilt nur für Elemente mit der Kennung <code>data-gjs-type</code>, und die gibt es nur im Editor. Beim Veröffentlichen fällt sie weg, und deine Blöcke blenden wie gewohnt ein.</dd>
+    <dt>Ich habe den Code eingefügt, aber es ist immer noch alles leer.</dt>
+    <dd>Prüfe drei Dinge: Steht der Code ganz am Ende im Reiter <span class="ui">CSS</span>? Hast du auf <span class="ui">Änderungen übernehmen</span> geklickt? Und stimmt bei Fassung B der Name der Klasse genau, mit dem Punkt davor?</dd>
+    <dt>Muss ich das auf jeder Seite machen?</dt>
+    <dd>Ja, auf jeder eingefügten Seite, bei der Blöcke unsichtbar sind. Überträgst du eine Seite später noch einmal neu, wird ihr CSS ersetzt. Dann fügst du den Code wieder ein.</dd>
+    <dt>Betrifft das auch Seiten, die ich direkt in condooOS baue?</dt>
+    <dd>Nein, hier geht es um Seiten, die außerhalb erstellt und als Code eingefügt wurden.</dd>
+  </dl>
+
+  <h2>Wie geht es weiter?</h2>
+  <div class="weiter">
+    <a class="weiter-k" href="../webseite-bearbeiten/"><small>Nächster Schritt</small><b>Seiten, Einstellungen und Veröffentlichen</b></a>
+    <a class="weiter-k" href="../website-handy/"><small>Passt dazu</small><b>Website auf dem Handy prüfen</b></a>
+  </div>
+</main>
+
+<footer><div class="in">
+  <img class="logo-light" src="../assets/condooos-logo.svg" alt="condooOS"><img class="logo-dark" src="../assets/condooos-logo-light.svg" alt="condooOS">
+  <span>War dieser Artikel hilfreich? Weitere Anleitungen findest du im <a href="../">condooOS Hilfe-Center</a>.</span>
+  <small class="recht">Irrtümer und Änderungen vorbehalten. Maßgeblich sind die tagesaktuellen Preise auf <a href="https://condoo.io/gebuehren/">condoo.io/gebuehren</a>.</small>
+</div></footer>
+</body>
+</html>
